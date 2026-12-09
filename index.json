@@ -1168,6 +1168,20 @@
     },
     {
       "engine_ready": true,
+      "id": "flairs-prompts-kenney-input-prompts-16a3b7365a72",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Flairs/Default/flair_plus.png",
+      "name": "Flairs prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "input-prompt",
+        "kenney",
+        "overlay"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "floor-dirt-large-kaykit-dungeon-remastered-0d2719ea9af1",
       "kind": "model",
       "library": "kaykit",
@@ -1328,6 +1342,49 @@
       "tags": [
         "impact",
         "sfx"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "game-icons-black-kenney-game-icons-59ce2c3912a4",
+      "kind": "icon",
+      "library": "kenney",
+      "main": "PNG/Black/1x/up.png",
+      "name": "Game icons black (Kenney Game Icons)",
+      "origin": "online",
+      "tags": [
+        "black",
+        "kenney",
+        "ui"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "game-icons-white-kenney-game-icons-551bfd3f8297",
+      "kind": "icon",
+      "library": "kenney",
+      "main": "PNG/White/1x/up.png",
+      "name": "Game icons white (Kenney Game Icons)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "ui",
+        "white"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "generic-prompts-kenney-input-prompts-903a7702095b",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Generic/Default/generic_stick.png",
+      "name": "Generic prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "generic",
+        "input-prompt",
+        "kenney"
       ]
     },
     {
@@ -1673,6 +1730,172 @@
     },
     {
       "engine_ready": true,
+      "id": "kenney-blocks-kenney-fonts-384f9914bb9e",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Blocks.ttf",
+      "name": "Kenney Blocks (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "blocky",
+        "display",
+        "kenney"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-future-kenney-fonts-b6b4fe1fa898",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Future.ttf",
+      "name": "Kenney Future (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "display",
+        "kenney",
+        "sans"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-future-narrow-kenney-fonts-0ceadaa513eb",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Future Narrow.ttf",
+      "name": "Kenney Future Narrow (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "narrow",
+        "sans"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-high-kenney-fonts-2274156cc72f",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney High.ttf",
+      "name": "Kenney High (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "display",
+        "kenney",
+        "pixel",
+        "tall"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-high-square-kenney-fonts-345fafa2dcd6",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney High Square.ttf",
+      "name": "Kenney High Square (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "display",
+        "kenney",
+        "pixel",
+        "tall"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-mini-kenney-fonts-a95b0fd75d55",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Mini.ttf",
+      "name": "Kenney Mini (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "pixel",
+        "small"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-mini-square-kenney-fonts-06308a199a03",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Mini Square.ttf",
+      "name": "Kenney Mini Square (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "pixel",
+        "small"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-mini-square-mono-kenney-fonts-3d31effa7cb6",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Mini Square Mono.ttf",
+      "name": "Kenney Mini Square Mono (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "mono",
+        "pixel"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-pixel-kenney-fonts-786e2fb3f8f2",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Pixel.ttf",
+      "name": "Kenney Pixel (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "pixel"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-pixel-square-kenney-fonts-ae10ee79315b",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Pixel Square.ttf",
+      "name": "Kenney Pixel Square (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "kenney",
+        "pixel"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-rocket-kenney-fonts-ac4d1f4f99e8",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Rocket.ttf",
+      "name": "Kenney Rocket (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "display",
+        "kenney"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kenney-rocket-square-kenney-fonts-ed730b1b85cc",
+      "kind": "font",
+      "library": "kenney",
+      "main": "Fonts/Kenney Rocket Square.ttf",
+      "name": "Kenney Rocket Square (Kenney Fonts)",
+      "origin": "online",
+      "tags": [
+        "display",
+        "kenney"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "key-kaykit-dungeon-remastered-5d62c8f06058",
       "kind": "model",
       "library": "kaykit",
@@ -1699,6 +1922,21 @@
       "tags": [
         "low-poly",
         "platformer"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "keyboard-mouse-prompts-kenney-input-prompts-fa726c00c6d3",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Keyboard & Mouse/Default/mouse.png",
+      "name": "Keyboard & Mouse prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "input-prompt",
+        "kenney",
+        "keyboard",
+        "mouse"
       ]
     },
     {
@@ -1809,6 +2047,21 @@
     },
     {
       "engine_ready": true,
+      "id": "meta-quest-prompts-kenney-input-prompts-9da5d373232e",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Meta Quest/Default/quest_stick_l.png",
+      "name": "Meta Quest prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "input-prompt",
+        "kenney",
+        "quest",
+        "vr"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "metal-021-3c96f2c34e48",
       "kind": "texture",
       "library": "ambientcg",
@@ -1899,6 +2152,81 @@
       "tags": [
         "low-poly",
         "nature"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "nintendo-gamecube-prompts-kenney-input-prompts-fd8be55c7421",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Nintendo Gamecube/Default/gamecube_dpad.png",
+      "name": "Nintendo Gamecube prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamecube",
+        "gamepad",
+        "input-prompt",
+        "kenney"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "nintendo-switch-2-prompts-kenney-input-prompts-67086924d48f",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Nintendo Switch 2/Default/switch_up.png",
+      "name": "Nintendo Switch 2 prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "switch"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "nintendo-switch-prompts-kenney-input-prompts-4ce34b046cb1",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Nintendo Switch/Default/switch_up.png",
+      "name": "Nintendo Switch prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "switch"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "nintendo-wii-prompts-kenney-input-prompts-901a34dde476",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Nintendo Wii/Default/wii_dpad.png",
+      "name": "Nintendo Wii prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "wii"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "nintendo-wiiu-prompts-kenney-input-prompts-7f4af4f1d9c1",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Nintendo WiiU/Default/wiiu_dpad.png",
+      "name": "Nintendo WiiU prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "wiiu"
       ]
     },
     {
@@ -2007,6 +2335,35 @@
       "tags": [
         "low-poly",
         "platformer"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "playdate-prompts-kenney-input-prompts-2b5aabbc42c4",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Playdate/Default/playdate_dpad.png",
+      "name": "Playdate prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "handheld",
+        "input-prompt",
+        "kenney"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "playstation-series-prompts-kenney-input-prompts-6d3828d92026",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "PlayStation Series/Default/playstation_dpad.png",
+      "name": "PlayStation Series prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "playstation"
       ]
     },
     {
@@ -2873,6 +3230,51 @@
     },
     {
       "engine_ready": true,
+      "id": "steam-controller-prompts-kenney-input-prompts-a883c6ea4003",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Steam Controller/Default/steam_lb.png",
+      "name": "Steam Controller prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "steam"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "steam-deck-prompts-kenney-input-prompts-244800708e7a",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Steam Deck/Default/steamdeck_dpad.png",
+      "name": "Steam Deck prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "steam-deck"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "steam-frame-prompts-kenney-input-prompts-0cc6ec179c81",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Steam Frame/Default/frame_lg.png",
+      "name": "Steam Frame prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "input-prompt",
+        "kenney",
+        "steam-frame",
+        "vr"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "stool-kaykit-dungeon-remastered-c4aaab221c7c",
       "kind": "model",
       "library": "kaykit",
@@ -3117,6 +3519,20 @@
     },
     {
       "engine_ready": true,
+      "id": "touch-prompts-kenney-input-prompts-a57dd91c0a2c",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Touch/Default/touch_tap.png",
+      "name": "Touch prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "input-prompt",
+        "kenney",
+        "touch"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "trafficlight-a-kaykit-city-builder-bits-3b050fcdd0ac",
       "kind": "model",
       "library": "kaykit",
@@ -3256,6 +3672,21 @@
         "medium",
         "strategy",
         "trees"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "valve-index-prompts-kenney-input-prompts-001c7eb1c594",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Valve Index/Default/index_lt.png",
+      "name": "Valve Index prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "index",
+        "input-prompt",
+        "kenney",
+        "vr"
       ]
     },
     {
@@ -3530,6 +3961,21 @@
       "tags": [
         "planks",
         "wood"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "xbox-series-prompts-kenney-input-prompts-fbc6efbcb3b1",
+      "kind": "prompt",
+      "library": "kenney",
+      "main": "Xbox Series/Default/xbox_lb.png",
+      "name": "Xbox Series prompts (Kenney Input Prompts)",
+      "origin": "online",
+      "tags": [
+        "gamepad",
+        "input-prompt",
+        "kenney",
+        "xbox"
       ]
     }
   ],

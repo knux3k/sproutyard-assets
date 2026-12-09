@@ -1,0 +1,296 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "meta-quest-prompts-kenney-input-prompts-9da5d373232e",
+  "kind": "prompt",
+  "name": "Meta Quest prompts (Kenney Input Prompts)",
+  "tags": [
+    "input-prompt",
+    "kenney",
+    "quest",
+    "vr"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_left.png",
+      "sha256": "59efebfb201038e2d5b9bcad77d1025ef589008d607c860030858e7c8ea603bc",
+      "bytes": 788
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_left_letter.png",
+      "sha256": "b555b6d8e651462d45834d9cb77115c71630e640f48f334334090e09ca7cd756",
+      "bytes": 721
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_right.png",
+      "sha256": "5b2752782cc439f2bad0a6b7b71abb37684f66e550ea3719127c448894175de5",
+      "bytes": 789
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_right_letter.png",
+      "sha256": "63749c1e1194adc83ba4568021e598230598cdfeaee7d1de960d7b950d35356a",
+      "bytes": 760
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_touch_plus_left.png",
+      "sha256": "75855b3e823210c7fe98ee5ea734ba71d8d43fcfd26b69ad9f9c93ac460a5905",
+      "bytes": 589
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_touch_plus_left_letter.png",
+      "sha256": "54a5fa5d15a08a3f0b3e50eae1e443d799f37b956090de4dcbefcf82ece6d016",
+      "bytes": 542
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_touch_plus_right.png",
+      "sha256": "ff8817ac75721795e4d4d3f2ce2bb1d3d7f6a47627f99d22ce5221540fa9e4f9",
+      "bytes": 585
+    },
+    {
+      "path": "Meta Quest/Default/controller_quest_touch_plus_right_letter.png",
+      "sha256": "5adf99eac3d055820636ba3ceb26461bee3b6d1b165a1bc77aa020684b742380",
+      "bytes": 575
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_menu.png",
+      "sha256": "43035101518acc08d3111b729568415232cef77f7f525e3b12398590d2a2e54b",
+      "bytes": 407
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_menu_outline.png",
+      "sha256": "90549ce54c7a5d8a522e7174d3f666a5a0d7f3a57e61f57b3bcdad12e6199c4d",
+      "bytes": 532
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_meta.png",
+      "sha256": "3ba692a5141aeedd6f4795783a7a4b97057fad816f53ffbe2a58a0ff8214648e",
+      "bytes": 567
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_meta_outline.png",
+      "sha256": "4c9e1e16b968d61d9344dc93b405326c381b5e6ade4ddcdf85cad9ad9746f858",
+      "bytes": 680
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_oculus.png",
+      "sha256": "15f4f28be4ea907db4b723fa07374a87693040bb7e0c27faebc6f65de447443f",
+      "bytes": 490
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_oculus_outline.png",
+      "sha256": "47843b161794767513ff01f70326d3edc4e18b2ec9f139bbbcf2c830c2c5451b",
+      "bytes": 611
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Meta Quest/Default/quest_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Meta Quest/Default/quest_grip_left.png",
+      "sha256": "3d66fdc28546f2bfdf8017bf0ad2561ac02f359066ad81ab73c1a210ed25ff8a",
+      "bytes": 456
+    },
+    {
+      "path": "Meta Quest/Default/quest_grip_left_outline.png",
+      "sha256": "b0843d3dbf3730809cd475ae462e12b896baca59aac303456e9d11cdc3fc4882",
+      "bytes": 548
+    },
+    {
+      "path": "Meta Quest/Default/quest_grip_right.png",
+      "sha256": "447afbb9ca381f948ee05b4d8b6cf73fe3dfe7fc88f9b51dd169d21a33cb7dea",
+      "bytes": 484
+    },
+    {
+      "path": "Meta Quest/Default/quest_grip_right_outline.png",
+      "sha256": "2efe4ee9555bde5d05c3d8a501b1557255287d910674152e5feeb180f3f55045",
+      "bytes": 578
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_side_l.png",
+      "sha256": "efe7e3dbc3ea6024b70eca5f0c687cbcdc365be83377eb43fd367628a9938fe3",
+      "bytes": 334
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_side_r.png",
+      "sha256": "0971c8f314a4eda959f5258b0b1f081d54caaef3c56f247dbc8a855aa0e0a5bd",
+      "bytes": 385
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Meta Quest/Default/quest_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    },
+    {
+      "path": "Meta Quest/Default/quest_trigger_left.png",
+      "sha256": "2ba32f9907082017082b75ea01836c7ff63fa4993613b7b21f24542fb2cde877",
+      "bytes": 366
+    },
+    {
+      "path": "Meta Quest/Default/quest_trigger_left_outline.png",
+      "sha256": "12471f6d9f81d7ba92e5c91bf5e430a63fa0e05e825ac79bb513cbfd77de1146",
+      "bytes": 448
+    },
+    {
+      "path": "Meta Quest/Default/quest_trigger_right.png",
+      "sha256": "77ed69099bbdeeb70088e1446a2180960e6b51f976e0db1c2e4f576e1bcfd933",
+      "bytes": 409
+    },
+    {
+      "path": "Meta Quest/Default/quest_trigger_right_outline.png",
+      "sha256": "0d601da2ea8df3ab5399489c57d5680696cbd51d0ec0592526869c139118cfca",
+      "bytes": 490
+    }
+  ],
+  "main": "Meta Quest/Default/quest_stick_l.png",
+  "engine_ready": true,
+  "notes": [
+    "51 of 4667 files of the archive kept"
+  ]
+}

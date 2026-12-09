@@ -1,0 +1,386 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "nintendo-wiiu-prompts-kenney-input-prompts-7f4af4f1d9c1",
+  "kind": "prompt",
+  "name": "Nintendo WiiU prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "input-prompt",
+    "kenney",
+    "wiiu"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Nintendo WiiU/Default/controller_wiiu_pro.png",
+      "sha256": "b39c703aa936a9a3bc453ebddad53f7f4012467d54c264d2ababbc9a72a259f5",
+      "bytes": 456
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_1.png",
+      "sha256": "cd7d78dfc8802c87b089f1926d0cfeafe973e981f414c1e7b6b6432ff1316d0e",
+      "bytes": 421
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_1_outline.png",
+      "sha256": "87410e057cc7cf44021e6bb956b6a25b2ade437149231cdf2f7430a2373e1f61",
+      "bytes": 539
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_2.png",
+      "sha256": "3336d61a6c74f467b902fd8d8f5b13953e8f2bbec5843d4c02f6e96b4e80eb16",
+      "bytes": 458
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_2_outline.png",
+      "sha256": "3af88f0dbcbf8a79ca82e4e637a794a1e6f9856280c026279bdf75145c0d4001",
+      "bytes": 585
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_home.png",
+      "sha256": "36c18f72dcca9e1c8b24312e8dfc438982d2ad2ab42ec36832a7adaeb1144515",
+      "bytes": 463
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_home_outline.png",
+      "sha256": "545311978ac15436b6361e9262c9715e67c3b172bab292e671222c4a6c7b8abd",
+      "bytes": 576
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_l.png",
+      "sha256": "7a82178339d48317d0fa52cf29fbad0d64786e2e1c34a9b932cab889b845c621",
+      "bytes": 310
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_l_outline.png",
+      "sha256": "cd26462bcdeea4a57977c0de729ee69afd1c9eeec23e7e8805bd614448a9336e",
+      "bytes": 393
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_minus.png",
+      "sha256": "4d97b0e1d5d67916283473f5c1d9f2e1cdd9f444e43d669c544caf59ed2d68bd",
+      "bytes": 401
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_minus_outline.png",
+      "sha256": "21af30849576a8cc4cd0c3e895d012b6c6303fcf74401661b2a4e0a7871aee5d",
+      "bytes": 522
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_plus.png",
+      "sha256": "0f8b7a6deb6665279a7763e5150bb74303a83dc45f442c978ed990bbd8e76d64",
+      "bytes": 410
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_plus_outline.png",
+      "sha256": "b732676fddafca99587dfeee4daf49b4a78a9de96757e835fd6c4ba346de6662",
+      "bytes": 535
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_power.png",
+      "sha256": "9ae8111a6a908404a498550e7a07dd851844341dfede913d7ae8438131befb43",
+      "bytes": 519
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_power_outline.png",
+      "sha256": "faebf90ead2b9afa64a7c7cf744a1a46f59f2ab95b7aeeaccc405c5ec866c73d",
+      "bytes": 628
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_r.png",
+      "sha256": "d8bfd20776f956b9d1637aa0e04de58bb541fc781a07bd65ed1becb080357848",
+      "bytes": 377
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_r_outline.png",
+      "sha256": "bf15ba1e06ca838780c23e81b7795ea04a0612a4dfc0895d61808979510f5f53",
+      "bytes": 450
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_tv.png",
+      "sha256": "920c23dfbea9176e465dda565882ef52cdb0059026a3e8815720c07b6270eae5",
+      "bytes": 271
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_tv_outline.png",
+      "sha256": "d70306d64131b20d684d9811f3777408fc8daed1acbac244bb02affb29849575",
+      "bytes": 301
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_zl.png",
+      "sha256": "50776f99394011aaa9a35dbfab4d03f5f81baa4639699090d46d2bc7dc97fbd5",
+      "bytes": 402
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_zl_outline.png",
+      "sha256": "aa0742829ef5afba88293c38f807f6905369ce85da50696d8a24d2bc77b5e585",
+      "bytes": 488
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_zr.png",
+      "sha256": "af38b6a9f80b5eef8c7b298798f5035640fdfd50292f05503d6e7547fd5f49bd",
+      "bytes": 450
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_button_zr_outline.png",
+      "sha256": "9353c56d7481f29ddb9b357847f9254b4ca277ea4759778ab72623d0a81af06b",
+      "bytes": 533
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_controller.png",
+      "sha256": "3a9c739fac655a62541050ac0e873fbe26ceceb113af3034a630e36a2ba57b04",
+      "bytes": 325
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_controller_down.png",
+      "sha256": "ceeb99c3372e75169869d0e996b110c3a9a2a7dec11ef61c2ad2b652093fc9ce",
+      "bytes": 415
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_controller_down_outline.png",
+      "sha256": "93fdc4f34626b2d37aa84cbaccd646cbfa225f6d370038088bff7bac831e52e7",
+      "bytes": 432
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_controller_outline.png",
+      "sha256": "a2cfded36b21fc2a71df6469451156c808dd75492927b02afbe91c7213bad97b",
+      "bytes": 359
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_controller_up.png",
+      "sha256": "2288b0caf6bf952772d5f423ddcd1de4f157cf6a30b33505c6f660d51fe011f7",
+      "bytes": 413
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_controller_up_outlnie.png",
+      "sha256": "df49e3465f506ec33b0e78394cce4f2a14ba2f9907e5ff1e3a7735eccedd04a5",
+      "bytes": 429
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad.png",
+      "sha256": "9f747dedc861f4b308690ebdc9ecfd22b2efb3e9c8a1a2fa9b79e2dfc4b40853",
+      "bytes": 230
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_all.png",
+      "sha256": "3f3a7e8c9441decb1b8586d04022fb3847118b070e91e4c0168501326a040e68",
+      "bytes": 230
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_down.png",
+      "sha256": "a879f2fb6970c9cf6ad5d8122766c8f4cfc5c1bedcfba5afc796e798988742cb",
+      "bytes": 266
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_down_outline.png",
+      "sha256": "cdf313c14a058e3bc277044900da30dc549be223267043dcab698daa84005cff",
+      "bytes": 285
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_horizontal.png",
+      "sha256": "0f9d54a8bc92e6b8cbfce4d5c0e40612669f49a98445c2fe5d49e55c71380322",
+      "bytes": 268
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_horizontal_outline.png",
+      "sha256": "47ca40e0a3ad08d4c6cb5f38569260e56ffb11c84ae22e1164dfe4cc24bfa7da",
+      "bytes": 263
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_left.png",
+      "sha256": "a15fedd518295f9f77220390e6db3c8da1a45d8b805847c1f588cae7d5ff12ff",
+      "bytes": 266
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_left_outline.png",
+      "sha256": "0643f47899ccafad3d8911d65e8b27f8adc5c387c9ed03749de466aa77dc6049",
+      "bytes": 271
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_none.png",
+      "sha256": "4ab7189aa1888b96df9237981cce5e33378f977896f942304e1bc7db68e4a665",
+      "bytes": 278
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_right.png",
+      "sha256": "dca29049c4b069e73ace6a6c5bc48b6a00d534927ff227da00aa363bbdd2c39a",
+      "bytes": 266
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_right_outline.png",
+      "sha256": "a04702a7a95651c851b4254408b33d2503978fbcf385f9a111a89c902572b377",
+      "bytes": 270
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_up.png",
+      "sha256": "24f857c1664932e2d8c490d4cf3c2c2fa5fdee67903ec5f30cf0652fbb6abf31",
+      "bytes": 272
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_up_outline.png",
+      "sha256": "1ba7bbf71649a78271c16f49b22e318176d2acbaf808a29b28ac10de1bffa8fd",
+      "bytes": 278
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_vertical.png",
+      "sha256": "0d3a81914376a2a627befab5779c01c0575d9a0fd6bc07d8b709c3020a1b327f",
+      "bytes": 264
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_dpad_vertical_outline.png",
+      "sha256": "349525ca20006a446716bc12b960c9e605563401a0d44fe151ef9b4a89562a53",
+      "bytes": 259
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Nintendo WiiU/Default/wiiu_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    }
+  ],
+  "main": "Nintendo WiiU/Default/wiiu_dpad.png",
+  "engine_ready": true,
+  "notes": [
+    "69 of 4667 files of the archive kept"
+  ]
+}

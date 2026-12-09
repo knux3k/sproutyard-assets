@@ -5,18 +5,18 @@ write the record. Never add, edit or rename files under `assets/` by hand: `pool
 CI) refuses files that do not match their records.
 
 1. Clone this repository and build the engine CLI from
-   [knux3k/marionette](https://github.com/knux3k/marionette).
+   [knux3k/sproutyard](https://github.com/knux3k/sproutyard).
 2. Add the asset:
    - Made for the project (drawn, modelled, recorded or computed by you, with no AI provider):
-     `marionette op pool_add '{"pool": "<checkout>", "path": "<file or folder>", "kind": "texture",
+     `sproutyard op pool_add '{"pool": "<checkout>", "path": "<file or folder>", "kind": "texture",
      "name": "...", "origin": "made", "method": "how it was made"}'`
    - From an online CC0 library: Poly Haven and ambientCG by id,
-     `marionette op pool_ingest '{"pool": "<checkout>", "library": "polyhaven", "source_id": "..."}'`;
+     `sproutyard op pool_ingest '{"pool": "<checkout>", "library": "polyhaven", "source_id": "..."}'`;
      Kenney and Quaternius by an archive URL on their site, or `pool_add` with `"origin":
      "online"`, `library` and `page` for an archive you downloaded.
    Use `"dry_run": true` first to see what would be added.
-3. `marionette op pool_index '{"pool": "<checkout>"}'`, then
-   `marionette op pool_verify '{"pool": "<checkout>"}'`.
+3. `sproutyard op pool_index '{"pool": "<checkout>"}'`, then
+   `sproutyard op pool_verify '{"pool": "<checkout>"}'`.
 4. Commit the new `assets/<id>/` folder and `index.json` together and open a pull request.
 
 ## What is refused

@@ -1,0 +1,726 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "playstation-series-prompts-kenney-input-prompts-6d3828d92026",
+  "kind": "prompt",
+  "name": "PlayStation Series prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "input-prompt",
+    "kenney",
+    "playstation"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "PlayStation Series/Default/controller_playstation1.png",
+      "sha256": "a0bcbce2ffc32345612ac9608cce4ea796ee10602bcf42d738ec7f0c02bcbcd0",
+      "bytes": 451
+    },
+    {
+      "path": "PlayStation Series/Default/controller_playstation2.png",
+      "sha256": "7cc1637d09d1b788fc36bcf896da3a987328bd82a7d64a05548f9ae36f7d9c55",
+      "bytes": 487
+    },
+    {
+      "path": "PlayStation Series/Default/controller_playstation3.png",
+      "sha256": "4344cef2ec762456ff072f01ea4bc584476f18814138a826dede5b47ca31d926",
+      "bytes": 490
+    },
+    {
+      "path": "PlayStation Series/Default/controller_playstation4.png",
+      "sha256": "e448aaa9d3733db76434ee613ccf7e41879f9937c9605366d292502f6bc5db96",
+      "bytes": 481
+    },
+    {
+      "path": "PlayStation Series/Default/controller_playstation5.png",
+      "sha256": "ee6cb79132e0c780113a0a2563647d2cc754fded4b07cbaf16c4e878a431469c",
+      "bytes": 505
+    },
+    {
+      "path": "PlayStation Series/Default/playstation3_button_select.png",
+      "sha256": "33d2e07d62830c34293289c33d1f6811aa2c5ab30a345f15ce556bdb52be9ea9",
+      "bytes": 354
+    },
+    {
+      "path": "PlayStation Series/Default/playstation3_button_select_outline.png",
+      "sha256": "0acf95ef3d5554ae34dffac4e88cea1fbd9f973390b8fe091a2a53689d91cf36",
+      "bytes": 363
+    },
+    {
+      "path": "PlayStation Series/Default/playstation3_button_start.png",
+      "sha256": "ef158b869a3d3e8937d99d2924c51691e3ba8937462600c1fbb056db0f505018",
+      "bytes": 389
+    },
+    {
+      "path": "PlayStation Series/Default/playstation3_button_start_outline.png",
+      "sha256": "11cb3cda9c8ed48df84766b8594329433d00bc03fc1be039e4335ffe569622fe",
+      "bytes": 435
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_button_options.png",
+      "sha256": "5cb3afff9c1248f5e41c4a47397fb5868966ff66496ad36a6c8bdb023b7d9cac",
+      "bytes": 420
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_button_options_outline.png",
+      "sha256": "662d615e3a5f4c5ffaf8dbc2b8eff2ebbe60d54227b522f9e0ea97586516aea3",
+      "bytes": 455
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_button_share.png",
+      "sha256": "245ffd6e66246ef75a033d0c7cdfb8c409f8ec70dad6d9b72373df72d88e0e10",
+      "bytes": 395
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_button_share_outline.png",
+      "sha256": "035397f6326829db448e8e9631273b1abc4a580001ca20c44bbbdd56d7e6b964",
+      "bytes": 422
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad.png",
+      "sha256": "ba85ef9b98b465542e2347f702cf0ee660809cbd3454cfc1ca09d1a573935547",
+      "bytes": 257
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_grid.png",
+      "sha256": "c4adc503354a71b72e3b19a148ba0d1eac8483134a251e7664e3fed41e2f39d6",
+      "bytes": 270
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_grid_outline.png",
+      "sha256": "985b37994dbc72bbb57447064be503212af6e2698568a5dad6748dc7f8cc8556",
+      "bytes": 320
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_outline.png",
+      "sha256": "2f7e52e86bf83403c89102e2b8846e1451b33e7e18b85de030c16439ed209386",
+      "bytes": 288
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_press.png",
+      "sha256": "dd5fa117bdb33eab662915172934a41e7991ec3a12a03d19ea764496a21b641d",
+      "bytes": 399
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_press_center.png",
+      "sha256": "47e716cbc22328613ca7c2a63fefcb35035a8a53c8db559ada00140132f6db5c",
+      "bytes": 448
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_press_left.png",
+      "sha256": "3103070765f5748bd361da44018ebe0f116f2c7943b5d98c60e0651e30222c40",
+      "bytes": 412
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_press_right.png",
+      "sha256": "962e8f824965da9444c1773d1145859f5857ff16e83b2d6d14f33768a980852c",
+      "bytes": 419
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_selected.png",
+      "sha256": "49c152228d429b2eba3e9e6804928e153787763b6c65c32538f082484410c362",
+      "bytes": 301
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_swipe_down.png",
+      "sha256": "0c1c196bf9017e06aba1fbdb52630e878704a079a455c8992c17d40ab092acc1",
+      "bytes": 478
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_swipe_horizontal.png",
+      "sha256": "e6b8c9ec3273e7b8bf8cd2856e036598ccd7a447e291433b7117f6bdacbe6077",
+      "bytes": 498
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_swipe_left.png",
+      "sha256": "c53f0a52334ef90f7c166c733ac831ce8306b1693a7f7c261201d652dede6cc9",
+      "bytes": 463
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_swipe_right.png",
+      "sha256": "37a5b082a3a1e3ce2675d7a3665b8cb15c783a26b2c044e6b3dd163b3c3933c1",
+      "bytes": 470
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_swipe_up.png",
+      "sha256": "d4b89654187f8a24ce88d95f1ab3c28d9d80cde856d5bf2682e8ab426e9c37f5",
+      "bytes": 485
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_swipe_vertical.png",
+      "sha256": "95b4acbb5393d261b82f918a15fe44ae2c4a7c87b1f029a186502455ecdd4eee",
+      "bytes": 529
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_touch.png",
+      "sha256": "901f641a078fc5824f687524ee6498cdc275a925bafe9c76f93dec8d03128fef",
+      "bytes": 481
+    },
+    {
+      "path": "PlayStation Series/Default/playstation4_touchpad_touch_outline.png",
+      "sha256": "ec09a5b7d6625a9592b35e91e12d51cc901478b02d38b407e5b5848948be3a4b",
+      "bytes": 459
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_create.png",
+      "sha256": "1f3ff845c9c69149cf4f6b962fc522db7f21d33ddcda4619f5035070a24fcc46",
+      "bytes": 382
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_create_alternative.png",
+      "sha256": "ce19945072bb79630d8db20e7c9c27bdd40376bc56eb415b35a7bc7f4dccf8a2",
+      "bytes": 352
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_create_alternative_outline.png",
+      "sha256": "b57669fa7d8088143c84487321bc6bbdb89bc12792898b6a904c6de5f2779c6a",
+      "bytes": 440
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_create_outline.png",
+      "sha256": "eedf3a6cec837e2d36fe1e01e517ec3bade81680113145c7e2bf5b77066f2fa7",
+      "bytes": 449
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_mute.png",
+      "sha256": "fc1206fca5f8a6b1192b45ebcd532fc1a6bab5ea5d684c8f7660c2dd833e014e",
+      "bytes": 361
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_mute_outline.png",
+      "sha256": "87b239cfb88e1ea8a1b32dc776bb7a1865cbc6460bdc6e14c7e5599a7a514604",
+      "bytes": 396
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_options.png",
+      "sha256": "330360b4eb9f62799521a01a8c95c9ca0ef31bf9ab235fd551fe0c35a0e973f3",
+      "bytes": 337
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_options_alternative.png",
+      "sha256": "12db48e89b2d56420381e5b679bcd2819d16a10ac0a53af05aab7b9c6623c5db",
+      "bytes": 350
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_options_alternative_outline.png",
+      "sha256": "1643f3a9cb02f4bac2d57b62e5fd354793051b9c6623a06770f3ba8168eaef33",
+      "bytes": 439
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_button_options_outline.png",
+      "sha256": "9ee25eaa5817c83e8f33d5f4ac1536a40b628d6674126394416ee8ba7b0e40ac",
+      "bytes": 389
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_fn_l.png",
+      "sha256": "5db381e808f896164c4dbefb2cacc8e7e3a9b8ef36f62f372d78e12136177a7e",
+      "bytes": 410
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_fn_l_outline.png",
+      "sha256": "965e1a0764e4c1a39a3dd1cb1b444c16788450452a2d5486f5d4d3e91c15a5b0",
+      "bytes": 505
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_fn_r.png",
+      "sha256": "5dd6ebeef8e539479f5d04c6f4d4e28640cccd6d558d812f0ceac2ab1eed2db7",
+      "bytes": 455
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_fn_r_outline.png",
+      "sha256": "14b11428367e1b51fce7623a1c84236f5762a227af9d332af9e06f2d385e8dc9",
+      "bytes": 547
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_lb.png",
+      "sha256": "02abd45431dabf02ce20f67b9d5fb7d5b96d2bb075515e56b93d91e1f37ef0bc",
+      "bytes": 457
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_lb_outline.png",
+      "sha256": "dfbc942da422ddb6448d2db23e0bc3d400763f968dcf4f2e14cb42e0ebadee34",
+      "bytes": 536
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_rb.png",
+      "sha256": "c786a3836e3e143444fe7ce50a31e96bc37435fde56e09c0d98cdb2f7e3aa6e5",
+      "bytes": 483
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_elite_rb_outline.png",
+      "sha256": "84066a214309c73f0c4b24f712a16e5ba7185685b7e34ff8cc953f04c2063d53",
+      "bytes": 565
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad.png",
+      "sha256": "9e2862efc2c1f03d3c4344e36aa4588ee5feb061c63bcac38bd8efed1f6ebef2",
+      "bytes": 352
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_outline.png",
+      "sha256": "c23de0d0d1b90c9c22a76b46b38240f6e41f8675046cc6738c8d2fde0e49ba0c",
+      "bytes": 437
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_press.png",
+      "sha256": "b2a355f7efcf4d188a64a62d024f1dd46c1e5a190926527dc3f5ef66e7b1b755",
+      "bytes": 567
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_press_center.png",
+      "sha256": "9f91ba64d0b6fdd352aca74df01a0b4a81bd2fb2a6e2f9bf5e3f372c5bb67ddc",
+      "bytes": 545
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_press_left.png",
+      "sha256": "96695ee7fd5294192e26e923add8db068840eb3d5d2c73175869bde59e12bbee",
+      "bytes": 536
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_press_right.png",
+      "sha256": "02e2ed3780872d5e6bdd064341ca1e92f8b20192549669ccd38d5b0b62663aab",
+      "bytes": 534
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_selected.png",
+      "sha256": "d4de8119c756ff5ab181698546a39cb0083baa14fde8858740f474d758842484",
+      "bytes": 514
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_swipe_down.png",
+      "sha256": "fa8b829ff7a29f102f01c842e69c08711af12703e8b092b0083d071eb92f1370",
+      "bytes": 643
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_swipe_horizontal.png",
+      "sha256": "b369e97f7f6f42838b9cf72dc4b5440bc9c63fbb89b33de3c012407d94f269a2",
+      "bytes": 521
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_swipe_left.png",
+      "sha256": "b6e0054a47d2107e96c6851ed03b21006bb4d532038e21a18389be9e0e1d6cf6",
+      "bytes": 553
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_swipe_right.png",
+      "sha256": "b3e23821dbeabed5d75531bd941fb036106bdbf8853ab30e88f20754e2e873f0",
+      "bytes": 555
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_swipe_up.png",
+      "sha256": "2b187bfac9a23b73426185a7964d5c5ebe58b40567d43b51c62ad802c371d254",
+      "bytes": 629
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_swipe_vertical.png",
+      "sha256": "a445a4c9f90145473581b7a8c6b15f3c54b8b4d3b0377c33bae69e32653fe4d6",
+      "bytes": 676
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_touch.png",
+      "sha256": "75a96e35c8a23abdcd873c9f7b9b99c7aeb032cda927ffb385c023d3c762c475",
+      "bytes": 524
+    },
+    {
+      "path": "PlayStation Series/Default/playstation5_touchpad_touch_outline.png",
+      "sha256": "44e9e566e1437c004bcb657a78f21b41dd08c86e6e54de5c225049121ce681a4",
+      "bytes": 564
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_analog.png",
+      "sha256": "7c9ce08afe90caed1691a5148da3f2f8624951b8f3bee1ff486fb51810a53dd0",
+      "bytes": 329
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_analog_outline.png",
+      "sha256": "82758309624db8038f8be33071fc9bac4f04ebc02e8c77e6fd5c2d342f0fd824",
+      "bytes": 337
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_circle.png",
+      "sha256": "74a47e04595c6db17a5c7d6f3e9c8830732d3e81f1e66ff4b19782213c9411d7",
+      "bytes": 528
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_circle_outline.png",
+      "sha256": "0f74e551789fe687d5b6f4b8fc8d292d254553cd11abd2ef0d8f6c2d0f8dd064",
+      "bytes": 643
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_circle.png",
+      "sha256": "e69732b8abd1510fce1d3417202ca7cf48a551abc6f26b0c1fbe2b08d899b3f0",
+      "bytes": 527
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_circle_outline.png",
+      "sha256": "7b739563cb7be6282f0a78deb668fd0b1665874e559365fff5f7bf42680451ff",
+      "bytes": 643
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_cross.png",
+      "sha256": "e574bf4fd03b60affb8a0fb3b902c7e7435edfce0f9db47c2a6061bd8694ac93",
+      "bytes": 509
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_cross_outline.png",
+      "sha256": "41047a7eaf41b47214687c1d50a94240f10a20d30292f4d202f48fda0965dea0",
+      "bytes": 625
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_square.png",
+      "sha256": "ab302eefb2a75e84b9271ac10ca14e63d6251af75f31194264597d53b50dfc15",
+      "bytes": 414
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_square_outline.png",
+      "sha256": "9af57bb1b8867005c6bced8bd339c0b8498faf3606dba148bc2160883656d15e",
+      "bytes": 539
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_triangle.png",
+      "sha256": "d87755a284daabffa0dbe6c62cfbfd4581a632a00717c992da6780388cd092b5",
+      "bytes": 512
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_color_triangle_outline.png",
+      "sha256": "ad061bfd4a3e32a90b3e17e6a7d8e398c76be07d256715535a582d16039b9280",
+      "bytes": 634
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_cross.png",
+      "sha256": "afa03be5a125aea7e9746e030adc63d78689e8931c05905b7c079b755796fbcc",
+      "bytes": 509
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_cross_outline.png",
+      "sha256": "02c8df13084465f11b7ce0e95e58dabbd2d173ec766b80db17ccb51bfdf9f45b",
+      "bytes": 625
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_l3.png",
+      "sha256": "bc5dde80b71959402c6809dc14e0fc7fbf368f3cab61358f2a9c2689d2352010",
+      "bytes": 495
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_l3_outline.png",
+      "sha256": "12bdc7f9652c2d319da125d02f617c8d27d182e267c04f3cacc3daef3c0a0529",
+      "bytes": 599
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_r3.png",
+      "sha256": "86524ef2ee01f5dc322a3b3d32d8e18b5593d1653f90caa16fbaeb81b3d8fccd",
+      "bytes": 535
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_r3_outline.png",
+      "sha256": "082f4c2034c02ae69035442161525810aa322ecac3b7b3212f7de3e136ca6cbe",
+      "bytes": 640
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_square.png",
+      "sha256": "66e53b7714e0e16eafa04713718667fa5b78b7c739f315e380a88f533eafc6db",
+      "bytes": 414
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_square_outline.png",
+      "sha256": "6010e392b39e0576814d74195056637777ed3c9acd014d7877b4ea2a80051eb4",
+      "bytes": 539
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_triangle.png",
+      "sha256": "73f646a94056a71484f788375dd25efa1555489085e7f2f727175b1384b89e1c",
+      "bytes": 512
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_button_triangle_outline.png",
+      "sha256": "c65a9af53c52913393be60a15a5efb7f61dff50fc0e4c7041b728d517249ddb9",
+      "bytes": 634
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad.png",
+      "sha256": "785171ce3d605c75accb44b6da44d05c2581cff3c32d905ab44ef76961f4222e",
+      "bytes": 373
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_all.png",
+      "sha256": "bf18ffce0a0d3495b0d5b349ac8cd2e58364d0743eee43c0a89873f62a054963",
+      "bytes": 372
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_down.png",
+      "sha256": "0134426f2d1db5ef7c99165e2a1b4882990d32f723862ff729a7a40400cdefe4",
+      "bytes": 390
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_down_outline.png",
+      "sha256": "b08faa1c1d470b6e4cc093fac9023d1acfd5990b49f78537bfb3289bf884d7c8",
+      "bytes": 406
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_horizontal.png",
+      "sha256": "58caac5d15ba4d26653669bc1261332db111ab67863f56449987010275b3c768",
+      "bytes": 421
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_horizontal_outline.png",
+      "sha256": "be432e2df4eb02ad2b1eadd4537805cddce4f7c7554a4e505515d64c7befd580",
+      "bytes": 405
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_left.png",
+      "sha256": "4edb3f077997458e8c740e1af1971ba674b3ec505e7b70cde18ee24f7e1f65ea",
+      "bytes": 406
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_left_outline.png",
+      "sha256": "29af062909ca184bfa54ff56d1b202cf3ca6ce6880df6883ebd4afa95948a234",
+      "bytes": 414
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_none.png",
+      "sha256": "8c59084a6351ac971ef1195665512b4afd3546a7a82c27b41126e7d6f0ab7b83",
+      "bytes": 421
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_right.png",
+      "sha256": "68937ba4b0f0c648fbe72098f98e0b26a935320794e39b71a3c606969260703d",
+      "bytes": 410
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_right_outline.png",
+      "sha256": "a40e7b94c92b3acb1a65493bc2114e97b0083d472322a206e37cfb6051bab069",
+      "bytes": 407
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_up.png",
+      "sha256": "2ada6d91024bc9ee88b3dfd586e6e34cd9d2fe6c0b027ddd0a9fdd2b9af054da",
+      "bytes": 394
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_up_outline.png",
+      "sha256": "7bbeea7f00622f352cc67cea293adfb1e04a7dfa246964e1692af28567608a3b",
+      "bytes": 419
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_vertical.png",
+      "sha256": "03eb76d7b0ac9f1c8bd973546a52f02525266a7dbe72a4e5fba4297c92410941",
+      "bytes": 421
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_dpad_vertical_outline.png",
+      "sha256": "2cc1db65e14d1f3e3145751ea6be454ae5b8bc7f0ebbda72c97186cf1180e2b4",
+      "bytes": 400
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_side_l.png",
+      "sha256": "3f75a3bf92c69a951d0c74085df9fcb97bc181fab370984b6c7ab7d900d85f0a",
+      "bytes": 402
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_side_r.png",
+      "sha256": "13cfc7ecbaf2cb5e1318b76df43c49f4c1002ac10a9b87cd7c306b435cbab703",
+      "bytes": 431
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l1.png",
+      "sha256": "17a323e995f7706a8237ef1db173a70f62b40585f6cb8a4557da05c92a4b8a94",
+      "bytes": 359
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l1_alternative.png",
+      "sha256": "7cd3bf75085d3afcf58aa164260bb305e69281e77da778f2f4687d8da78f1a5b",
+      "bytes": 305
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l1_alternative_outline.png",
+      "sha256": "80a65e4e3ce593e40fa643533bd7dccd5661947aaa4e21d3c26431f81eeeb699",
+      "bytes": 399
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l1_outline.png",
+      "sha256": "6877716a96198f4e1fdbdef50cfebfa54147a497d245dc9c0d523e79da7f5064",
+      "bytes": 429
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l2.png",
+      "sha256": "add3292ad43a4562bfb8b2150feeb8356d85a8c0e01da946a40d80a85ebf2de8",
+      "bytes": 404
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l2_alternative.png",
+      "sha256": "8ec482376e69c9d268f725f18432384cff67f18b3e47e37807bc9a7029010db3",
+      "bytes": 386
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l2_alternative_outline.png",
+      "sha256": "d7f416ee95476dd3205326f0e49859d7457c1663c0b6d153a74bd8d584a13183",
+      "bytes": 447
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_l2_outline.png",
+      "sha256": "2fd6b5760e909733e2187bab222fed736cf908979b426b3e1fd710b7a181fd5b",
+      "bytes": 489
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r1.png",
+      "sha256": "4fcd174085f00fdf22b286966d47ff52b2eac065df57b16ac68306ebb5d519a0",
+      "bytes": 416
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r1_alternative.png",
+      "sha256": "3bd8f36c25e50e4cb933bcbd9e3eaba91876203abb90493ac4f8b277bee9ad6c",
+      "bytes": 378
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r1_alternative_outline.png",
+      "sha256": "2979815bf3f2b3446866cd603922c3dea3598ca3b95c6a558a2bf5f588837137",
+      "bytes": 455
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r1_outline.png",
+      "sha256": "5754d998b04c9311051541193307c2e60e19086fc36dc045b990f34e241f5b21",
+      "bytes": 485
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r2.png",
+      "sha256": "40549ef0e5162d51c5389ca97d1160adf77f5c41dd7d66e13c8dff22e6279f45",
+      "bytes": 452
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r2_alternative.png",
+      "sha256": "fce5947336fc71fd7d7f527314a2589cf0ef7de8d04e976a294fdd75eb2c0b5d",
+      "bytes": 445
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r2_alternative_outline.png",
+      "sha256": "98a9e862166dcb79ca0023e75193f6e10402fa24a24515358cc21355912b4d4d",
+      "bytes": 483
+    },
+    {
+      "path": "PlayStation Series/Default/playstation_trigger_r2_outline.png",
+      "sha256": "d994190acd4c929cc2256cf368e79e514f81f9d2d352598a12f7ac11bbba06f7",
+      "bytes": 527
+    }
+  ],
+  "main": "PlayStation Series/Default/playstation_dpad.png",
+  "engine_ready": true,
+  "notes": [
+    "137 of 4667 files of the archive kept"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "kenney-rocket-square-kenney-fonts-ed730b1b85cc",
+  "kind": "font",
+  "name": "Kenney Rocket Square (Kenney Fonts)",
+  "tags": [
+    "display",
+    "kenney"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 98402691e89c968502be5d2392c0de86bc787dd49f961fbb799e22c3bbb434e2)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/kenney-fonts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "Fonts/Kenney Rocket Square.ttf",
+      "sha256": "fc1c727ba71c7bd19fc54023b700d08e9651bc7b2ed119963a09d9782daac45a",
+      "bytes": 24800
+    },
+    {
+      "path": "License.txt",
+      "sha256": "98402691e89c968502be5d2392c0de86bc787dd49f961fbb799e22c3bbb434e2",
+      "bytes": 564
+    }
+  ],
+  "main": "Fonts/Kenney Rocket Square.ttf",
+  "engine_ready": true,
+  "notes": [
+    "2 of 13 files of the archive kept"
+  ]
+}

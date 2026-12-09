@@ -1,0 +1,606 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "nintendo-switch-prompts-kenney-input-prompts-4ce34b046cb1",
+  "kind": "prompt",
+  "name": "Nintendo Switch prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "input-prompt",
+    "kenney",
+    "switch"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Nintendo Switch/Default/controller_switch.png",
+      "sha256": "fd1fe0bb41875b06037a4f142302a47de837369ddb8bc0d1a3c37de5b70cf0aa",
+      "bytes": 295
+    },
+    {
+      "path": "Nintendo Switch/Default/controller_switch_joycon_down.png",
+      "sha256": "b8fffb6075e3eb676b9d1ebf7d500b160d47f2060c4a01aea0483cbd24e5cc62",
+      "bytes": 332
+    },
+    {
+      "path": "Nintendo Switch/Default/controller_switch_joycon_up.png",
+      "sha256": "55b3e3f3298fb31e668d17e98931969920ac0ac88405f40c1bb3b73ec32bfb5d",
+      "bytes": 356
+    },
+    {
+      "path": "Nintendo Switch/Default/controller_switch_pro.png",
+      "sha256": "119d97233c24ed1ed499de1760eb0448bedce4c4437eade6e7d7cc47c0afe873",
+      "bytes": 456
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_home.png",
+      "sha256": "36c18f72dcca9e1c8b24312e8dfc438982d2ad2ab42ec36832a7adaeb1144515",
+      "bytes": 463
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_home_outline.png",
+      "sha256": "545311978ac15436b6361e9262c9715e67c3b172bab292e671222c4a6c7b8abd",
+      "bytes": 576
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_l.png",
+      "sha256": "944cbe119693f0bbae7bfceb9cb453c5ee4da898180441937190aeedb6bc0b83",
+      "bytes": 300
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_l_outline.png",
+      "sha256": "9bd8f3286afb965edd59c986ca416802b15174e44e0bda8178fe4dd2ff62b726",
+      "bytes": 351
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_minus.png",
+      "sha256": "4d97b0e1d5d67916283473f5c1d9f2e1cdd9f444e43d669c544caf59ed2d68bd",
+      "bytes": 401
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_minus_outline.png",
+      "sha256": "21af30849576a8cc4cd0c3e895d012b6c6303fcf74401661b2a4e0a7871aee5d",
+      "bytes": 522
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_plus.png",
+      "sha256": "0f8b7a6deb6665279a7763e5150bb74303a83dc45f442c978ed990bbd8e76d64",
+      "bytes": 410
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_plus_outline.png",
+      "sha256": "b732676fddafca99587dfeee4daf49b4a78a9de96757e835fd6c4ba346de6662",
+      "bytes": 535
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_r.png",
+      "sha256": "9a1a982e2f6ed96863d796809007298cd4108ac3b04e425f279d486ddd6051b1",
+      "bytes": 359
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_r_outline.png",
+      "sha256": "e7d58115e70267fa1a016bd4fc949382731af633eef31f0a96992a838bec1df6",
+      "bytes": 419
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_sl.png",
+      "sha256": "94bced4c129d0fab039df255d343c3609e0854ceea00c349d67d8e1959495f44",
+      "bytes": 352
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_sl_outline.png",
+      "sha256": "76ac83c0e2f0202c4d08b73dc2a299c3cb88b9340713513751b88e430c09e357",
+      "bytes": 387
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_sr.png",
+      "sha256": "bb4ca0807b7deb124e31a63ad2cff1c3e408571a9df40888fa5caa04de6edf3a",
+      "bytes": 392
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_sr_outline.png",
+      "sha256": "d24ef9b1798caa4a3a447c1d262a90cfdafe100c45405d7d972571bf22b42155",
+      "bytes": 418
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_sync.png",
+      "sha256": "04b3e901661f50427e26cfb63263ea686ea5d26456796769b5b35dc69e6dc3b4",
+      "bytes": 492
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_sync_outline.png",
+      "sha256": "0de9576b4ee486880bed90bc80e17eaec18b56799fcdf02aac3272c50007ce92",
+      "bytes": 439
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_zl.png",
+      "sha256": "903157b2ba5af2c07b0115c445425fd2653134f93e010e3c76e3dec085ed0f0e",
+      "bytes": 369
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_zl_outline.png",
+      "sha256": "a11dfcbacadd89dde164fc144b725d98237a96a780bfa5d23abc85e7699c7b10",
+      "bytes": 451
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_zr.png",
+      "sha256": "2b32f2075bdcf16497df1881c39810eb81e4e080ed970d7b9064a109e62fb723",
+      "bytes": 409
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_button_zr_outline.png",
+      "sha256": "a816add14084ea7400e99728016879a89726ec35e6f406ad49d7a84c6e6795c4",
+      "bytes": 496
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons.png",
+      "sha256": "c258a5b77c923f3f1713fd12349297f138b74a86ec35644f4b35e14a17b3be3f",
+      "bytes": 341
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_all.png",
+      "sha256": "375f1511ab38e5a85a481c257a6d6c088a7635242302d8d945a2d686dd1df7ce",
+      "bytes": 340
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_down.png",
+      "sha256": "10bb19f80d16261b518269b9e81722e7037f7bc885415f90423f2b3808d0569e",
+      "bytes": 434
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_down_outline.png",
+      "sha256": "92659a18aa8fd4727f0c44a558284f69ec177b68289520e1be7eac8bd1fac714",
+      "bytes": 386
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_horizontal.png",
+      "sha256": "ef6f9d79a8c585effec94658653027a53607d25100e1fd886441a500b950a9ed",
+      "bytes": 432
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_horizontal_outline.png",
+      "sha256": "99ba1c5e367673ea4e442d94a6d3068fd280830e09eee865282190e7aab1a0a2",
+      "bytes": 360
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_left.png",
+      "sha256": "75224f135076b2e30f023db9c9314fa18b4a3408846d702948373dd67a91b95b",
+      "bytes": 400
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_left_outline.png",
+      "sha256": "4d14bf225feb8fe1b2e2880e9e647b55a04e7183a3b3d605251d9fa7bbaedece",
+      "bytes": 364
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_none.png",
+      "sha256": "65e38113f8dd4cf61597c2d2ee8b7d4b97b8da69e695862e525db7f81733eeb6",
+      "bytes": 367
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_right.png",
+      "sha256": "971af387101a041c7f357d21749c3933ec3af13fdbe43467ea68c1c5fc158391",
+      "bytes": 392
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_right_outline.png",
+      "sha256": "b817ac331a7dc30f3622ffe636923666dbfe974345879754de6b99a70139920f",
+      "bytes": 364
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_up.png",
+      "sha256": "476025c53da20034dbd0bc2675cff71115a2882488ad43b7f29c8ccd32fbbaf0",
+      "bytes": 473
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_up_outline.png",
+      "sha256": "508afc78a7150e154e73497c0436b352029d351e14aaee6c7c49bb74e6824fd7",
+      "bytes": 410
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_vertical.png",
+      "sha256": "12890b08c71ab90114d1a96ef6003d45a438e6dad91dd547fe3bd76fbb02ef49",
+      "bytes": 431
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_buttons_vertical_outline.png",
+      "sha256": "f5e4371b00b99646046b2c4963bb8b209b4b27ada294d59ee0e6bcd63c7cfaa2",
+      "bytes": 359
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_down.png",
+      "sha256": "b75814d174ba8877956748d368446e0beda9b491c328f4bd9daa59e1f0af0438",
+      "bytes": 477
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_down_outline.png",
+      "sha256": "eca4cc08e333c90798fcf880a976470d9af84050c41bead3bd65e5c25b8493c4",
+      "bytes": 586
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad.png",
+      "sha256": "cb6bbdc12a3b651f65ba511a163c73020936696bb1f0ba26483653848bfc3109",
+      "bytes": 398
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_all.png",
+      "sha256": "9c6ccbcb0594befbc6f997547d67bba67e72ce2be3450088c5a513d435315188",
+      "bytes": 414
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_down.png",
+      "sha256": "0c5575b0a55094a126f519ed03db7828494a9ad690aea347cd2cf561b6274134",
+      "bytes": 467
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_down_outline.png",
+      "sha256": "2b2422a0e490b10a6182513b97086014075d4914ab608d33b1e98de9c54855e9",
+      "bytes": 322
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_horizontal.png",
+      "sha256": "767f5f92658a6808bbc625a3c11a6f65fa5da0031f6f8b8f2a1a40c7a02fde96",
+      "bytes": 479
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_horizontal_outline.png",
+      "sha256": "176316e78dbb4e4f39306d8d2cf97613d72ada9447ec1bb0f15b7d490f031079",
+      "bytes": 345
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_left.png",
+      "sha256": "5ee558c3e5f0730edaec92736aef31b5b3d07137f4a566bf8121904d49dc2af5",
+      "bytes": 471
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_left_outline.png",
+      "sha256": "d4b822042ed04f06bfb1af174f00b6948d71a68267872c671dec03f99b60b18f",
+      "bytes": 314
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_none.png",
+      "sha256": "f0e3f3bd8e84f8ef4dfe8bcf76bd612ac91b5afdb4332e5fc11644392b23d98a",
+      "bytes": 261
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_right.png",
+      "sha256": "71f43769a4d5d0f3a4dcaebf10f457ae14fb982ac2b876ec58486412ab78db49",
+      "bytes": 475
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_right_outline.png",
+      "sha256": "724cdcf9f33c7c6daa3ea80748c4371b8a58c9c48bdccf2f799e14eaaf44bd4e",
+      "bytes": 317
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_up.png",
+      "sha256": "d89abc2e95dfdf35e1bda26ed8a0e67fd4403b9eec94f051629f234f891ccef6",
+      "bytes": 464
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_up_outline.png",
+      "sha256": "dde6fc6344e7dd839724620a2abb06ded1d0486bcf902961e0a61cb032e980b1",
+      "bytes": 323
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_vertical.png",
+      "sha256": "6bb8f34701d7ab34ee5bc40f1a87a5feb3d1c0ac5a25cd112ccc0057daba71b5",
+      "bytes": 476
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_dpad_vertical_outline.png",
+      "sha256": "6587ea2b0046f2770d21ce30c65e2370d34b93da7e919bec031a59fae4c47249",
+      "bytes": 345
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon.png",
+      "sha256": "e34b0cc8f54b1d3de38dc7ce95c134b80ccc8dcfb195d3166822dec0e342098b",
+      "bytes": 444
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left.png",
+      "sha256": "746ccedf762e3e07b71017df01861a4c9108c7ab582e3c8e58ad4432ee338831",
+      "bytes": 320
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_diagonal.png",
+      "sha256": "0c0d278eef7f0b5c68463a1f856f7a176408046e74d40a2a723227f27a6fe78b",
+      "bytes": 515
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_diagonal_outline.png",
+      "sha256": "1fee1e871ccdc98f1dae104f55436b70be9f3377a7f46d6f554cba688844a701",
+      "bytes": 556
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_horizontal.png",
+      "sha256": "c1c60989c229f03ddb5f2fdb0c4ae624c5313fd92567f58611820c761966eaa8",
+      "bytes": 418
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_horizontal_outline.png",
+      "sha256": "b4bc59da7ee865b5c6b67a3b0f7d0e7ded0a9b7cfe814d430060916a197b15f5",
+      "bytes": 413
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_outline.png",
+      "sha256": "ddf5f8b241e950bb277bfc95e3c92b1f678ed550507c395df4997fb53b559018",
+      "bytes": 335
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_rotate.png",
+      "sha256": "615692b48236a18fab45b2e16eeaf047acd26d4054db6520c1c19a6e070a0fd7",
+      "bytes": 630
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_rotate_outline.png",
+      "sha256": "30a192b54d94ba6c7e95ea6ed4a79d9561df8af5934492aae0db7cb14cd5ca17",
+      "bytes": 673
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_vertical.png",
+      "sha256": "3d61331ac0703bcd153a65e85821e0d16df6ae3a00e1fc5d625d945699ef4cb7",
+      "bytes": 413
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_left_vertical_outline.png",
+      "sha256": "500f109a758e79ff9fc8d5be7021db3139325983eb60e12ff3486dd31d0a2f38",
+      "bytes": 418
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_outline.png",
+      "sha256": "80f36d343cb57c4001b1205f97660b90017ad30d4869d4bc7de22bbf6eb2d730",
+      "bytes": 455
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right.png",
+      "sha256": "a42301ba93522062e60a35263572ae07dddca55807fd169ecb72a52f02633159",
+      "bytes": 320
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_diagonal.png",
+      "sha256": "514af83b9c6ae33e47506684d3a8a27633271c3d324ca659578c34fbb0bc041c",
+      "bytes": 524
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_diagonal_outline.png",
+      "sha256": "61b132689f57d95fc098543a89c48933896282f538a0bc3accfbefc6b02e1297",
+      "bytes": 548
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_horizontal.png",
+      "sha256": "f2d5e4014294e1773c4bcf80280a8d42e5b73a439a06f433550f2dfc573f6e6d",
+      "bytes": 406
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_horizontal_outline.png",
+      "sha256": "58925e14cea8dbf8668409496749e5443de2b8e236d5be8fc58500d527e2bf7f",
+      "bytes": 408
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_outline.png",
+      "sha256": "f354e9f0869809cccca8b36b1a75bfda2a1ead2016fd0fc5d74595541d328e4b",
+      "bytes": 334
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_rotate.png",
+      "sha256": "fb3e80fe37f2635f03ec4cfa8fb7af09b0a1bff3a8860dea87b98af8a8d5351c",
+      "bytes": 616
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_rotate_outline.png",
+      "sha256": "b8275dccc7bde3e05ed0f2d922fadf60c4dfc58de6b6fb0af143bc31e8796db5",
+      "bytes": 663
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_vertical.png",
+      "sha256": "7881ebb2e0da1289cfdcc4a9609ab46693fb33d33c2d38e5df69673c690388f4",
+      "bytes": 409
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_joycon_right_vertical_outline.png",
+      "sha256": "7aa785c8a12938538c29bfa5190c66d7f5efbbea79038862e6e1c7c3a7bc6ace",
+      "bytes": 416
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_left.png",
+      "sha256": "4c52b5b1c462e99096b77800b1bf2bbb01f3962d7828306b89efb55ffaeb3ee2",
+      "bytes": 469
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_left_outline.png",
+      "sha256": "574b8fa6603fcc59b7c75179ac0d653d4c4e7eaef421187670ce98d835c10f34",
+      "bytes": 583
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_right.png",
+      "sha256": "9b9e42a9b82996b2fce9902dc387a37311495cf2325c13018fb46e88ea63ceab",
+      "bytes": 470
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_right_outline.png",
+      "sha256": "ef798a6fc698367fbe7c5f75cc2b07a40f80ec7a3eea53f53740f3dda7858bba",
+      "bytes": 588
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_side_l.png",
+      "sha256": "efe7e3dbc3ea6024b70eca5f0c687cbcdc365be83377eb43fd367628a9938fe3",
+      "bytes": 334
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_side_r.png",
+      "sha256": "0971c8f314a4eda959f5258b0b1f081d54caaef3c56f247dbc8a855aa0e0a5bd",
+      "bytes": 385
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_up.png",
+      "sha256": "c473625e4abd9f9383fe4ea8ecee9545b4f47fb0b286d8f0c24b0f57c66664b7",
+      "bytes": 470
+    },
+    {
+      "path": "Nintendo Switch/Default/switch_up_outline.png",
+      "sha256": "facb11c3d3f149f4d1684c305401cf3663a75215a3434c5a12ced0de4d8540e4",
+      "bytes": 595
+    }
+  ],
+  "main": "Nintendo Switch/Default/switch_up.png",
+  "engine_ready": true,
+  "notes": [
+    "113 of 4667 files of the archive kept"
+  ]
+}

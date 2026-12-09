@@ -1,0 +1,510 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "flairs-prompts-kenney-input-prompts-16a3b7365a72",
+  "kind": "prompt",
+  "name": "Flairs prompts (Kenney Input Prompts)",
+  "tags": [
+    "input-prompt",
+    "kenney",
+    "overlay"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "Flairs/Default/controller_battery_empty.png",
+      "sha256": "ecee1f19519c04179a00392261b389da9a7e4ce8d55bf3d771f966642c2ab34b",
+      "bytes": 494
+    },
+    {
+      "path": "Flairs/Default/controller_battery_full.png",
+      "sha256": "ea01e6eb4f3344e5ac5a215f378f677c25bc0dab04957649c3a2a7ef53e63704",
+      "bytes": 500
+    },
+    {
+      "path": "Flairs/Default/controller_battery_half.png",
+      "sha256": "4a8194dfd72930205d7cf41e4577ed09ca5a7c67817f2656e101d939c4d1bd79",
+      "bytes": 501
+    },
+    {
+      "path": "Flairs/Default/controller_connecting_a.png",
+      "sha256": "104ca42bc582bfc747a2bb3f93b7100881ecaea7641425fc24a8a7852fea639e",
+      "bytes": 584
+    },
+    {
+      "path": "Flairs/Default/controller_connecting_b.png",
+      "sha256": "4ee471ab09144187915167c1c451591cf257053e0270a4f15a308fd6070bfb8e",
+      "bytes": 534
+    },
+    {
+      "path": "Flairs/Default/controller_disconnected.png",
+      "sha256": "73810c232a23e3562c900ef75f656bd622eec9ec97a2d23258532a893b9e066a",
+      "bytes": 496
+    },
+    {
+      "path": "Flairs/Default/controller_generic.png",
+      "sha256": "51dec56e644c4b8de64a0de83a85770768b4bbbf37ea921c6cef150d06b86ff3",
+      "bytes": 421
+    },
+    {
+      "path": "Flairs/Default/controller_icon_battery_empty.png",
+      "sha256": "7a3cd663d3acf7bf43a2b2195b6af3543851fa6d9ceabf332251f28c453515e1",
+      "bytes": 328
+    },
+    {
+      "path": "Flairs/Default/controller_icon_battery_full.png",
+      "sha256": "e20c9cacb5ad44878c9d5dcc5ca246f9ebb2766db2c67fb69a4e973770da577c",
+      "bytes": 333
+    },
+    {
+      "path": "Flairs/Default/controller_icon_battery_half.png",
+      "sha256": "a4f8a1ff9ec6ad20a4c78141b70168fec3dac3fd3a728863aba88458a3284306",
+      "bytes": 346
+    },
+    {
+      "path": "Flairs/Default/controller_icon_connecting_a.png",
+      "sha256": "3d692d65f99d04df2654e484ef3effbd849777958f912b4c1bcaed96fd3ea61c",
+      "bytes": 442
+    },
+    {
+      "path": "Flairs/Default/controller_icon_connecting_b.png",
+      "sha256": "a8ddd8f85931adb8bd62156f031ae203104eec8aef250751381ad9e4c6218435",
+      "bytes": 328
+    },
+    {
+      "path": "Flairs/Default/controller_icon_disconnected.png",
+      "sha256": "69e4545c9d16ca13ebdb7eb0dde1a70ba0fb60bf5236009f4d6b068b89c064af",
+      "bytes": 324
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_0.png",
+      "sha256": "535f97388fbce69981e45749519650a7c4b12b4e219861c9fbba8eb28816959a",
+      "bytes": 304
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_1.png",
+      "sha256": "62bda97718373422cf96ea56557c3ac11e14416bf5a7bb1409f156202324b784",
+      "bytes": 366
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_2.png",
+      "sha256": "e8dac28fb38db14dfe3511e7d56596513ab4447784f1176bd2b4d5b8e5a3493c",
+      "bytes": 439
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_3.png",
+      "sha256": "78610fb2afbd256d4f6547723dc791701e8c8a63ea77de01af6dfc75b078b7cb",
+      "bytes": 537
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_backforth.png",
+      "sha256": "459a027c59efe630f07928354fefdfbaab9e031710495b758ffc90fa1a0b38e8",
+      "bytes": 453
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_center_0.png",
+      "sha256": "6625865b5ecef46c17df0364beb5656c87e8001c717345a90492b84a8b0d9ad7",
+      "bytes": 315
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_center_1.png",
+      "sha256": "dc2049ce0fa2058896f863293df6737565211bb8cd82a5671c75e069151608b1",
+      "bytes": 388
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_center_2.png",
+      "sha256": "4a23afe5a9847f0d05a2b25e02babfc412c2f70ffab34544501b60bb5b0d6eed",
+      "bytes": 470
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_center_3.png",
+      "sha256": "e7f616906c074685ad5a1b0f481c32b2f3b23ebd534b31ce64b9ab7a59d4464d",
+      "bytes": 541
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_long.png",
+      "sha256": "1913a44e0e4b230ad6b4d28b55d65c528128b9f21085d5468aac25dd1ee0ad45",
+      "bytes": 256
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_short.png",
+      "sha256": "e54c966f6c95838c7fafb35219e178887b7a5503d199b9425229d6bf58f817a4",
+      "bytes": 256
+    },
+    {
+      "path": "Flairs/Default/flair_arrow_z.png",
+      "sha256": "fefad78855ac08ebefb25c5a451cc65209d6bbe1742e8039c3d0f4b648c0814f",
+      "bytes": 287
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_all.png",
+      "sha256": "4baee35555325bf957f86e1ceb2fd116a1b3b38f1517de47c038dee49da68b4e",
+      "bytes": 643
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_diagonal_all.png",
+      "sha256": "d156df3c3575a8edee1cfb966427dd893b53a931dbec745e9a3d656c97405b0c",
+      "bytes": 532
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_diagonal_left.png",
+      "sha256": "4f58d489f0e2be651d3353681c7adac80c41c5e127c2a4499caf20a6fd30b98d",
+      "bytes": 406
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_diagonal_right.png",
+      "sha256": "bb5b3e76659634ce2ab52de3945c50f60bcdd8c2ffeb87580a5db7aca4ed7347",
+      "bytes": 414
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_down.png",
+      "sha256": "6b8199f4c01a58f1d2fc7938b9b95d19d6d9a87b677bb06d2befc95a628d6400",
+      "bytes": 312
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_horizontal.png",
+      "sha256": "68d132204744647051d1cd7d39d6d625cd68ebc9282e3eefaeb31158f6ab3231",
+      "bytes": 451
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_left.png",
+      "sha256": "755c9311237533e67ee07008a8de6a105342453351e54f21aaad44f4f9de0755",
+      "bytes": 334
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_right.png",
+      "sha256": "df9ba3e9af1c22d76d58e9adb8a3433a1bcd012f4d1a9a5287d6dc930cd7fbff",
+      "bytes": 343
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_up.png",
+      "sha256": "2fd5e1eb95d80e8eb6886af5952629244cd07bdd46908415a5baa4a47c80bb4b",
+      "bytes": 310
+    },
+    {
+      "path": "Flairs/Default/flair_arrows_vertical.png",
+      "sha256": "a5bef9737f6da584965c7de3b37e5f587410ed560b88af39332631c089af4def",
+      "bytes": 441
+    },
+    {
+      "path": "Flairs/Default/flair_circle_0.png",
+      "sha256": "b4bc2ec9952635180e39a1493452091c592d6f275370f5bef14b7c4053d26b72",
+      "bytes": 495
+    },
+    {
+      "path": "Flairs/Default/flair_circle_1.png",
+      "sha256": "534005a7adc8cb013e7cf8f412fe0435b48439b77f3452a8d94f28689e28c35d",
+      "bytes": 625
+    },
+    {
+      "path": "Flairs/Default/flair_circle_2.png",
+      "sha256": "cd9459077c578e427857e947fd09ecb42e9bbab027c79be2ffbe2f367295e40e",
+      "bytes": 643
+    },
+    {
+      "path": "Flairs/Default/flair_circle_3.png",
+      "sha256": "1b2fadabdda021a9ddd240a66be824c4f71682bdf8b2e5009c1f8ee652739b0f",
+      "bytes": 641
+    },
+    {
+      "path": "Flairs/Default/flair_circle_4.png",
+      "sha256": "e6d5f400ebd2419bf36b7a76843f51dc6529b5f38cbe8539b5cf95c18f20af5a",
+      "bytes": 630
+    },
+    {
+      "path": "Flairs/Default/flair_circle_5.png",
+      "sha256": "6b7325816f14039914be0481958160bdc8798f0d9c15df59c3a876400323824d",
+      "bytes": 641
+    },
+    {
+      "path": "Flairs/Default/flair_circle_6.png",
+      "sha256": "a719250b553d804735d4d903319a686435952416fd33c967dab70a8a607b6236",
+      "bytes": 640
+    },
+    {
+      "path": "Flairs/Default/flair_circle_7.png",
+      "sha256": "e69d20ec4bd61362f75db3d5ef8039efe0de4be409cd92c470e95e7723ce9660",
+      "bytes": 626
+    },
+    {
+      "path": "Flairs/Default/flair_circle_8.png",
+      "sha256": "f31de88e1051245537b1e059fb43177c5de5eca5390316549aca9e72a92fe766",
+      "bytes": 500
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_0.png",
+      "sha256": "769fa740d76083b421901b5b4a396676b335454ffc01f5792728d3eaecda7e17",
+      "bytes": 494
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_1.png",
+      "sha256": "4574170415bcbf4f1e3dcbfe2cf1284e257f7b19923680502e813616e7cb1bff",
+      "bytes": 622
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_2.png",
+      "sha256": "8ca3afcdce39e98316b35cb889f9b28bd8a32199aa7a24ef7e4efd559d27a719",
+      "bytes": 643
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_3.png",
+      "sha256": "a0e0052ff7b483d4435f7d3d1e6059660aa943d21745041cbc8983781ee36d66",
+      "bytes": 639
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_4.png",
+      "sha256": "165cbd33956b8197cb93acb6005547dc7e68fd67ac4766d50a85a9dff72a14e1",
+      "bytes": 629
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_5.png",
+      "sha256": "239e7706c6c448ccd65835127cad2a6cb193ad4b8b42c5c9d242fc20444aa5dd",
+      "bytes": 639
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_6.png",
+      "sha256": "4c705de88bc77002179f277fd6f3c04c5a7b84f3675cb50f1ec80f472b7180e5",
+      "bytes": 641
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_7.png",
+      "sha256": "928ab64b28688df25f95a9ce1bf8a59817f7c5a87b556ead43de998ad54e5b46",
+      "bytes": 623
+    },
+    {
+      "path": "Flairs/Default/flair_circle_red_8.png",
+      "sha256": "62e16e890b892b19e981029526ecdc9c7de7de79c35e669a38f99e63f96ac9ab",
+      "bytes": 500
+    },
+    {
+      "path": "Flairs/Default/flair_circle_target_a.png",
+      "sha256": "7fc254946a9bbcce081fc7c40545e0c3aa543fb06057ccd9a33c7a22f4dc2758",
+      "bytes": 351
+    },
+    {
+      "path": "Flairs/Default/flair_circle_target_b.png",
+      "sha256": "0670585f4f0375f7fa25bd0d2f8b057fd9a15f450aa9ff3bb355da26d083e2a9",
+      "bytes": 474
+    },
+    {
+      "path": "Flairs/Default/flair_cross.png",
+      "sha256": "4b192f17b662d8842ab0c66ae41c6d89735f18dec960d0a07754cfc73b4b33b4",
+      "bytes": 265
+    },
+    {
+      "path": "Flairs/Default/flair_disabled.png",
+      "sha256": "bdec4342c88282cdcc4164c9797267d8e2b0bbe379a6770b29d999d83cb46dde",
+      "bytes": 548
+    },
+    {
+      "path": "Flairs/Default/flair_disabled_cross.png",
+      "sha256": "3411c3318f6795c4e7efff466206606b04aad40da0fcb34883b8cc1776f0db48",
+      "bytes": 308
+    },
+    {
+      "path": "Flairs/Default/flair_disabled_cross_outline.png",
+      "sha256": "50d4865e9067059db935fbfa77b29725bcc40845cdcc6f234811d4a788b95649",
+      "bytes": 475
+    },
+    {
+      "path": "Flairs/Default/flair_disabled_line.png",
+      "sha256": "6984d47d343519c1674eaea304ed241789e6c435ab3f06b37760f6a52444f750",
+      "bytes": 156
+    },
+    {
+      "path": "Flairs/Default/flair_disabled_line_outline.png",
+      "sha256": "0a2787fc68adfd5a45b24e0204ea7252cc957ae06d42d26a1e2cf4293aaf5fe5",
+      "bytes": 260
+    },
+    {
+      "path": "Flairs/Default/flair_disabled_outline.png",
+      "sha256": "23854358365a617c146a6baaba3e111528618fde6fb1e370fd210058a949d684",
+      "bytes": 884
+    },
+    {
+      "path": "Flairs/Default/flair_number_0.png",
+      "sha256": "3f50d034e0785aaf167234013dae2ebfd97e60f4f3ba7f16132504de69cb4802",
+      "bytes": 257
+    },
+    {
+      "path": "Flairs/Default/flair_number_0_outline.png",
+      "sha256": "514e656c39d3937d8f17f14a724939a29adcd2ae7d1bec2696c292d5c389cfd5",
+      "bytes": 398
+    },
+    {
+      "path": "Flairs/Default/flair_number_1.png",
+      "sha256": "b79d548e725e41db6700015368906621f8af44a3beda51d3ad1b55a88155d53c",
+      "bytes": 128
+    },
+    {
+      "path": "Flairs/Default/flair_number_1_outline.png",
+      "sha256": "bb4a39e28b938da0edf7c5f2452b77746bac0f8e879ee9c9d5e32b44f5040a24",
+      "bytes": 223
+    },
+    {
+      "path": "Flairs/Default/flair_number_2.png",
+      "sha256": "6407489af64748320cce5ff37e0398f4af5f4796c54a66ae4b0172c39398d018",
+      "bytes": 243
+    },
+    {
+      "path": "Flairs/Default/flair_number_2_outline.png",
+      "sha256": "4a8eaebbf3926558dd58732b65635149d6d3497bb2812a0827418b94c05c0a58",
+      "bytes": 373
+    },
+    {
+      "path": "Flairs/Default/flair_number_3.png",
+      "sha256": "4a212642b23de808a1d92c432a6187baf5df4b47fc1d5bb0a9f8490380ec0d9c",
+      "bytes": 261
+    },
+    {
+      "path": "Flairs/Default/flair_number_3_outline.png",
+      "sha256": "c09b0459b6b37e82bec1141e6f1601c72eee878b50902695d91ab6112717bebc",
+      "bytes": 399
+    },
+    {
+      "path": "Flairs/Default/flair_number_4.png",
+      "sha256": "7e9790d9ecf8a3e903ac79871072380a58f807d0633671227dc6ec2f011dfa67",
+      "bytes": 143
+    },
+    {
+      "path": "Flairs/Default/flair_number_4_outline.png",
+      "sha256": "72c70303af92ef31cd56a5080fa27930ec4fc17137ad3b894a53b0e77833a6b9",
+      "bytes": 253
+    },
+    {
+      "path": "Flairs/Default/flair_number_5.png",
+      "sha256": "9c7baddf9b331aff582af2fc5bb92f142ba4dabd53d1a136b2fb506ce50b7c1e",
+      "bytes": 228
+    },
+    {
+      "path": "Flairs/Default/flair_number_5_outline.png",
+      "sha256": "6f055f8760adbfa5df23c84522ded52883763fff1592483d9f303d7f47446f8f",
+      "bytes": 360
+    },
+    {
+      "path": "Flairs/Default/flair_number_6.png",
+      "sha256": "7d0e61ef523cb7ed7aded95f21a819463842bc3a1a66b7b8443db6c3dc9c4d86",
+      "bytes": 276
+    },
+    {
+      "path": "Flairs/Default/flair_number_6_outline.png",
+      "sha256": "ac26f852e9453d492d4cd5f8a4cb0b622dcc9f962215bf54c494ea37b35de6e1",
+      "bytes": 421
+    },
+    {
+      "path": "Flairs/Default/flair_number_7.png",
+      "sha256": "7e24428f92d970a0e375f423b33beb3f6311cb2c3fad1c392c666f80f754eb34",
+      "bytes": 245
+    },
+    {
+      "path": "Flairs/Default/flair_number_7_outline.png",
+      "sha256": "cc8ef206d20fa5dba2e4b14a9b825498679c621ebf06788bf6c886a0808fd81d",
+      "bytes": 377
+    },
+    {
+      "path": "Flairs/Default/flair_number_8.png",
+      "sha256": "f648983533df5035893f54791a441977704d0707ec62065a68dd653c5e7a7f0e",
+      "bytes": 263
+    },
+    {
+      "path": "Flairs/Default/flair_number_8_outline.png",
+      "sha256": "60053e896520d54ab2f1fc7faa6c0985d20f1e9da57fc94179fef438b00bc008",
+      "bytes": 405
+    },
+    {
+      "path": "Flairs/Default/flair_number_9.png",
+      "sha256": "cb23164c61ce2b5e52e7fe522c4066a923d905216d36e14022ed6e1efd4c3b7d",
+      "bytes": 285
+    },
+    {
+      "path": "Flairs/Default/flair_number_9_outline.png",
+      "sha256": "93eb25bb2b0222d532f45d10c91559173e1c8043fa7b4009cf6f65dc6623bcf1",
+      "bytes": 436
+    },
+    {
+      "path": "Flairs/Default/flair_plus.png",
+      "sha256": "71668e1dbc8490bbdb9454ed8270d453293fce137956d0414089f18045499ddc",
+      "bytes": 116
+    },
+    {
+      "path": "Flairs/Default/flair_small_check.png",
+      "sha256": "74d0c2a7c309530581e76856994f57971879ea10c6ccffd58e5e033ccbd62de3",
+      "bytes": 352
+    },
+    {
+      "path": "Flairs/Default/flair_small_check_outline.png",
+      "sha256": "dc5d989a8eb9a8180eb8a1def42a0b732d00ce02df06b625627e042fb6b2a080",
+      "bytes": 537
+    },
+    {
+      "path": "Flairs/Default/flair_small_cross.png",
+      "sha256": "e300eeb76b64ea151bdc6f63ab84a887f475610cd2bbea492c1f5fcdcc34d4a0",
+      "bytes": 232
+    },
+    {
+      "path": "Flairs/Default/flair_small_cross_outline.png",
+      "sha256": "333cbae7f8f478dc892d48958d5d83aa29b1a36eb51305922e8108a41649db15",
+      "bytes": 381
+    },
+    {
+      "path": "Flairs/Default/flair_small_disabled.png",
+      "sha256": "e449c6202e06b77f41610f16aa84c974cac8cbe3a0f91bb16005ff4221ee7c02",
+      "bytes": 364
+    },
+    {
+      "path": "Flairs/Default/flair_small_disabled_outline.png",
+      "sha256": "b4b6c425cee4949c1f823c6ac8bd72bc52a40a671003900514ac47f41f7755f0",
+      "bytes": 544
+    },
+    {
+      "path": "Flairs/Default/flair_small_info.png",
+      "sha256": "060da108f3d929bdeee36ccdad63aa8e3622d49ea80a10fe70514aa77712df26",
+      "bytes": 332
+    },
+    {
+      "path": "Flairs/Default/flair_small_info_outline.png",
+      "sha256": "8033c73e65825a9af01c6b1e9611934d0eafac47bc9e9d14584c148ccaf481ec",
+      "bytes": 505
+    },
+    {
+      "path": "Flairs/Default/flair_small_rotate.png",
+      "sha256": "36c4b1d66792f0756c4e7585b869d28d2c00f1c2821218187809776bbd25c048",
+      "bytes": 319
+    },
+    {
+      "path": "Flairs/Default/flair_small_rotate_outline.png",
+      "sha256": "4a0f25fcc2460ca8f5dc10c5dabb118efb9e843dbd7034d1e364134df3353bf7",
+      "bytes": 491
+    },
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    }
+  ],
+  "main": "Flairs/Default/flair_plus.png",
+  "engine_ready": true,
+  "notes": [
+    "94 of 4667 files of the archive kept"
+  ]
+}

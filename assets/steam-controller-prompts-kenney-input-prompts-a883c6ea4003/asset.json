@@ -1,0 +1,546 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "steam-controller-prompts-kenney-input-prompts-a883c6ea4003",
+  "kind": "prompt",
+  "name": "Steam Controller prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "input-prompt",
+    "kenney",
+    "steam"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l1.png",
+      "sha256": "800473d9d567c6b73ef2c96cfa6595914cbe931147a603048ea0ab6eb93672a7",
+      "bytes": 322
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l1_outline.png",
+      "sha256": "866d2e2e7c816ab823c8692d047581d9cd94dd4387a1d2fd3d701c3bffa6c0d4",
+      "bytes": 389
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l2.png",
+      "sha256": "351600f87c07439936a643cadd40a41d56554ed261539049044eefe848d88adb",
+      "bytes": 401
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l2_outline.png",
+      "sha256": "0a1278686257496810a61637a1cb48e23811eeec6b58ec04297881a510d7ebb8",
+      "bytes": 476
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l4.png",
+      "sha256": "d9c67e0448106cf24598b307b09ec5bd711ba0d390ef81e6fd5d24dcaeaf9934",
+      "bytes": 308
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l4_outline.png",
+      "sha256": "2badfec9a45fcc4057bce019015b4812d1a6330d1bdd11e125e47e0997099451",
+      "bytes": 357
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l5.png",
+      "sha256": "ed21c1dcb7c3b72477c5e03a7172056be0c96fda49d54ef82f9a9907c7cd17ce",
+      "bytes": 332
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_l5_outline.png",
+      "sha256": "80efa937caa394680e22a8eaa0f8f8c07c33878197096aa63d6551b85edd5b23",
+      "bytes": 376
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_options.png",
+      "sha256": "af52063894c6f2e09777d0e32f4e2853511ca60dd870f701b4d8d5d71e021ad8",
+      "bytes": 275
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_options_outline.png",
+      "sha256": "d3d00234ff758f49c88e335203ea20add4a50b4f7c9ad6a266671192e57c42d6",
+      "bytes": 331
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_quickaccess.png",
+      "sha256": "5e92d75ddc38bc2d8764b8b0ec015758bf85ead3ca190889e0be2df32e8cb575",
+      "bytes": 348
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_quickaccess_outline.png",
+      "sha256": "cd5be51bbe1e9e0cc9889be17110327736ae24eac22302ea8f166105b077a61b",
+      "bytes": 403
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r1.png",
+      "sha256": "8874d68511054f3a04ca48a2d913115f37b631b0d75f1198cef763cbc67026a2",
+      "bytes": 384
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r1_outline.png",
+      "sha256": "dc401ee8ed46b2697611d48d831208991e8445a727c348567e1dc34d741508d0",
+      "bytes": 447
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r2.png",
+      "sha256": "c1976e59c8f8fea10e84ad975cffb9da08c1215025476bb13c1a6df0b250659b",
+      "bytes": 443
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r2_outline.png",
+      "sha256": "9dc9666e4f160d01bc2e41759dc16ce479afcf8c11e788b46451cb58c292d0ed",
+      "bytes": 508
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r4.png",
+      "sha256": "63c9b9f5100821197739938f3b9ed6e37a5af4b6c5813599372e61fb7d8fc867",
+      "bytes": 365
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r4_outline.png",
+      "sha256": "6e4ec004106444c6960cab412742b42c6951945f1f7eb78bec22e1ea54caa714",
+      "bytes": 412
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r5.png",
+      "sha256": "a3c9f0fbf6553566dc119b5761b6c1093eafcd87f5ed17a594955555928d56d6",
+      "bytes": 382
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_r5_outline.png",
+      "sha256": "b8309a20f82174090510b56d7dce69583d4fd367df4da5f2788ee300fdbfce4f",
+      "bytes": 425
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_view.png",
+      "sha256": "7c57ddfd8bac9f1073b03422d759396f6bd98c86f9a5a6cd43ae0feb9b5abdec",
+      "bytes": 301
+    },
+    {
+      "path": "Steam Controller/Default/controller_button_view_outline.png",
+      "sha256": "835f057408550d3b49cb65a308c5cfa5c52c5668ebe857e6ace174292dd02b52",
+      "bytes": 352
+    },
+    {
+      "path": "Steam Controller/Default/controller_icon.png",
+      "sha256": "6eb8e9e2d5f3b7e2048b9d7e533dcb5fb07533aaa8675402e78cb65f7fa02bfe",
+      "bytes": 629
+    },
+    {
+      "path": "Steam Controller/Default/controller_icon_outline.png",
+      "sha256": "669037333e05db429a443edad2381c1f3e1272004125909f180fd790d31147b9",
+      "bytes": 812
+    },
+    {
+      "path": "Steam Controller/Default/controller_lg.png",
+      "sha256": "0c68a7a10378ee534c0a64807f061d29d54f0ca1fdf69c708685ead0226497b4",
+      "bytes": 485
+    },
+    {
+      "path": "Steam Controller/Default/controller_lg_gradient.png",
+      "sha256": "d09f1853987233ccb9f470f2ba997f171ff162aae73a4253706e9964bba1b269",
+      "bytes": 446
+    },
+    {
+      "path": "Steam Controller/Default/controller_lg_gradient_outline.png",
+      "sha256": "c1b9ad64179fe3a6e8f40c459d4820bec754e50246d3b727abd99c1343fc25dd",
+      "bytes": 549
+    },
+    {
+      "path": "Steam Controller/Default/controller_lg_outline.png",
+      "sha256": "b34c0421693aa3af96aa9c752e8d6c4748b1665149368db620eb28035261cde0",
+      "bytes": 583
+    },
+    {
+      "path": "Steam Controller/Default/controller_rg.png",
+      "sha256": "6f0bc5c02021b7bfea559625ed7424de1b0c26366f938289768d47ecd2844c9b",
+      "bytes": 518
+    },
+    {
+      "path": "Steam Controller/Default/controller_rg_gradient.png",
+      "sha256": "dbbaa08bf4fb391203b999f96d3f33251d2e2d22ee013993583b01f70f708bd8",
+      "bytes": 487
+    },
+    {
+      "path": "Steam Controller/Default/controller_rg_gradient_outline.png",
+      "sha256": "dd76655061c1631c9c842d54747c2c0604642bd36d34793e5de5aeae6bb7e8f5",
+      "bytes": 584
+    },
+    {
+      "path": "Steam Controller/Default/controller_rg_outline.png",
+      "sha256": "e481ea158efca85ed36ed1a5c0259ca4baf1df479fd27c26ed1d4ad7369182ec",
+      "bytes": 614
+    },
+    {
+      "path": "Steam Controller/Default/controller_steam.png",
+      "sha256": "566137c6c09a2066b01673335aee7b307146dab5805d19022626a9bb21be4086",
+      "bytes": 484
+    },
+    {
+      "path": "Steam Controller/Default/controller_steam_new.png",
+      "sha256": "0f4eb48bb71ae9e8e1578f6cc72208338e9347b3e88bdcf4fde92127d73a1bc5",
+      "bytes": 492
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_back_icon.png",
+      "sha256": "dc02e47f73bbab98620e2e06542dcd9901e20119d4c04bea976f1bfe6ef39b9e",
+      "bytes": 371
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_back_icon_outline.png",
+      "sha256": "3b50e39354ab7fe80e6a90248b6ba13438757564f32798cb8bd08924623069b9",
+      "bytes": 444
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_a.png",
+      "sha256": "e4158c16e2aca817503819bba998dc4d749327b8168ddd9dd19090860563badf",
+      "bytes": 491
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_a_outline.png",
+      "sha256": "6a8858a5708fd695e5ee6b48d0580c9cb201c2fb89817d425e8465322d4caf10",
+      "bytes": 605
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_b.png",
+      "sha256": "89292cbfe1bd0eb977021e43281bd3e2be8dde35754b65f4b16b3a6d39355343",
+      "bytes": 465
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_b_outline.png",
+      "sha256": "0db94d3c4a5bec5d77a52c42091fcf2814f02118d40b8249e22b3f26227783ad",
+      "bytes": 584
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_x.png",
+      "sha256": "1f33f62d907046f5c3a5d3e1b5171d68f30d46c9a81c2424e4e5e5d817636a70",
+      "bytes": 512
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_x_outline.png",
+      "sha256": "ba25ce3106e9a4755f2d36144872babb3b8e721f397178b85c1a415ddcc04743",
+      "bytes": 632
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_y.png",
+      "sha256": "b094eed6dca5de043597e7b3b24caf89d811a3e7711ebdf831992f70aa711a99",
+      "bytes": 475
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_color_y_outline.png",
+      "sha256": "f1d7a5bb019f0b048360c044df819639c5b82c338a8d2cd4b10973e00a8d7cbb",
+      "bytes": 601
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_lp.png",
+      "sha256": "5abe9ec02931c542c838db72bca34e118e10cc451bd9a9881b01ec82f49f07ce",
+      "bytes": 481
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_lp_outline.png",
+      "sha256": "c10b3e2d88f95bf07ff8221fb62bec24ddd0d5e6b9b115471262269bdf19ecf4",
+      "bytes": 584
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_rp.png",
+      "sha256": "760854091841733831902443c9d8588788b43d481a59aa12d603862065177ee5",
+      "bytes": 479
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_rp_outline.png",
+      "sha256": "71280b72f34907d960afa1be05e8214755adceac56492a0d7f23fd023d42bf40",
+      "bytes": 606
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_start_icon.png",
+      "sha256": "ef57b19007a805cd522da2d0785eac27c8e07bc985dbccb7ae0e975ade477528",
+      "bytes": 369
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_start_icon_outline.png",
+      "sha256": "82ea68c48d584f1f0824501907f1375fed307c1be1a5b344f89e8abf96c67bf1",
+      "bytes": 443
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Steam Controller/Default/steam_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad.png",
+      "sha256": "0c25146c1378235245b4764952ebfac03d8df3ac21c0a503ba4e2258bca88861",
+      "bytes": 479
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_all.png",
+      "sha256": "2cf55f009835877767a42a52bd5e370a1a6f8ebe533af6e47305bf05ad16fd4b",
+      "bytes": 526
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_down.png",
+      "sha256": "b84a13995f9000967018963ef634d0091511084b88cfba7b5f6042aa434659f4",
+      "bytes": 517
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_down_outline.png",
+      "sha256": "38c24febb77de9999e3fed5a519df43890a3cf3cffcf262ec86ac2d8cc266e42",
+      "bytes": 637
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_horizontal.png",
+      "sha256": "d7c0df0f9a8a42bf0bbb6481b259f8fb3e733e8dfeba25791fa1dbc9b559662f",
+      "bytes": 535
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_horizontal_outline.png",
+      "sha256": "ec1db58ccdfd65fca8c3acdadd626eebd67c9ba560ac09b01b8efd7c43b07b29",
+      "bytes": 655
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_left.png",
+      "sha256": "2810f91d1cf54d01443a276fb26c3fe779ede165a33fa0ed90b30f381cadeed4",
+      "bytes": 528
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_left_outline.png",
+      "sha256": "18662afc753f4ad7c8b38c550bfa3c7131de0614c1d93b2ff0f7daba20f84f7c",
+      "bytes": 652
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_none.png",
+      "sha256": "957f37485f79eae787de516a30554cedb86626b92f02b58bb78c6f4f5eff7b47",
+      "bytes": 599
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_right.png",
+      "sha256": "cc421403e984505ce45b86ae7b09798450ffdd9384a43284f39e2e3bccbb5966",
+      "bytes": 528
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_right_outline.png",
+      "sha256": "ef159491b4eb465a08ff5d7876ba84d4e333b9058eeea601386d3cb4b833bf37",
+      "bytes": 648
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_up.png",
+      "sha256": "84317510391187b4918185027f65baa512fc9980854299dc4003a196b6d22faf",
+      "bytes": 518
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_up_outline.png",
+      "sha256": "176264dfe62a2a5b847b4828d18c6aaf2601eb253eea0087b6f4338a0104d3f3",
+      "bytes": 651
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_vertical.png",
+      "sha256": "9207840885f207a20f3ff2c28f7b002534d82b29b9fcb68be800835be35ad6fe",
+      "bytes": 528
+    },
+    {
+      "path": "Steam Controller/Default/steam_dpad_vertical_outline.png",
+      "sha256": "314576228f06c63365b1c3373e8bc2930fbb1ab3473d1b875bd102b3ac1f4333",
+      "bytes": 655
+    },
+    {
+      "path": "Steam Controller/Default/steam_lb.png",
+      "sha256": "3768cff3757e461dae7d118bc1d485838c00746a6280c5ce0ea7eef6a96d474c",
+      "bytes": 326
+    },
+    {
+      "path": "Steam Controller/Default/steam_lb_outline.png",
+      "sha256": "fa9281f6da499a43b7fae79c7b4046a08c0af320b1fa8bff228debcdc439f371",
+      "bytes": 367
+    },
+    {
+      "path": "Steam Controller/Default/steam_lg.png",
+      "sha256": "628edc735e8bb471d4b7c8590ca358c28a804c5c144aa4fe80230170598425b0",
+      "bytes": 483
+    },
+    {
+      "path": "Steam Controller/Default/steam_lg_outline.png",
+      "sha256": "c90629343dd83dc2be0aa9519645b977150e38d43c7b0b8ab9db2db2039309bc",
+      "bytes": 588
+    },
+    {
+      "path": "Steam Controller/Default/steam_lt.png",
+      "sha256": "77c6c4fd8245da18f72b011aea696c4df8d29d85b7996f234da0d3a3aa0491db",
+      "bytes": 398
+    },
+    {
+      "path": "Steam Controller/Default/steam_lt_outline.png",
+      "sha256": "acfd72154fed4691d6a4c4c06c7bcfc02e70e7e58594cd555d6bda1097eb7a44",
+      "bytes": 509
+    },
+    {
+      "path": "Steam Controller/Default/steam_pad.png",
+      "sha256": "18684186fef72ff2841d22e8c0176469e895e8504630c31c501e0600908da29f",
+      "bytes": 526
+    },
+    {
+      "path": "Steam Controller/Default/steam_pad_center.png",
+      "sha256": "83e937012cc6a6d24d1171866b7f8f5acdaed27825291a2f1ff7838ce11ab498",
+      "bytes": 603
+    },
+    {
+      "path": "Steam Controller/Default/steam_pad_down.png",
+      "sha256": "e684b04fd2a48e411d8d97d81015663480d7a751a80a619b6f373ebae91173d0",
+      "bytes": 563
+    },
+    {
+      "path": "Steam Controller/Default/steam_pad_left.png",
+      "sha256": "a4b18c36ce63d285129bc65978ce21842fc72513817044b3fa894e643b4e59dd",
+      "bytes": 554
+    },
+    {
+      "path": "Steam Controller/Default/steam_pad_right.png",
+      "sha256": "5cd6098c7ae256aef1bca6a3432ee32e595a5a83b1b1775f5476c2a3199c687d",
+      "bytes": 555
+    },
+    {
+      "path": "Steam Controller/Default/steam_pad_up.png",
+      "sha256": "82f30f9421480121600a576f480d0bd54e89be44454d506742868a8b27189280",
+      "bytes": 578
+    },
+    {
+      "path": "Steam Controller/Default/steam_rb.png",
+      "sha256": "ca13e4d8ef0c8735a04bd26312d2b92d7b0cee0999b9a478a6faa60b3cf158a1",
+      "bytes": 380
+    },
+    {
+      "path": "Steam Controller/Default/steam_rb_outline.png",
+      "sha256": "89f43a564683078ae0b033b26f1e554b541c056101fe4fe664aef0739086cdce",
+      "bytes": 415
+    },
+    {
+      "path": "Steam Controller/Default/steam_rg.png",
+      "sha256": "94dd4b9c2aebb9d183e28f2a73f828b3967494982ea440451bf1d3e44bfc5579",
+      "bytes": 514
+    },
+    {
+      "path": "Steam Controller/Default/steam_rg_outline.png",
+      "sha256": "54877cdf3970fbfc845d5a0e4de418d57fc31d184189a0c587fff16ba971a702",
+      "bytes": 620
+    },
+    {
+      "path": "Steam Controller/Default/steam_rt.png",
+      "sha256": "c11731dc2384a2b7885e78100f299058c8326df70c233e6b940a7df4f1c88a22",
+      "bytes": 447
+    },
+    {
+      "path": "Steam Controller/Default/steam_rt_outline.png",
+      "sha256": "1bb9e4cc551ad267cb9b045669d90b7dcfc00d636dddaaa27967245a01e6cc74",
+      "bytes": 557
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick.png",
+      "sha256": "ed9371cbe0ca63ae458bced08587206605c3ffb0e6d18e5d097b22dda174d4b0",
+      "bytes": 606
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_down.png",
+      "sha256": "077fd9ceada8f8042809f68d3ae39b318ed2b966c869dab398105765cc0dda8f",
+      "bytes": 647
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_horizontal.png",
+      "sha256": "fdee4195573086cbe8fca18213e810ab8f856ab5b1914cdba70fdd981251f199",
+      "bytes": 614
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_l_press.png",
+      "sha256": "098f7133beefc8e88d649f0a299ed2d77fec50662291f81d1f4e76922c16eabd",
+      "bytes": 649
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_left.png",
+      "sha256": "09678b018f004845e27958a3de773077e2ae6e874aba6a0236f3a8b1586385a5",
+      "bytes": 616
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_right.png",
+      "sha256": "2bc73d81148fec16520f7eb1bf89c8c503af436a132ddb6cde0ff6517745b2dc",
+      "bytes": 611
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_side_l.png",
+      "sha256": "d64de3294373441d0eb9cbb58bb63ee6b30f9af06c74ea8059dfff22b5a3bd6f",
+      "bytes": 317
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_up.png",
+      "sha256": "bf46ee7005c1be89d227a4f7ccce404d329006b5c0f4c4a3064c7860472ca8cd",
+      "bytes": 631
+    },
+    {
+      "path": "Steam Controller/Default/steam_stick_vertical.png",
+      "sha256": "67526b45c46d6e4e8d70cc103ac0db77f2fbcae31a5533c7011b1db5846e32ea",
+      "bytes": 674
+    }
+  ],
+  "main": "Steam Controller/Default/steam_lb.png",
+  "engine_ready": true,
+  "notes": [
+    "101 of 4667 files of the archive kept"
+  ]
+}
