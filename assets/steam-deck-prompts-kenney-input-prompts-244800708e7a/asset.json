@@ -1,0 +1,626 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "steam-deck-prompts-kenney-input-prompts-244800708e7a",
+  "kind": "prompt",
+  "name": "Steam Deck prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "input-prompt",
+    "kenney",
+    "steam-deck"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Steam Deck/Default/controller_steamdeck.png",
+      "sha256": "6a973fb3883b222f303e88648e3216e8afe875b473a8851898a12f299cafef8d",
+      "bytes": 326
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_guide.png",
+      "sha256": "ca2c9b7d250d8d03624dfb491e152f76044f1b364b913189a5e7592a4c3fa5f3",
+      "bytes": 397
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_guide_outline.png",
+      "sha256": "8879d969c4e9f18304be84d7b75688f6763c74e673c1d2ec9208d2712f1195fe",
+      "bytes": 457
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l1.png",
+      "sha256": "800473d9d567c6b73ef2c96cfa6595914cbe931147a603048ea0ab6eb93672a7",
+      "bytes": 322
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l1_outline.png",
+      "sha256": "866d2e2e7c816ab823c8692d047581d9cd94dd4387a1d2fd3d701c3bffa6c0d4",
+      "bytes": 389
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l2.png",
+      "sha256": "ee983a137e1ef8bc87562cc3cc02d0be06ec5d7600cc374b18a753a382da6756",
+      "bytes": 384
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l2_outline.png",
+      "sha256": "c5e76a26f00853141cd421a8eb35a3a450c565f9679111ec22a9c959f9e4f6df",
+      "bytes": 449
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l4.png",
+      "sha256": "d9c67e0448106cf24598b307b09ec5bd711ba0d390ef81e6fd5d24dcaeaf9934",
+      "bytes": 308
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l4_outline.png",
+      "sha256": "2badfec9a45fcc4057bce019015b4812d1a6330d1bdd11e125e47e0997099451",
+      "bytes": 357
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l5.png",
+      "sha256": "ed21c1dcb7c3b72477c5e03a7172056be0c96fda49d54ef82f9a9907c7cd17ce",
+      "bytes": 332
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_l5_outline.png",
+      "sha256": "80efa937caa394680e22a8eaa0f8f8c07c33878197096aa63d6551b85edd5b23",
+      "bytes": 376
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_options.png",
+      "sha256": "af52063894c6f2e09777d0e32f4e2853511ca60dd870f701b4d8d5d71e021ad8",
+      "bytes": 275
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_options_outline.png",
+      "sha256": "d3d00234ff758f49c88e335203ea20add4a50b4f7c9ad6a266671192e57c42d6",
+      "bytes": 331
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_quickaccess.png",
+      "sha256": "5e92d75ddc38bc2d8764b8b0ec015758bf85ead3ca190889e0be2df32e8cb575",
+      "bytes": 348
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_quickaccess_outline.png",
+      "sha256": "cd5be51bbe1e9e0cc9889be17110327736ae24eac22302ea8f166105b077a61b",
+      "bytes": 403
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r1.png",
+      "sha256": "8874d68511054f3a04ca48a2d913115f37b631b0d75f1198cef763cbc67026a2",
+      "bytes": 384
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r1_outline.png",
+      "sha256": "dc401ee8ed46b2697611d48d831208991e8445a727c348567e1dc34d741508d0",
+      "bytes": 447
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r2.png",
+      "sha256": "99fe0483847cb00a3419d93421e7127a314a78d5e65d8e93e6821ec0199f3428",
+      "bytes": 428
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r2_outline.png",
+      "sha256": "de85c8ef464de55cda6a6d8de572aadd1496db215fc610c14ba2db79f06df7af",
+      "bytes": 493
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r4.png",
+      "sha256": "63c9b9f5100821197739938f3b9ed6e37a5af4b6c5813599372e61fb7d8fc867",
+      "bytes": 365
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r4_outline.png",
+      "sha256": "6e4ec004106444c6960cab412742b42c6951945f1f7eb78bec22e1ea54caa714",
+      "bytes": 412
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r5.png",
+      "sha256": "a3c9f0fbf6553566dc119b5761b6c1093eafcd87f5ed17a594955555928d56d6",
+      "bytes": 382
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_r5_outline.png",
+      "sha256": "b8309a20f82174090510b56d7dce69583d4fd367df4da5f2788ee300fdbfce4f",
+      "bytes": 425
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_view.png",
+      "sha256": "7c57ddfd8bac9f1073b03422d759396f6bd98c86f9a5a6cd43ae0feb9b5abdec",
+      "bytes": 301
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_view_outline.png",
+      "sha256": "835f057408550d3b49cb65a308c5cfa5c52c5668ebe857e6ace174292dd02b52",
+      "bytes": 352
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad.png",
+      "sha256": "10e27b4bb02ba3f6c9994e85998fca7bc002c6dc8297f8b67e80207273b202c6",
+      "bytes": 217
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_all.png",
+      "sha256": "e1eefd481f396d4b94a84dea772be62c3a092d872c2ecfcf11457ea4c031eb60",
+      "bytes": 217
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_down.png",
+      "sha256": "8c2003bb4203d4f9dc5d0c81b0ded13771e693b260beff3673424dbe64f259b8",
+      "bytes": 248
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_down_outline.png",
+      "sha256": "596613cf0d655448a51a981216fdd82ec0b5bd1362d01a9096c969a40d738501",
+      "bytes": 265
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_horizontal.png",
+      "sha256": "0e2c4b2e2c0a2c5bba147b54d8340473590bd4ce508233dfe081a68bbf7fb860",
+      "bytes": 255
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_horizontal_outline.png",
+      "sha256": "6f65ada0d124277190e406781ea50ffc30545e8de34f5325a5710b72641cbf3c",
+      "bytes": 247
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_left.png",
+      "sha256": "ab3f8493a696309dfae0a0c9c726cf9f55de09488a685c19d8d7b424db802710",
+      "bytes": 253
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_left_outline.png",
+      "sha256": "544a4f16c9733f8b8b6a13d51a01bdac445f21be3191b9f9c6827be6c76018e7",
+      "bytes": 255
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_none.png",
+      "sha256": "f0e3f3bd8e84f8ef4dfe8bcf76bd612ac91b5afdb4332e5fc11644392b23d98a",
+      "bytes": 261
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_right.png",
+      "sha256": "b6fdb6f89e70d12aac5328f3c3dabe54897fa8a5c89809dd263b8dc8769bf311",
+      "bytes": 253
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_right_outline.png",
+      "sha256": "f3b05e79138bdd5d860c67b83827cff00e94020cd98902ec0fbde9f0a76f8ae8",
+      "bytes": 256
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_up.png",
+      "sha256": "6461372f729bf63342157927f7a2e0abe7502f8d06bd8fb9b6b29a17d2cc0599",
+      "bytes": 252
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_up_outline.png",
+      "sha256": "d1fdb4fa1901394b848506c9b933cd24292e70364cdc01388369704e2f1ed37b",
+      "bytes": 261
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_vertical.png",
+      "sha256": "b3250698250eb0b4b6544310593617c8d481074e0edb804372c679abf4d9ce74",
+      "bytes": 246
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_dpad_vertical_outline.png",
+      "sha256": "dfce14b1221967fbdc838c7e4e74eaf1cca7aaca97db586da28edc35e2b5b392",
+      "bytes": 243
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_side_l.png",
+      "sha256": "efe7e3dbc3ea6024b70eca5f0c687cbcdc365be83377eb43fd367628a9938fe3",
+      "bytes": 334
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_side_r.png",
+      "sha256": "0971c8f314a4eda959f5258b0b1f081d54caaef3c56f247dbc8a855aa0e0a5bd",
+      "bytes": 385
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad.png",
+      "sha256": "75ce5757ce33d3e5db33b828ef2716196e642f214f506baf7db806e6b5b4aefe",
+      "bytes": 232
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_all.png",
+      "sha256": "07ecf0f4e2a1d9cafce00e967836979eec549291df34d00978e0771de1757552",
+      "bytes": 571
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_all_outline.png",
+      "sha256": "d74760f8ffff82dfe05f9143106db3886658c33025f6416718497bef7edba621",
+      "bytes": 527
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_down.png",
+      "sha256": "b9aba7a636b5f81c80fbc4886416d51a99ddd5f65d952e2f122f0f25805604ca",
+      "bytes": 345
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_down_outline.png",
+      "sha256": "30ab0ff1ea93f9e81a5e533fa2e3fed9cbb20207eca5b55dfbf6ec6f19e0735a",
+      "bytes": 370
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_horizontal.png",
+      "sha256": "5d28dff5a566a21864052f8aca0fb2a76e3e6c5ab1ea9d6310d030a1ed654aea",
+      "bytes": 420
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_horizontal_outline.png",
+      "sha256": "1f64390f60c1719352b8711896c4e314758eb8ef29ce448175d07357a3336655",
+      "bytes": 428
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l.png",
+      "sha256": "0a8ca2f2cce6e6595f48dd896c5f04b71a1464ed82315b70f24148b09d2cdc5b",
+      "bytes": 243
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_all.png",
+      "sha256": "b1d4b992707b24d64d3bbc96a4a68fb5de5c0bce022591a1e4028bcf0d2db0f9",
+      "bytes": 578
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_all_outline.png",
+      "sha256": "f6ab336e7a8e633849c9b87b29cd98de45b172547a49ec494b5020b482536b70",
+      "bytes": 536
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_down.png",
+      "sha256": "332e2a22cc2d759c869d20669a9084447de6cb361ab37c95b719921da51bbca3",
+      "bytes": 355
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_down_outline.png",
+      "sha256": "5348de98bc37a8153f5e66a83a5c8aa84d05231200a640a12b4b9e63d072f591",
+      "bytes": 377
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_horizontal.png",
+      "sha256": "fad5429ca39e397d22eb7f5b0e11ac5b2163d91cb0dc4334f3d0703846a47f8d",
+      "bytes": 429
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_horizontal_outline.png",
+      "sha256": "8f40f8bac4a4adb5f49690bdb75d664a648899b16142ca03a17f3ad7762edde5",
+      "bytes": 437
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_left.png",
+      "sha256": "015d47a2e7ad9536e44349fd01cbbd9d83290c23ac30e9acde151b0cfd9f5a8c",
+      "bytes": 366
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_left_outline.png",
+      "sha256": "222638da97a242ef78ec3314a543c745e7151c21809baaf316abeb2e9540b55a",
+      "bytes": 397
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_outline.png",
+      "sha256": "e121ab6cc9aa7a20336503aa8b2a80c46f025ff3eeee14e51a98b8b97e3ebd7c",
+      "bytes": 297
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_right.png",
+      "sha256": "124d8f48190256bfef0dbd384996f7131e94e5ee259f2a9f2708028b4100c9cd",
+      "bytes": 360
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_right_outline.png",
+      "sha256": "8212107846c42d2c1ae511b7b7167ba69d5be4dd2cad6e1fe97a9e98d873e2de",
+      "bytes": 391
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_up.png",
+      "sha256": "5148ff41e133c8a76c87489fc25af469d04b8973135314d98d270d3a73474c0f",
+      "bytes": 359
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_up_outline.png",
+      "sha256": "1f85478e969595a25972cff957c746c8c331fec4bb5856d7b0ba5c8d76f0d17d",
+      "bytes": 370
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_vertical.png",
+      "sha256": "34ff6db9f6fa00d3e0208f80216541ec3b024e27dbfb0c2751bcc25ac0adf674",
+      "bytes": 422
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_l_vertical_outline.png",
+      "sha256": "00b8c90e4fcec3fb75a08f422dd4928adecb224b892ce291e4f074412b3a0f05",
+      "bytes": 416
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_left.png",
+      "sha256": "d2aecd869ae89e06942daa87d18e367e5eca58f281aeff4fce8713f94b82d403",
+      "bytes": 359
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_left_outline.png",
+      "sha256": "b74958e71f8dd2c2246370b9f66a3e624b9fa07c7fd92ad639047a72146d4914",
+      "bytes": 386
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_outline.png",
+      "sha256": "f5d292d11d15c3b0ca4efd91c7a1ac1f5154958e61889bfd7c741b88caefd2bf",
+      "bytes": 289
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r.png",
+      "sha256": "54f79b37233c3a5a216f04dafed18c0e30e58141cd0949d5403914a3bb6353b6",
+      "bytes": 339
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_all.png",
+      "sha256": "9fb663e286e310ba69351d617695835b3d01fba8c37b7f45234220a78c8a8738",
+      "bytes": 628
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_all_outline.png",
+      "sha256": "ed5a837a358de1b3345eadcbc2c1ce941a62027e07794277d88ccf25d65cbfc2",
+      "bytes": 588
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_down.png",
+      "sha256": "3daec482d9d6ccd3efd3187b48a1a529bd08523ca005211e7e777721cab9ebf8",
+      "bytes": 415
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_down_outline.png",
+      "sha256": "4b8131505d39e24517196150a8e2800e745a5eb07127ad9ba56c32fc687fd592",
+      "bytes": 443
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_horizontal.png",
+      "sha256": "beb3279d2066267e9f6375fbfe4953162b616d02f0f3486b5eaf922b6c60c192",
+      "bytes": 487
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_horizontal_outline.png",
+      "sha256": "95d885deb2bd932be568bc7897877aa6e99d67d8bdc315cc06dd829ac963b158",
+      "bytes": 490
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_left.png",
+      "sha256": "922db3a628c71e60d18dc2d93291def1603ab26f39a8536e447f706b24a7ea7b",
+      "bytes": 425
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_left_outline.png",
+      "sha256": "fac39efa2bb0839d64ea2f09fd6439d5b8daf2a02e61cd3df1688eaafdfddaab",
+      "bytes": 457
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_outline.png",
+      "sha256": "5308eaae7d81337c9c8b4854ad61ba2c0ac75f08a83c24eae70b6531049a631d",
+      "bytes": 384
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_right.png",
+      "sha256": "63242c62e0a505892506256ab0cc71321af0aec77f73ef90dcd525ead02984d2",
+      "bytes": 420
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_right_outline.png",
+      "sha256": "403b5210d532ba002c6abaa264f2897643743b8dcafc38dfb29f2a2e37fffdd9",
+      "bytes": 448
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_up.png",
+      "sha256": "ac9b6a4f29ee8002147c6759882818bc7392cbbd9ff6c231838ce8dbadd3d638",
+      "bytes": 422
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_up_outline.png",
+      "sha256": "b00032aeffabe38cff7e215cb55966024e6984ae04e6dc4ab0772f15e1f0affc",
+      "bytes": 436
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_vertical.png",
+      "sha256": "ad057128fae62e94fc040b2896abb0930a5964e80656acc3e6ceaef6657eb803",
+      "bytes": 485
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_r_vertical_outline.png",
+      "sha256": "161920e92cdf89d9d939e8ffbfbbb45a5556fd0c6d9fdc2d306ddfcd39e07d71",
+      "bytes": 482
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_right.png",
+      "sha256": "596d9aec7f6fb4793ac88fc59e7632d80d1624294c78374d8e84dc123f8fdb15",
+      "bytes": 351
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_right_outline.png",
+      "sha256": "a8634b2a928883cf4e63a1e2556ca4c9d697a138f2c99affacf6af9f3e193273",
+      "bytes": 381
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_up.png",
+      "sha256": "87dc8cfc1f7cb85792b5d5ecb82fb71b4a378ce7db5d9f7d80c4291aeba32c1f",
+      "bytes": 348
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_up_outline.png",
+      "sha256": "5e1d8585905cca655381e6138587c8fee60b2a76136191f04a0830966076aabf",
+      "bytes": 360
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_vertical.png",
+      "sha256": "353245131c2cf016a39627181c322877912298c84907d8e5577c092cff4c83f3",
+      "bytes": 412
+    },
+    {
+      "path": "Steam Deck/Default/steamdeck_trackpad_vertical_outline.png",
+      "sha256": "e8b72769b0df309d332e77a1e9badf024fea0a756b48d566e901e8aa4bbe8b12",
+      "bytes": 406
+    }
+  ],
+  "main": "Steam Deck/Default/steamdeck_dpad.png",
+  "engine_ready": true,
+  "notes": [
+    "117 of 4667 files of the archive kept"
+  ]
+}

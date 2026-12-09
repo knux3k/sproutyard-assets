@@ -1,0 +1,185 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "touch-prompts-kenney-input-prompts-a57dd91c0a2c",
+  "kind": "prompt",
+  "name": "Touch prompts (Kenney Input Prompts)",
+  "tags": [
+    "input-prompt",
+    "kenney",
+    "touch"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Touch/Default/touch_finger_one.png",
+      "sha256": "49a437abfa095e7ddc41efffd20918e6eb310ef7db883762a0e0e6e813266ff4",
+      "bytes": 342
+    },
+    {
+      "path": "Touch/Default/touch_finger_two.png",
+      "sha256": "fd64666dc7f35e5d16f22378225eb124690d957116cb9887de2282f562fa4806",
+      "bytes": 356
+    },
+    {
+      "path": "Touch/Default/touch_hand_closed.png",
+      "sha256": "3526a049f789bff27e48422571dbbe479097e1611ee8fdac25dfc1bba0cf4f0b",
+      "bytes": 298
+    },
+    {
+      "path": "Touch/Default/touch_hand_open.png",
+      "sha256": "dc3e5e7cc6c0d8a6711472f07afa9b7e87da84d611207a65504011c92cddc4a6",
+      "bytes": 377
+    },
+    {
+      "path": "Touch/Default/touch_rotate_left.png",
+      "sha256": "fb6a56f008dd225c2c9a7926661409b106f3a8261e220d9448d663b8729e4c7b",
+      "bytes": 443
+    },
+    {
+      "path": "Touch/Default/touch_rotate_right.png",
+      "sha256": "875e2c0241cb0e3d81c57159eb86964c155b264b7764331304f7ec28eee8144a",
+      "bytes": 449
+    },
+    {
+      "path": "Touch/Default/touch_swipe_down.png",
+      "sha256": "b9a5e8dc56c3f39c2bbaed6a53d553b0e1d36385089569a61e86521652427794",
+      "bytes": 371
+    },
+    {
+      "path": "Touch/Default/touch_swipe_horizontal.png",
+      "sha256": "06b2ade093593ce22aa9c9f3b4932f5fcbcc640acfda0b09ddae43c00c16bb7e",
+      "bytes": 407
+    },
+    {
+      "path": "Touch/Default/touch_swipe_left.png",
+      "sha256": "b146a86952c8ec0eea4ee01b94f15500b30beb5fed272a182627e91fb975a0bf",
+      "bytes": 370
+    },
+    {
+      "path": "Touch/Default/touch_swipe_move.png",
+      "sha256": "966b96e5d082ef921a35fbea56fc9bd0e75707d9b8cac6265e408867f17de066",
+      "bytes": 471
+    },
+    {
+      "path": "Touch/Default/touch_swipe_right.png",
+      "sha256": "644e59eaa5ae08713eb10be05e0ed211423dbdc16ebfb4c239ed260a2981d0c4",
+      "bytes": 376
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_down.png",
+      "sha256": "676ec6ce28407f274c35c802d43b8d0423f873b0ee01f932328c6ca97623c03b",
+      "bytes": 383
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_horizontal.png",
+      "sha256": "014c8a1f163aeaf999feb5c7231deb92704fc0003aa8a032be146c6a049c2942",
+      "bytes": 427
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_left.png",
+      "sha256": "104969544ad3994176a57e5fb4584d03f70edac2c203fccc80163b42e9ce25db",
+      "bytes": 386
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_move.png",
+      "sha256": "9121a2c5c3dd4d81f49b2bf8608730497dad67a1c11947c696a1e41ccec81ab8",
+      "bytes": 466
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_right.png",
+      "sha256": "32cec3c894aa9a0c9f0f7c533b31725298ed65ea90fc0e20c1cb7781d77faaf8",
+      "bytes": 389
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_up.png",
+      "sha256": "8531e087ef811276efa360f0449e607720d2af9324820c73d0df4d3dc0d848f3",
+      "bytes": 390
+    },
+    {
+      "path": "Touch/Default/touch_swipe_two_vertical.png",
+      "sha256": "06a44dd2ab50e604e877606d76f00e6b44b48196143a01455da4f70537b1df22",
+      "bytes": 422
+    },
+    {
+      "path": "Touch/Default/touch_swipe_up.png",
+      "sha256": "9c18cff34da4f931cab9154653c1b1092c97fcdc1ecc15c14f23dc228051710b",
+      "bytes": 371
+    },
+    {
+      "path": "Touch/Default/touch_swipe_vertical.png",
+      "sha256": "e635c966b4f7134f321c3f0bea2940cd89e3882cbc5445581a4c413314824147",
+      "bytes": 402
+    },
+    {
+      "path": "Touch/Default/touch_tap.png",
+      "sha256": "0ec747c16b98595d7dd3155316b9eac1ef9f2d074e8792d66c6f84504523620d",
+      "bytes": 468
+    },
+    {
+      "path": "Touch/Default/touch_tap_double.png",
+      "sha256": "9ca392aa453338c9702b052c470beab356d3dff3167a2bded9d40235edede195",
+      "bytes": 590
+    },
+    {
+      "path": "Touch/Default/touch_tap_hold.png",
+      "sha256": "269f7589a63c5f476c0a0c8e6f569317e5669b4831b57d38b0010de46002eb1f",
+      "bytes": 464
+    },
+    {
+      "path": "Touch/Default/touch_two.png",
+      "sha256": "05e030aa8000564aa6f0a9bda842aa1d4a3674fc48083403604c6e643229ca3c",
+      "bytes": 461
+    },
+    {
+      "path": "Touch/Default/touch_two_double.png",
+      "sha256": "b1af9b0d3bafb4a1705aa38135840b761f03f4e2629f34989ac786281ccba89b",
+      "bytes": 576
+    },
+    {
+      "path": "Touch/Default/touch_two_hold.png",
+      "sha256": "ef99e5f519ec9ced302fc6334410da4d37ca0c49df2f66fbebd496d854099738",
+      "bytes": 490
+    },
+    {
+      "path": "Touch/Default/touch_zoom_in.png",
+      "sha256": "e6bdab3671d9ed6af484b4c07bafc3a8be2c65ee0be46d29becd22e2d9d210a0",
+      "bytes": 494
+    },
+    {
+      "path": "Touch/Default/touch_zoom_out.png",
+      "sha256": "5515ba11d270d25dfa9a4131e5c8eaa7c37b73d9f87af1d15fdb86366f09007f",
+      "bytes": 521
+    }
+  ],
+  "main": "Touch/Default/touch_tap.png",
+  "engine_ready": true,
+  "notes": [
+    "29 of 4667 files of the archive kept"
+  ]
+}

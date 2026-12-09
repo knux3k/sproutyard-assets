@@ -1,6 +1,6 @@
-# Marionette CC0 asset pool
+# Sproutyard CC0 asset pool
 
-Public pool of CC0 (public domain) assets for the [Marionette](https://github.com/knux3k/marionette)
+Public pool of CC0 (public domain) assets for the [Sproutyard](https://github.com/knux3k/sproutyard)
 game engine: textures, models, materials and sounds that anyone may use for anything, with no
 credit required.
 
@@ -15,15 +15,15 @@ by an AI provider is accepted (rules: engine `docs/ai/ASSETS-AND-LICENSES.md`, d
 Clone this repository, then point the engine at it in one of three ways:
 
 - per operation: `"pool": "<path to this checkout>"`
-- environment: `MARIONETTE_POOL=<path>`
+- environment: `SPROUTYARD_POOL=<path>`
 - user config file: `"cc0_pool": "<path>"`
 
 Then `asset_search` looks here after the project's files and your owned library, and
 `pool_fetch` copies an asset into a project:
 
 ```sh
-marionette op asset_search '{"query": "bricks"}'
-marionette op pool_fetch '{"id": "red-bricks"}'
+sproutyard op asset_search '{"query": "bricks"}'
+sproutyard op pool_fetch '{"id": "red-bricks"}'
 ```
 
 ## Layout

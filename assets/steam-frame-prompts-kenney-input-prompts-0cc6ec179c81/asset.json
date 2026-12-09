@@ -1,0 +1,371 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "steam-frame-prompts-kenney-input-prompts-0cc6ec179c81",
+  "kind": "prompt",
+  "name": "Steam Frame prompts (Kenney Input Prompts)",
+  "tags": [
+    "input-prompt",
+    "kenney",
+    "steam-frame",
+    "vr"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Steam Frame/Default/controller_frame_left.png",
+      "sha256": "10117283fdfb32592f14135293602555451072b73aed49e20e6707295b86f1ad",
+      "bytes": 599
+    },
+    {
+      "path": "Steam Frame/Default/controller_frame_left_letter.png",
+      "sha256": "54a5fa5d15a08a3f0b3e50eae1e443d799f37b956090de4dcbefcf82ece6d016",
+      "bytes": 542
+    },
+    {
+      "path": "Steam Frame/Default/controller_frame_right.png",
+      "sha256": "e42fbd1722696ca6891666c31a2a3a935af0863efc9db1949029a467927ac7ff",
+      "bytes": 596
+    },
+    {
+      "path": "Steam Frame/Default/controller_frame_right_letter.png",
+      "sha256": "5adf99eac3d055820636ba3ceb26461bee3b6d1b165a1bc77aa020684b742380",
+      "bytes": 575
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_l1.png",
+      "sha256": "800473d9d567c6b73ef2c96cfa6595914cbe931147a603048ea0ab6eb93672a7",
+      "bytes": 322
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_l1_outline.png",
+      "sha256": "866d2e2e7c816ab823c8692d047581d9cd94dd4387a1d2fd3d701c3bffa6c0d4",
+      "bytes": 389
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_l2.png",
+      "sha256": "ee983a137e1ef8bc87562cc3cc02d0be06ec5d7600cc374b18a753a382da6756",
+      "bytes": 384
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_l2_outline.png",
+      "sha256": "c5e76a26f00853141cd421a8eb35a3a450c565f9679111ec22a9c959f9e4f6df",
+      "bytes": 449
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_options.png",
+      "sha256": "af52063894c6f2e09777d0e32f4e2853511ca60dd870f701b4d8d5d71e021ad8",
+      "bytes": 275
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_options_outline.png",
+      "sha256": "d3d00234ff758f49c88e335203ea20add4a50b4f7c9ad6a266671192e57c42d6",
+      "bytes": 331
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_r1.png",
+      "sha256": "8874d68511054f3a04ca48a2d913115f37b631b0d75f1198cef763cbc67026a2",
+      "bytes": 384
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_r1_outline.png",
+      "sha256": "dc401ee8ed46b2697611d48d831208991e8445a727c348567e1dc34d741508d0",
+      "bytes": 447
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_r2.png",
+      "sha256": "99fe0483847cb00a3419d93421e7127a314a78d5e65d8e93e6821ec0199f3428",
+      "bytes": 428
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_r2_outline.png",
+      "sha256": "de85c8ef464de55cda6a6d8de572aadd1496db215fc610c14ba2db79f06df7af",
+      "bytes": 493
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_view.png",
+      "sha256": "7c57ddfd8bac9f1073b03422d759396f6bd98c86f9a5a6cd43ae0feb9b5abdec",
+      "bytes": 301
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_view_outline.png",
+      "sha256": "835f057408550d3b49cb65a308c5cfa5c52c5668ebe857e6ace174292dd02b52",
+      "bytes": 352
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Steam Frame/Default/frame_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad.png",
+      "sha256": "10e27b4bb02ba3f6c9994e85998fca7bc002c6dc8297f8b67e80207273b202c6",
+      "bytes": 217
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_all.png",
+      "sha256": "e1eefd481f396d4b94a84dea772be62c3a092d872c2ecfcf11457ea4c031eb60",
+      "bytes": 217
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_down.png",
+      "sha256": "8c2003bb4203d4f9dc5d0c81b0ded13771e693b260beff3673424dbe64f259b8",
+      "bytes": 248
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_down_outline.png",
+      "sha256": "596613cf0d655448a51a981216fdd82ec0b5bd1362d01a9096c969a40d738501",
+      "bytes": 265
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_horizontal.png",
+      "sha256": "0e2c4b2e2c0a2c5bba147b54d8340473590bd4ce508233dfe081a68bbf7fb860",
+      "bytes": 255
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_horizontal_outline.png",
+      "sha256": "6f65ada0d124277190e406781ea50ffc30545e8de34f5325a5710b72641cbf3c",
+      "bytes": 247
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_left.png",
+      "sha256": "ab3f8493a696309dfae0a0c9c726cf9f55de09488a685c19d8d7b424db802710",
+      "bytes": 253
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_left_outline.png",
+      "sha256": "544a4f16c9733f8b8b6a13d51a01bdac445f21be3191b9f9c6827be6c76018e7",
+      "bytes": 255
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_none.png",
+      "sha256": "f0e3f3bd8e84f8ef4dfe8bcf76bd612ac91b5afdb4332e5fc11644392b23d98a",
+      "bytes": 261
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_right.png",
+      "sha256": "b6fdb6f89e70d12aac5328f3c3dabe54897fa8a5c89809dd263b8dc8769bf311",
+      "bytes": 253
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_right_outline.png",
+      "sha256": "f3b05e79138bdd5d860c67b83827cff00e94020cd98902ec0fbde9f0a76f8ae8",
+      "bytes": 256
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_up.png",
+      "sha256": "6461372f729bf63342157927f7a2e0abe7502f8d06bd8fb9b6b29a17d2cc0599",
+      "bytes": 252
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_up_outline.png",
+      "sha256": "d1fdb4fa1901394b848506c9b933cd24292e70364cdc01388369704e2f1ed37b",
+      "bytes": 261
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_vertical.png",
+      "sha256": "b3250698250eb0b4b6544310593617c8d481074e0edb804372c679abf4d9ce74",
+      "bytes": 246
+    },
+    {
+      "path": "Steam Frame/Default/frame_dpad_vertical_outline.png",
+      "sha256": "dfce14b1221967fbdc838c7e4e74eaf1cca7aaca97db586da28edc35e2b5b392",
+      "bytes": 243
+    },
+    {
+      "path": "Steam Frame/Default/frame_icon.png",
+      "sha256": "6eb8e9e2d5f3b7e2048b9d7e533dcb5fb07533aaa8675402e78cb65f7fa02bfe",
+      "bytes": 629
+    },
+    {
+      "path": "Steam Frame/Default/frame_icon_outline.png",
+      "sha256": "669037333e05db429a443edad2381c1f3e1272004125909f180fd790d31147b9",
+      "bytes": 812
+    },
+    {
+      "path": "Steam Frame/Default/frame_lg.png",
+      "sha256": "628edc735e8bb471d4b7c8590ca358c28a804c5c144aa4fe80230170598425b0",
+      "bytes": 483
+    },
+    {
+      "path": "Steam Frame/Default/frame_lg_outline.png",
+      "sha256": "c90629343dd83dc2be0aa9519645b977150e38d43c7b0b8ab9db2db2039309bc",
+      "bytes": 588
+    },
+    {
+      "path": "Steam Frame/Default/frame_rg.png",
+      "sha256": "94dd4b9c2aebb9d183e28f2a73f828b3967494982ea440451bf1d3e44bfc5579",
+      "bytes": 514
+    },
+    {
+      "path": "Steam Frame/Default/frame_rg_outline.png",
+      "sha256": "54877cdf3970fbfc845d5a0e4de418d57fc31d184189a0c587fff16ba971a702",
+      "bytes": 620
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_side_l.png",
+      "sha256": "efe7e3dbc3ea6024b70eca5f0c687cbcdc365be83377eb43fd367628a9938fe3",
+      "bytes": 334
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_side_r.png",
+      "sha256": "0971c8f314a4eda959f5258b0b1f081d54caaef3c56f247dbc8a855aa0e0a5bd",
+      "bytes": 385
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Steam Frame/Default/frame_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    }
+  ],
+  "main": "Steam Frame/Default/frame_lg.png",
+  "engine_ready": true,
+  "notes": [
+    "66 of 4667 files of the archive kept"
+  ]
+}

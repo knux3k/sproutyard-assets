@@ -1,0 +1,50 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "kenney-mini-square-mono-kenney-fonts-3d31effa7cb6",
+  "kind": "font",
+  "name": "Kenney Mini Square Mono (Kenney Fonts)",
+  "tags": [
+    "kenney",
+    "mono",
+    "pixel"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 98402691e89c968502be5d2392c0de86bc787dd49f961fbb799e22c3bbb434e2)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/kenney-fonts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "Fonts/Kenney Mini Square Mono.ttf",
+      "sha256": "2b56b47d5d4525f6e2665ec137b5bd29ced7105584147d11942b3c07110a1545",
+      "bytes": 24612
+    },
+    {
+      "path": "License.txt",
+      "sha256": "98402691e89c968502be5d2392c0de86bc787dd49f961fbb799e22c3bbb434e2",
+      "bytes": 564
+    }
+  ],
+  "main": "Fonts/Kenney Mini Square Mono.ttf",
+  "engine_ready": true,
+  "notes": [
+    "2 of 13 files of the archive kept"
+  ]
+}
