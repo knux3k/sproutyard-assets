@@ -1,0 +1,570 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "game-icons-white-kenney-game-icons-551bfd3f8297",
+  "kind": "icon",
+  "name": "Game icons white (Kenney Game Icons)",
+  "tags": [
+    "kenney",
+    "ui",
+    "white"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`license.txt` states CC0 / public domain (sha256 68a86b3a620be3366d6dc28a4a8ffb8d5de12e0b86b5199c86e51fc617e29a49)",
+        "at": "license.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/game-icons",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "PNG/White/1x/arrowDown.png",
+      "sha256": "f54d6874938d1fb929664a5fb413358671e75ab0589f1000136a81275a5d986c",
+      "bytes": 15114
+    },
+    {
+      "path": "PNG/White/1x/arrowLeft.png",
+      "sha256": "adaef17648b73f7c71cfc0cd35baa387f977b289e97ff2c68508e73bfd0ee795",
+      "bytes": 15123
+    },
+    {
+      "path": "PNG/White/1x/arrowRight.png",
+      "sha256": "2290b5633ee4848a6df1db3da44b13143340346bb6830d44309b699039d2a932",
+      "bytes": 15114
+    },
+    {
+      "path": "PNG/White/1x/arrowUp.png",
+      "sha256": "f7b8504967fd23140dc25ab8645a6b5feba126262c1a374132cb9044619f88b7",
+      "bytes": 15072
+    },
+    {
+      "path": "PNG/White/1x/audioOff.png",
+      "sha256": "859dec7d01a1663a9bdc85ba397bb22e6d068ea0d3a01dd6f27ea44b5bb4a7f9",
+      "bytes": 15096
+    },
+    {
+      "path": "PNG/White/1x/audioOn.png",
+      "sha256": "f6b0ce8d046e775cfeda2bc810d980ae4851185e44d1b0a89eaf8e5d482bfd47",
+      "bytes": 15232
+    },
+    {
+      "path": "PNG/White/1x/backward.png",
+      "sha256": "1d1fb1f1dab884af1c60f173843e02fe3a5862650d001165cb791eb40036280b",
+      "bytes": 15112
+    },
+    {
+      "path": "PNG/White/1x/barsHorizontal.png",
+      "sha256": "f734e1178e305be304bf6103bbdfa50ba080f6a079754241ccdf0fbfecb3315d",
+      "bytes": 15024
+    },
+    {
+      "path": "PNG/White/1x/barsVertical.png",
+      "sha256": "b276631ab68ef8955487169e5b98ed9ef8f36556f6dc90904ff3a056c822f74f",
+      "bytes": 15020
+    },
+    {
+      "path": "PNG/White/1x/basket.png",
+      "sha256": "9c7f824cb510fd1df0d5c1b52f6d3cb158037907756bd97a4a54e2e87b272ad3",
+      "bytes": 15216
+    },
+    {
+      "path": "PNG/White/1x/button1.png",
+      "sha256": "b7874d60e291183847aed4032ade65fd39036b357f2c7d2e4559807a98dde075",
+      "bytes": 15309
+    },
+    {
+      "path": "PNG/White/1x/button2.png",
+      "sha256": "d744d4fd2ab206ff25b4167e379e7a9c9323f62056f3b7f9e8905cc7f4407168",
+      "bytes": 15381
+    },
+    {
+      "path": "PNG/White/1x/button3.png",
+      "sha256": "a250abb0c9df56789a2891356d92bd44eb77e52df1d80e35c7ae3de6e722d3ec",
+      "bytes": 15376
+    },
+    {
+      "path": "PNG/White/1x/buttonA.png",
+      "sha256": "56fea3959f70dc070060ace2ac2e5ee72c210b059307191a969674a2041c3295",
+      "bytes": 15393
+    },
+    {
+      "path": "PNG/White/1x/buttonB.png",
+      "sha256": "67bcdd5505779001fdaa71088c1d7b3e1322c42d309b543e3e3d2fccb20796be",
+      "bytes": 15381
+    },
+    {
+      "path": "PNG/White/1x/buttonL.png",
+      "sha256": "725cc2e84eb33f002aafe2a14b917f7fd93be1d7958752ff317d4d46c8760931",
+      "bytes": 15044
+    },
+    {
+      "path": "PNG/White/1x/buttonL1.png",
+      "sha256": "c5cb3f64eb9437c462378327c8c030883507d5c8c947a6cfc381e6ebc54f9868",
+      "bytes": 15099
+    },
+    {
+      "path": "PNG/White/1x/buttonL2.png",
+      "sha256": "309cc1697d747b778fc5cd48a02b8a1055912e57b9f7e37006bb7d02c9cecea7",
+      "bytes": 15171
+    },
+    {
+      "path": "PNG/White/1x/buttonR.png",
+      "sha256": "807d49981088ef8259eba431d0ce181cfa16d60d188f5c86279952410b9eb503",
+      "bytes": 15134
+    },
+    {
+      "path": "PNG/White/1x/buttonR1.png",
+      "sha256": "1fe966198ad6a3452ce131864ae5f077c77a034a9bf3f0b026c8ca3dab0a815e",
+      "bytes": 15162
+    },
+    {
+      "path": "PNG/White/1x/buttonR2.png",
+      "sha256": "caa359f1c05c0586582bd445ddec91bea29a1de22cdc79948df96241480c3830",
+      "bytes": 15217
+    },
+    {
+      "path": "PNG/White/1x/buttonSelect.png",
+      "sha256": "f08c5b1eaa55b684b70003132c2f6c277928c4dbb424cc2fd4960d5bdc6a6612",
+      "bytes": 15204
+    },
+    {
+      "path": "PNG/White/1x/buttonStart.png",
+      "sha256": "644f84eca5b34288811d34e67db16f89c578519b100175803bb80bf6249b2e1b",
+      "bytes": 15208
+    },
+    {
+      "path": "PNG/White/1x/buttonX.png",
+      "sha256": "43774b23f48eb48d9091f2b5933c94d78587a9e0fe0308d6fcecabca8a5e94b5",
+      "bytes": 15390
+    },
+    {
+      "path": "PNG/White/1x/buttonY.png",
+      "sha256": "5069313bd2762904b9f51e557194e260d8ee3f9bc7d3cdd5c6b833be1b36462e",
+      "bytes": 15396
+    },
+    {
+      "path": "PNG/White/1x/cart.png",
+      "sha256": "0aa08bb2b535b659bb0d271de5ad58ca389c0baa84cd5626aad7f25990facb37",
+      "bytes": 15190
+    },
+    {
+      "path": "PNG/White/1x/checkmark.png",
+      "sha256": "edc47b1d6cc81aadaa74a18bccebfa30871fdb37d042414a59a3d83cc8144316",
+      "bytes": 15290
+    },
+    {
+      "path": "PNG/White/1x/contrast.png",
+      "sha256": "162cb35775199d4b64fca232e914ed8311ee5b7ce6667e0d53e6e010f1419781",
+      "bytes": 15332
+    },
+    {
+      "path": "PNG/White/1x/cross.png",
+      "sha256": "211fd13fd059d2c7af30dac78421dd8fa4e984da6e760db73303b60de61b254c",
+      "bytes": 15195
+    },
+    {
+      "path": "PNG/White/1x/door.png",
+      "sha256": "a9bc9c288c3c1d2b49421f2deef07390aa54a2fdba2acc8fa910d59e3e10df65",
+      "bytes": 15149
+    },
+    {
+      "path": "PNG/White/1x/down.png",
+      "sha256": "907e2a9cf86b4219f9867ae483ec81b1b6007d3802d78d1171c86e6ff4fbd0ef",
+      "bytes": 15101
+    },
+    {
+      "path": "PNG/White/1x/downLeft.png",
+      "sha256": "fa291eb35569daeee657cc92a1009ecdae5fab6a4a80d8a21297daae8a9d9261",
+      "bytes": 15164
+    },
+    {
+      "path": "PNG/White/1x/downRight.png",
+      "sha256": "c31b261144406c961740d1ebbcdee96a850ea36eb455464abb1bb1df8a66c677",
+      "bytes": 15191
+    },
+    {
+      "path": "PNG/White/1x/exclamation.png",
+      "sha256": "8ae011642849f22096829d02c137a2ae612235b2a7caeaf30044d0ddeb741b07",
+      "bytes": 15087
+    },
+    {
+      "path": "PNG/White/1x/exitLeft.png",
+      "sha256": "318fb2b451c446c81ba43acee119bfefe6dd482f77a3619bffc23a37d3f1a780",
+      "bytes": 15142
+    },
+    {
+      "path": "PNG/White/1x/exitRight.png",
+      "sha256": "03beee9071fe233131b007082b16377e49a37ecaa630c0d80e3ec243b5e02457",
+      "bytes": 15127
+    },
+    {
+      "path": "PNG/White/1x/export.png",
+      "sha256": "4e3b9ae2ab860d82b4601416b7f38ad46c424fe3a8c8c45ee0d47a4edf285ef5",
+      "bytes": 15091
+    },
+    {
+      "path": "PNG/White/1x/fastForward.png",
+      "sha256": "bc23e4edc9804d2e6ee15e86e30f7c658f950ce41ab17c05742d931bc9ea021c",
+      "bytes": 15165
+    },
+    {
+      "path": "PNG/White/1x/film.png",
+      "sha256": "cdcd277f13ae0b55825ddf4487d70a0aabd6c67630f6e7002d9a1ec5192dc1bd",
+      "bytes": 15062
+    },
+    {
+      "path": "PNG/White/1x/forward.png",
+      "sha256": "c6cb584576c5a4638ad6f883ff14700071b56f0bb83980b15ffc1baf6576f03b",
+      "bytes": 15117
+    },
+    {
+      "path": "PNG/White/1x/gamepad.png",
+      "sha256": "12199a560d9f4a94499b6d4eae0bb428ebb48c02c9d089348d591d0517951421",
+      "bytes": 15118
+    },
+    {
+      "path": "PNG/White/1x/gamepad1.png",
+      "sha256": "1a26c2c7e231f4a7cf0bb958a31b7a2e1fd84d4e3ec1b8aacf87bb31a259b8d3",
+      "bytes": 15394
+    },
+    {
+      "path": "PNG/White/1x/gamepad2.png",
+      "sha256": "3f71f0f364e3fe430977ac8e6474616814cdd42a0fee3bd8c995a8c82252c3dc",
+      "bytes": 15414
+    },
+    {
+      "path": "PNG/White/1x/gamepad3.png",
+      "sha256": "92ab158c184e9673a5b296f997ecde27780f21e4c4c5830d8f795bed30cecfce",
+      "bytes": 15409
+    },
+    {
+      "path": "PNG/White/1x/gamepad4.png",
+      "sha256": "b794ac7c9306a1ac173d98c7f4ca7d3389c5cb9c6aef7fe392f660d828489754",
+      "bytes": 15410
+    },
+    {
+      "path": "PNG/White/1x/gear.png",
+      "sha256": "95b7231229fb620b331f0aea2ae7bc4a227ec0206ff599f662442d7dcbbdd58b",
+      "bytes": 15475
+    },
+    {
+      "path": "PNG/White/1x/home.png",
+      "sha256": "dffeefba0b527a13c9c8ade069736fb292a145f7ecce05dfccf597c90d5a1a2e",
+      "bytes": 15069
+    },
+    {
+      "path": "PNG/White/1x/import.png",
+      "sha256": "afede9735d053bb439d1fcfe5a48cd380a64994e8fd6ab4b9b061aef096a27e3",
+      "bytes": 15090
+    },
+    {
+      "path": "PNG/White/1x/information.png",
+      "sha256": "91f0f3916aea0a63373f073aa1c7d9e6fdba5b60b6f1ecb8a79049650564ce8f",
+      "bytes": 15121
+    },
+    {
+      "path": "PNG/White/1x/joystick.png",
+      "sha256": "24f02458a5c10d633369221b25a08916303f1b30fb927770a383df048a8b3595",
+      "bytes": 15098
+    },
+    {
+      "path": "PNG/White/1x/joystickLeft.png",
+      "sha256": "0e3a76ae1ee1088ada84ca9ec4dc58098a0a9ca78bba2833e0a53a23b8889f74",
+      "bytes": 15239
+    },
+    {
+      "path": "PNG/White/1x/joystickRight.png",
+      "sha256": "8c1841df032cda1d629099dc879a5cb567e9d60e34c17710ec5aee5ec70ddd61",
+      "bytes": 15215
+    },
+    {
+      "path": "PNG/White/1x/joystickUp.png",
+      "sha256": "1f4c2e7bd6b729510c849796025a58db9e8ede2adc492fe080ea47e5777e7c59",
+      "bytes": 15141
+    },
+    {
+      "path": "PNG/White/1x/larger.png",
+      "sha256": "2e1533759eaf1f8bc193d87ab47630fbdb31c9055bfdd1e3c7b20981ccc671f0",
+      "bytes": 15118
+    },
+    {
+      "path": "PNG/White/1x/leaderboardsComplex.png",
+      "sha256": "43c40196f405659d6ad9405edf2d56e09db9984b32bfb502bf3296615531a399",
+      "bytes": 15191
+    },
+    {
+      "path": "PNG/White/1x/leaderboardsSimple.png",
+      "sha256": "95191ea62ebb378ad9949552c2cb5cc5d2303d88efe46dd99daa2efa60fd05a4",
+      "bytes": 14998
+    },
+    {
+      "path": "PNG/White/1x/locked.png",
+      "sha256": "b5cbe9d0823b83c40a5d282b2ae26ba7c1ddad48fd02fdac47dacb025342eabd",
+      "bytes": 15064
+    },
+    {
+      "path": "PNG/White/1x/massiveMultiplayer.png",
+      "sha256": "bfe6f32c2946d03008d458264cfba1f3e8d3915f7f3145e7e3f2398d501de891",
+      "bytes": 15409
+    },
+    {
+      "path": "PNG/White/1x/medal1.png",
+      "sha256": "035d2085611c2549362190aa0cb246daf6cc0d130582ef2d80aab04059a304cb",
+      "bytes": 15281
+    },
+    {
+      "path": "PNG/White/1x/medal2.png",
+      "sha256": "582eec2ccaea0b627457355ed44b62c3cf9a4438890c2755d3d785eb2e7fca9f",
+      "bytes": 15374
+    },
+    {
+      "path": "PNG/White/1x/menuGrid.png",
+      "sha256": "51812470faaf764073419e61227c1b1104e2f42f75faf76a7cf29685f0d59b73",
+      "bytes": 15022
+    },
+    {
+      "path": "PNG/White/1x/menuList.png",
+      "sha256": "1150e26eccf05f8046c11809d7d6a46d7eea0ea7097932c4f64e3cc7238728f1",
+      "bytes": 15036
+    },
+    {
+      "path": "PNG/White/1x/minus.png",
+      "sha256": "34f9fefb4f03c38d273d4099fa728c389cbe5a2e15548e821c8457fcaf7b4937",
+      "bytes": 15015
+    },
+    {
+      "path": "PNG/White/1x/mouse.png",
+      "sha256": "5d7bb4fbadb83b313189db85156f9fa59761a498c9f4f967c5560ee859d62f8c",
+      "bytes": 15266
+    },
+    {
+      "path": "PNG/White/1x/multiplayer.png",
+      "sha256": "db7d5eb91a60853d55f2164e4a17d9fd125a327e006f5512f010d3ab4e96bebe",
+      "bytes": 15290
+    },
+    {
+      "path": "PNG/White/1x/musicOff.png",
+      "sha256": "f45b0a638fbe50aa7db97be5023bc4f1d8e9bafe570bf50e4fd5695c7e43a2b0",
+      "bytes": 15263
+    },
+    {
+      "path": "PNG/White/1x/musicOn.png",
+      "sha256": "479859cecc0caf9560c0b10139e02eef7f538cfdfc29433aadce0628b7e43b4b",
+      "bytes": 15197
+    },
+    {
+      "path": "PNG/White/1x/next.png",
+      "sha256": "95145f7c4bb20169a53bba853b4cf6c6f43f916491338096673ece906213ef3b",
+      "bytes": 15142
+    },
+    {
+      "path": "PNG/White/1x/open.png",
+      "sha256": "25865796a5bcb946b29d3746776959842a2cfce9e167cf32a288495c45c107dd",
+      "bytes": 15121
+    },
+    {
+      "path": "PNG/White/1x/pause.png",
+      "sha256": "e2f5600a771c5da6e523ab1345ba9a4c5251c688933e0a6ff6c75e0982311e25",
+      "bytes": 15015
+    },
+    {
+      "path": "PNG/White/1x/phone.png",
+      "sha256": "3c51c70077262109bc9e53b5154e551bdd568fb9547703a803493038883cc4dc",
+      "bytes": 15047
+    },
+    {
+      "path": "PNG/White/1x/plus.png",
+      "sha256": "bc2785994df76b5caec6ab2a4ee3ad5aeb095250d3b92b6c79a8def7c04a6773",
+      "bytes": 15059
+    },
+    {
+      "path": "PNG/White/1x/power.png",
+      "sha256": "2293017f5026e35643d0888b874469b555e44926576477c484a45afb998a5f7e",
+      "bytes": 15372
+    },
+    {
+      "path": "PNG/White/1x/previous.png",
+      "sha256": "29c31f37bd89d43501f12ab026a337a94a127f418b600f04d7a51e40c6dee160",
+      "bytes": 15125
+    },
+    {
+      "path": "PNG/White/1x/question.png",
+      "sha256": "7790632728a5c2fd047fef09a93c6643379f5702e799d4a74a59a2b8a6d82956",
+      "bytes": 15265
+    },
+    {
+      "path": "PNG/White/1x/return.png",
+      "sha256": "0991cd51e27836be8ddabbe8726d8debdeee9948ceb0bb28d9488d6a9d8be25e",
+      "bytes": 15313
+    },
+    {
+      "path": "PNG/White/1x/rewind.png",
+      "sha256": "f81b56d09464f1d03d65378d0918dd511f46c13a04753be06dadcd0de58c25ec",
+      "bytes": 15153
+    },
+    {
+      "path": "PNG/White/1x/save.png",
+      "sha256": "fe21f88dfa9f990d5479703810af05ab660509bbdc4ad86cd80d73e032a403d8",
+      "bytes": 15040
+    },
+    {
+      "path": "PNG/White/1x/scrollHorizontal.png",
+      "sha256": "17cc906957ef52820f1fdb6cb5831dd53185e20745f6f703114b61c68d57a0d3",
+      "bytes": 15153
+    },
+    {
+      "path": "PNG/White/1x/scrollVertical.png",
+      "sha256": "63b48947a8715058d134adebf1e493e8a12ffbfb55d12302bd421a0766ad7700",
+      "bytes": 15136
+    },
+    {
+      "path": "PNG/White/1x/share1.png",
+      "sha256": "f4fd784f872bfdb8fefe83210143cb65b729c47851a29b356fcfa8d8db1c8197",
+      "bytes": 15174
+    },
+    {
+      "path": "PNG/White/1x/share2.png",
+      "sha256": "ff5627c78a72793d560abdde2c40cd741afbf56f2fb1bc082b3d93b11b5f28fc",
+      "bytes": 15350
+    },
+    {
+      "path": "PNG/White/1x/signal1.png",
+      "sha256": "fdab390858a73f24e668167a67d193160434772fb80803a2d68e8f99c5aebf3d",
+      "bytes": 15014
+    },
+    {
+      "path": "PNG/White/1x/signal2.png",
+      "sha256": "7aff9970e9aaf75c2ff40ff2e8f80a9b95ea7df7fe055b2bf566ba4764eba4e2",
+      "bytes": 15038
+    },
+    {
+      "path": "PNG/White/1x/signal3.png",
+      "sha256": "f144c843789b6314fdd8063f87538d7568b64d19796b3afa07c8c998add167dd",
+      "bytes": 15052
+    },
+    {
+      "path": "PNG/White/1x/singleplayer.png",
+      "sha256": "8bc49e8b3c3249562fd51bf2d29227990f2a9e0bc494fb5f359dff5441c3af8a",
+      "bytes": 15259
+    },
+    {
+      "path": "PNG/White/1x/smaller.png",
+      "sha256": "2617b622f5d3b2839c2b3cef6d07eff71951e5d9d22958be16b99c833433f44f",
+      "bytes": 15126
+    },
+    {
+      "path": "PNG/White/1x/star.png",
+      "sha256": "e68ceed836f930b6b9e8fdc8e52a16dfc5f7f5aee5c9b28a286901bfcaff8c94",
+      "bytes": 15265
+    },
+    {
+      "path": "PNG/White/1x/stop.png",
+      "sha256": "3d2f271c0648ec70e5ee6a066078a5a36ec05096e269f57b32916ba67980e600",
+      "bytes": 15014
+    },
+    {
+      "path": "PNG/White/1x/tablet.png",
+      "sha256": "bc62998845cf9c39d504e790aeb6a70a9b4e73ddd076e70a580ce756b14db2de",
+      "bytes": 15051
+    },
+    {
+      "path": "PNG/White/1x/target.png",
+      "sha256": "ac139531c1afdcb5280e33b89fa3956e907cb90009491126e668da4447dc995e",
+      "bytes": 15427
+    },
+    {
+      "path": "PNG/White/1x/trashcan.png",
+      "sha256": "e2c2637f649e89f3a3910361a60bc8de749a678467476e8fe7c71f0201de0d20",
+      "bytes": 15046
+    },
+    {
+      "path": "PNG/White/1x/trashcanOpen.png",
+      "sha256": "7822b1e80ff6e80a46bdb3c932d2c9d16711aca270e12f4d789f49e02fb896cb",
+      "bytes": 15167
+    },
+    {
+      "path": "PNG/White/1x/trophy.png",
+      "sha256": "c6d3cbd36e3e38c6dbbfbab428fca6f69c69c9c92ae5dfbe73b858bc816bef9e",
+      "bytes": 15094
+    },
+    {
+      "path": "PNG/White/1x/unlocked.png",
+      "sha256": "fd768776f1ef6379a4e3d43c96f5b16ef069e10110e468c457fddc58c739d5db",
+      "bytes": 15075
+    },
+    {
+      "path": "PNG/White/1x/up.png",
+      "sha256": "397024b8918c1fbdd990fa6521eaacbf6f602caa345ca0453dc0a1c4a2f1ff42",
+      "bytes": 15058
+    },
+    {
+      "path": "PNG/White/1x/upLeft.png",
+      "sha256": "d038e5d8366b59e0dcbb08f360a00d0920515e9372bb093278ba4a43ff15a94f",
+      "bytes": 15130
+    },
+    {
+      "path": "PNG/White/1x/upRight.png",
+      "sha256": "a27c6058af02c93f5bef8500c115b634a16188d67edb77e7067ceceb7e461494",
+      "bytes": 15168
+    },
+    {
+      "path": "PNG/White/1x/video.png",
+      "sha256": "099385ba19da87e2a79ef3366b69380492603d9ca106297df276fc4daa2296bc",
+      "bytes": 15174
+    },
+    {
+      "path": "PNG/White/1x/warning.png",
+      "sha256": "eef0c5c0d29977eef35f51cf8c243fcd6fb56bc75dacede4e5122aa8765f6ffb",
+      "bytes": 15315
+    },
+    {
+      "path": "PNG/White/1x/wrench.png",
+      "sha256": "8ed3f78aa33b6dd7bb3b5ddc5cd728b88afc59794424eeaf94ad9efc12af8aeb",
+      "bytes": 15327
+    },
+    {
+      "path": "PNG/White/1x/zoom.png",
+      "sha256": "8a71a08da733b05d79b02309ad17c46a216c0d75baff0c1a33d717314c2d3b52",
+      "bytes": 15329
+    },
+    {
+      "path": "PNG/White/1x/zoomDefault.png",
+      "sha256": "539e56903c7e63af0cf4c534c16b6d1c6f2005cf8fa9915d36b68e47f7d82581",
+      "bytes": 15343
+    },
+    {
+      "path": "PNG/White/1x/zoomIn.png",
+      "sha256": "828e89fbc3fb91ff4f4d6928ec5382f02c9a617d94ee30b4744dc651a1b67ce6",
+      "bytes": 15343
+    },
+    {
+      "path": "PNG/White/1x/zoomOut.png",
+      "sha256": "ceadaf6ba99bfb12496c6c4922100c7f8955d0a20a7642b117343f91632a9d08",
+      "bytes": 15339
+    },
+    {
+      "path": "license.txt",
+      "sha256": "68a86b3a620be3366d6dc28a4a8ffb8d5de12e0b86b5199c86e51fc617e29a49",
+      "bytes": 481
+    }
+  ],
+  "main": "PNG/White/1x/up.png",
+  "engine_ready": true,
+  "notes": [
+    "106 of 434 files of the archive kept"
+  ]
+}

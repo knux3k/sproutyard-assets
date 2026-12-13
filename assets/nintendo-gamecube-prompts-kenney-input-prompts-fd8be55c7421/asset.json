@@ -1,0 +1,411 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "nintendo-gamecube-prompts-kenney-input-prompts-fd8be55c7421",
+  "kind": "prompt",
+  "name": "Nintendo Gamecube prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamecube",
+    "gamepad",
+    "input-prompt",
+    "kenney"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_color_a.png",
+      "sha256": "d6a112e33216f966846b84911f8f9a22cd74c2d9a77a2d4c861c185cbe769dfc",
+      "bytes": 491
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_color_a_outline.png",
+      "sha256": "4b604c5e8ed3964d59f21e5171f9983d9a9f9a22f37e512269f72a2969c0b216",
+      "bytes": 605
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_color_b.png",
+      "sha256": "87ef349446753c6f1eae042eef406376f3555d6868e9f132d23f3023d7a34196",
+      "bytes": 465
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_color_b_outline.png",
+      "sha256": "f3c26519cac45c8093f3495fff8fd3a5dfbcbe877ba0015847a48fde838f95a7",
+      "bytes": 584
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_start.png",
+      "sha256": "52710a179951436276ee432c0fd0e8cc420e43447be3cbfbbaa55650aaf4aeff",
+      "bytes": 410
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_start_outline.png",
+      "sha256": "5168c013e1172d0447c089fec719b74574d2a37eec5c235f1e76f82cbdcc68fc",
+      "bytes": 473
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_x.png",
+      "sha256": "392a5941cfa1415ad11b334073ca99f0beb2f2e24e9b0d1d37e616be3ec445a2",
+      "bytes": 432
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_x_outline.png",
+      "sha256": "e326678148725ad7f60e31fa398d79f52c767aea4c9c94fc5a9e70bf735a288b",
+      "bytes": 515
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_x_tilted.png",
+      "sha256": "7bfe141ec49ae0cb69bc04e4973938708dd99c9ccc86b3ab5ec2953590b00ec4",
+      "bytes": 484
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_x_tilted_outline.png",
+      "sha256": "054cecb1334a1348208b61831966418648255daf795b1199b253482b107a361c",
+      "bytes": 602
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_y.png",
+      "sha256": "e69b446b644e92c82df7d4c084cdb5971d1a2a7320d100cdcea09afab6d51760",
+      "bytes": 408
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_y_outline.png",
+      "sha256": "b1590c70fb613a643343acc6accc30ba688cf1ec2cd347d3f792cfbe942e3757",
+      "bytes": 476
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_y_tilted.png",
+      "sha256": "35ff91ee486aad5f13e1fd63971f4a2ea32593b420e821560274cf4bfc74d5c1",
+      "bytes": 432
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_y_tilted_outline.png",
+      "sha256": "98c4199f753de290c9a423a9d7cecdab98784d12ebc6cd3d11f04648eb4896b1",
+      "bytes": 537
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_z.png",
+      "sha256": "a478b73208859bed4d1695110d18a1f4188abf90ea1b335e44854406cf3b4f2d",
+      "bytes": 319
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_button_z_outline.png",
+      "sha256": "200e9c92146a72179796d875fca5b787ad39fd47a4b731d35872c411ed1f2a04",
+      "bytes": 363
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_controller.png",
+      "sha256": "390318d8368bd7734d04a97d721727b1c1860a37a40780533a7d1367169b9693",
+      "bytes": 530
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_controller_wavebird.png",
+      "sha256": "d5cb2142d12327cbe8f6ad7e8220b1ac761e8a6373af0f305eb5d5d85729bc21",
+      "bytes": 493
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad.png",
+      "sha256": "9f747dedc861f4b308690ebdc9ecfd22b2efb3e9c8a1a2fa9b79e2dfc4b40853",
+      "bytes": 230
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_all.png",
+      "sha256": "3f3a7e8c9441decb1b8586d04022fb3847118b070e91e4c0168501326a040e68",
+      "bytes": 230
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_down.png",
+      "sha256": "a879f2fb6970c9cf6ad5d8122766c8f4cfc5c1bedcfba5afc796e798988742cb",
+      "bytes": 266
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_down_outline.png",
+      "sha256": "cdf313c14a058e3bc277044900da30dc549be223267043dcab698daa84005cff",
+      "bytes": 285
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_horizontal.png",
+      "sha256": "0f9d54a8bc92e6b8cbfce4d5c0e40612669f49a98445c2fe5d49e55c71380322",
+      "bytes": 268
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_horizontal_outline.png",
+      "sha256": "47ca40e0a3ad08d4c6cb5f38569260e56ffb11c84ae22e1164dfe4cc24bfa7da",
+      "bytes": 263
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_left.png",
+      "sha256": "a15fedd518295f9f77220390e6db3c8da1a45d8b805847c1f588cae7d5ff12ff",
+      "bytes": 266
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_left_outline.png",
+      "sha256": "0643f47899ccafad3d8911d65e8b27f8adc5c387c9ed03749de466aa77dc6049",
+      "bytes": 271
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_none.png",
+      "sha256": "4ab7189aa1888b96df9237981cce5e33378f977896f942304e1bc7db68e4a665",
+      "bytes": 278
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_right.png",
+      "sha256": "dca29049c4b069e73ace6a6c5bc48b6a00d534927ff227da00aa363bbdd2c39a",
+      "bytes": 266
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_right_outline.png",
+      "sha256": "a04702a7a95651c851b4254408b33d2503978fbcf385f9a111a89c902572b377",
+      "bytes": 270
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_up.png",
+      "sha256": "24f857c1664932e2d8c490d4cf3c2c2fa5fdee67903ec5f30cf0652fbb6abf31",
+      "bytes": 272
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_up_outline.png",
+      "sha256": "1ba7bbf71649a78271c16f49b22e318176d2acbaf808a29b28ac10de1bffa8fd",
+      "bytes": 278
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_vertical.png",
+      "sha256": "0d3a81914376a2a627befab5779c01c0575d9a0fd6bc07d8b709c3020a1b327f",
+      "bytes": 264
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_dpad_vertical_outline.png",
+      "sha256": "349525ca20006a446716bc12b960c9e605563401a0d44fe151ef9b4a89562a53",
+      "bytes": 259
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick.png",
+      "sha256": "ed9371cbe0ca63ae458bced08587206605c3ffb0e6d18e5d097b22dda174d4b0",
+      "bytes": 606
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c.png",
+      "sha256": "a7300a0480f2466747828b7f127b2658999c42fe5c4255f73c53e7650d1e9ef1",
+      "bytes": 655
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_down.png",
+      "sha256": "82c4f5669834c357e124763c51733922c591887e2df3ed04daf04aae8329240c",
+      "bytes": 750
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_horizontal.png",
+      "sha256": "67ce9f33ffd3d17f6771d439aafc2213b2c2385ed3540f0be307843caa9c4545",
+      "bytes": 739
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_left.png",
+      "sha256": "446b235dbeca523eb8a34a500fb2417d9669c58595dc2577d9692ec9c8cdfdd3",
+      "bytes": 726
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_right.png",
+      "sha256": "3d6defd1fda3b0fdf0eb8f1d78ea05eb941a9b81c2927ec2bca88320735c43cf",
+      "bytes": 723
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_top.png",
+      "sha256": "c6ab812220cee7fe09983527d69b1cebc53f3bc0023e1e716fff9c5be9049c2a",
+      "bytes": 689
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_up.png",
+      "sha256": "afb94e8ae8d8abe8eed5029135fe35eeb5842d4d7bf68ec568f2d15a633cae76",
+      "bytes": 743
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_color_vertical.png",
+      "sha256": "dde46f3546bed7247ffcba28c98180e59f4297add6edc7154e5a50001b2612f6",
+      "bytes": 807
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_down.png",
+      "sha256": "53f731edc7e7aa9e99c8d564803e824dc2b933b22a9804254148edf59556e638",
+      "bytes": 695
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_horizontal.png",
+      "sha256": "b960b61ad23fa0c45e2e6baf614cccaee8d2227cedc4a894f08890a5b69afc2b",
+      "bytes": 657
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_left.png",
+      "sha256": "2a57a5acba012e0a63875f49875b714912ebb151e3c5a237684568944092a11e",
+      "bytes": 664
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_right.png",
+      "sha256": "ea70da250d5fb69399d07b77f92b57b903817df10224c682bd37ffb0a76d1960",
+      "bytes": 653
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_top.png",
+      "sha256": "c1ffebe315c6c1fc02e01daa599a601ef06e33831920d3e2d79e54476813d4ae",
+      "bytes": 689
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_up.png",
+      "sha256": "8126058a5dd42ca00afefe2ee5847c96dd494a64fe83f4397352a16de13f733c",
+      "bytes": 675
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_c_vertical.png",
+      "sha256": "c630a7bd8e4dc99a73b9f80275df4a4c054a366713ab9b9e8b1d5db54de2b81d",
+      "bytes": 714
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_color_c.png",
+      "sha256": "d68e5606237cd07e7c01f221d8cb0537d1b5c3d064b26a3325c74c99e5b65cd9",
+      "bytes": 655
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_down.png",
+      "sha256": "077fd9ceada8f8042809f68d3ae39b318ed2b966c869dab398105765cc0dda8f",
+      "bytes": 647
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip.png",
+      "sha256": "1bfd30c1e8410147c25ec55cfcdcc58e7e6cecab44ddba4f076d7c18ce2fc011",
+      "bytes": 702
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_down.png",
+      "sha256": "4cae97143f52613a2b9d8bdac6b96c33b35ccc60aea0139625ed2c5e1d56fc6d",
+      "bytes": 745
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_horizontal.png",
+      "sha256": "572b11d487c630ea8e99c82c0018400094c456b03900e07bcdd50b2d7b43a4d3",
+      "bytes": 711
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_left.png",
+      "sha256": "c1ecf549392c365771c72a5aa3e513c69ae67022bf46e8b72bbd0ae5ab4d9c50",
+      "bytes": 715
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_right.png",
+      "sha256": "17f71a0e0654070603463483a3ad7f41ddd9d7c08c9b68dce5396eda46a1ae96",
+      "bytes": 708
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_top.png",
+      "sha256": "d94e57bb90ae07cf679a2f6f7dedfd1043098c9c81c744e1223f317f3c4b934b",
+      "bytes": 736
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_up.png",
+      "sha256": "cac47103bc100ba12abe3d5fe5b643a18fc52ece966bcb10bf8cc8e94ee26b61",
+      "bytes": 723
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_grip_vertical.png",
+      "sha256": "a26a6a0a63738af64e5cfb585beeb9d0cac8373086bc50c69688d66570acc771",
+      "bytes": 764
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_horizontal.png",
+      "sha256": "fdee4195573086cbe8fca18213e810ab8f856ab5b1914cdba70fdd981251f199",
+      "bytes": 614
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_left.png",
+      "sha256": "09678b018f004845e27958a3de773077e2ae6e874aba6a0236f3a8b1586385a5",
+      "bytes": 616
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_right.png",
+      "sha256": "2bc73d81148fec16520f7eb1bf89c8c503af436a132ddb6cde0ff6517745b2dc",
+      "bytes": 611
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_top.png",
+      "sha256": "fd31a3af9333befdfeb5f7261c6c7fce8aef46bab08e55bc4fe0d9cee19b479a",
+      "bytes": 613
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_up.png",
+      "sha256": "bf46ee7005c1be89d227a4f7ccce404d329006b5c0f4c4a3064c7860472ca8cd",
+      "bytes": 631
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_stick_vertical.png",
+      "sha256": "67526b45c46d6e4e8d70cc103ac0db77f2fbcae31a5533c7011b1db5846e32ea",
+      "bytes": 674
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_trigger_l.png",
+      "sha256": "e955e770724cf90c8a2b8591a35b0250b699a35565e994345d78bcc31d7fb9a9",
+      "bytes": 345
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_trigger_l_outline.png",
+      "sha256": "578c251beaf9fb1b26b7c7fd071ff30a7e4b503823efe6c76280aa38653a8c2d",
+      "bytes": 436
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_trigger_r.png",
+      "sha256": "56369849247bd85f8054712089f330c3a808007adede739dc629da6a5a27959f",
+      "bytes": 404
+    },
+    {
+      "path": "Nintendo Gamecube/Default/gamecube_trigger_r_outline.png",
+      "sha256": "cfe4426e857bac8ca2f9fc2be369a734fe7296cdcd8a1fccaecf02db80d7126e",
+      "bytes": 496
+    }
+  ],
+  "main": "Nintendo Gamecube/Default/gamecube_dpad.png",
+  "engine_ready": true,
+  "notes": [
+    "74 of 4667 files of the archive kept"
+  ]
+}

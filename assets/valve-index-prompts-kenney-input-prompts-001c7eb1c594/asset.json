@@ -1,0 +1,231 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "valve-index-prompts-kenney-input-prompts-001c7eb1c594",
+  "kind": "prompt",
+  "name": "Valve Index prompts (Kenney Input Prompts)",
+  "tags": [
+    "index",
+    "input-prompt",
+    "kenney",
+    "vr"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Valve Index/Default/controller_index_left.png",
+      "sha256": "cb921ca95096f60540817de955f68929f3cf42cf56df123dd605d79e72e14bf9",
+      "bytes": 1163
+    },
+    {
+      "path": "Valve Index/Default/controller_index_right.png",
+      "sha256": "13ad9ffc5d533e3f1e422e29c8f0cc9db757686e2bb0f1deef018be4afc8f6c0",
+      "bytes": 1157
+    },
+    {
+      "path": "Valve Index/Default/index_button.png",
+      "sha256": "39b7826ea0bb9d015fae9463137a47e98a98b16f987c8ac2ec505fde421eca74",
+      "bytes": 346
+    },
+    {
+      "path": "Valve Index/Default/index_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Valve Index/Default/index_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Valve Index/Default/index_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Valve Index/Default/index_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Valve Index/Default/index_button_outline.png",
+      "sha256": "0f7438c586a720b63be4d72c7309569e39560799aef96b930da1aad9f6d93090",
+      "bytes": 416
+    },
+    {
+      "path": "Valve Index/Default/index_lt.png",
+      "sha256": "d848afab8cee9e5b587e56f1bb99fd2c604357a16df2545d8299a326e03787ae",
+      "bytes": 296
+    },
+    {
+      "path": "Valve Index/Default/index_lt_outline.png",
+      "sha256": "288fb6bf773792d66a9ef76a0568877a4ec4c0364a75df39271cbc19201a47fc",
+      "bytes": 393
+    },
+    {
+      "path": "Valve Index/Default/index_rt.png",
+      "sha256": "ffa25213933e1b250109714c151b2da1fb7a501e1d8000b1b0082edcb137f051",
+      "bytes": 360
+    },
+    {
+      "path": "Valve Index/Default/index_rt_outline.png",
+      "sha256": "a092538f094d59f090cead86aec480a3022f8c69949677cbb11a83881a58d69f",
+      "bytes": 439
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Valve Index/Default/index_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Valve Index/Default/index_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Valve Index/Default/index_stick_side_l.png",
+      "sha256": "efe7e3dbc3ea6024b70eca5f0c687cbcdc365be83377eb43fd367628a9938fe3",
+      "bytes": 334
+    },
+    {
+      "path": "Valve Index/Default/index_stick_side_r.png",
+      "sha256": "0971c8f314a4eda959f5258b0b1f081d54caaef3c56f247dbc8a855aa0e0a5bd",
+      "bytes": 385
+    },
+    {
+      "path": "Valve Index/Default/index_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Valve Index/Default/index_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    },
+    {
+      "path": "Valve Index/Default/index_track.png",
+      "sha256": "15910650f9839602ab3b0a4a50cb2bb622121dc3f21c5c6753ef713c17596106",
+      "bytes": 343
+    },
+    {
+      "path": "Valve Index/Default/index_track_down.png",
+      "sha256": "15910650f9839602ab3b0a4a50cb2bb622121dc3f21c5c6753ef713c17596106",
+      "bytes": 343
+    },
+    {
+      "path": "Valve Index/Default/index_track_press.png",
+      "sha256": "6ed074298f65886ce9fd01f953adf3aa86144ab769e8e459bd0fe64fdf158344",
+      "bytes": 535
+    },
+    {
+      "path": "Valve Index/Default/index_track_scroll.png",
+      "sha256": "15910650f9839602ab3b0a4a50cb2bb622121dc3f21c5c6753ef713c17596106",
+      "bytes": 343
+    },
+    {
+      "path": "Valve Index/Default/index_track_up.png",
+      "sha256": "15910650f9839602ab3b0a4a50cb2bb622121dc3f21c5c6753ef713c17596106",
+      "bytes": 343
+    }
+  ],
+  "main": "Valve Index/Default/index_lt.png",
+  "engine_ready": true,
+  "notes": [
+    "38 of 4667 files of the archive kept"
+  ]
+}

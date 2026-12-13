@@ -1,0 +1,226 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "generic-prompts-kenney-input-prompts-903a7702095b",
+  "kind": "prompt",
+  "name": "Generic prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "generic",
+    "input-prompt",
+    "kenney"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "Generic/Default/generic_button.png",
+      "sha256": "c22734d3b0b90c2d1d4c8271177fe2d84dfa4ef3dffb8ecb5446a0b5ee44561e",
+      "bytes": 515
+    },
+    {
+      "path": "Generic/Default/generic_button_circle.png",
+      "sha256": "2c01fa33aa4ab6554282578b61e94a24e092fb3b71015361b36b677f306465e0",
+      "bytes": 395
+    },
+    {
+      "path": "Generic/Default/generic_button_circle_fill.png",
+      "sha256": "fd31a3af9333befdfeb5f7261c6c7fce8aef46bab08e55bc4fe0d9cee19b479a",
+      "bytes": 613
+    },
+    {
+      "path": "Generic/Default/generic_button_circle_outline.png",
+      "sha256": "ce2a2ddb298fa0e6da6dd06cb5804e85f881a7bae76b7cd2b97924e291c9c99c",
+      "bytes": 515
+    },
+    {
+      "path": "Generic/Default/generic_button_finger.png",
+      "sha256": "111bf80449d35a8ee7c97d2bfe24922e1ba49f9c9da7746ca1eaae14663730bf",
+      "bytes": 623
+    },
+    {
+      "path": "Generic/Default/generic_button_finger_pressed.png",
+      "sha256": "8d3a2eb3b5881405f5e19004b679aec42240b0a4e97d22a86beb8b249a6ead6f",
+      "bytes": 599
+    },
+    {
+      "path": "Generic/Default/generic_button_pressed.png",
+      "sha256": "9ec312bbeb657b274bc74036d4380c68093467d4e2902d0bc449c3e1e0a4b138",
+      "bytes": 509
+    },
+    {
+      "path": "Generic/Default/generic_button_square.png",
+      "sha256": "75ce5757ce33d3e5db33b828ef2716196e642f214f506baf7db806e6b5b4aefe",
+      "bytes": 232
+    },
+    {
+      "path": "Generic/Default/generic_button_square_fill.png",
+      "sha256": "8096805b5532d136612d91dd76b1a22618acca3997d959220768c9fcab03269d",
+      "bytes": 302
+    },
+    {
+      "path": "Generic/Default/generic_button_square_outline.png",
+      "sha256": "f5d292d11d15c3b0ca4efd91c7a1ac1f5154958e61889bfd7c741b88caefd2bf",
+      "bytes": 289
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_a.png",
+      "sha256": "945e61ce1f1f9c68cb048926af8da22506e6cf02bcc26c8bfa9cbff8516f7d3b",
+      "bytes": 307
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_a_fill.png",
+      "sha256": "ab3a2ec92385a5ec08f49491685a9e18520e6407994f44db9818449c81a65867",
+      "bytes": 435
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_a_outline.png",
+      "sha256": "9047c3a395ed6ba641a4767403396aa40aedad4ea3e1427c4db68cb97cdacb42",
+      "bytes": 398
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_b.png",
+      "sha256": "5281c3bd43f638c5cfbe6de386b7ec9bc1fd07bf741ec3262d80cb9b46acf993",
+      "bytes": 332
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_b_fill.png",
+      "sha256": "e08c9ac33e729c0c703f4b8cc114c782e9becaf6eee15bb9a164d6c1e10f9e2c",
+      "bytes": 457
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_b_outline.png",
+      "sha256": "18b6fbc910cbdf6b3de619b5da3184fd507763ba34644a6862d8c1fd64a6f238",
+      "bytes": 409
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_c.png",
+      "sha256": "8e9321435e4e05af98a33acd7c4439da03b7010ed6c2fa78e0eedfbc8aefcbf2",
+      "bytes": 284
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_c_fill.png",
+      "sha256": "04700d73039ee96eeed8216bd8589372933c499f71dc5ef02329e6ffbc9861cc",
+      "bytes": 402
+    },
+    {
+      "path": "Generic/Default/generic_button_trigger_c_outline.png",
+      "sha256": "833dbe6b6df7719ec6c37a2a6eb1052b21ebdbac9e592822233292c9c48ccbaf",
+      "bytes": 350
+    },
+    {
+      "path": "Generic/Default/generic_joystick.png",
+      "sha256": "286e552bb3114fd6999efe49058ce68d4b74190e092626a8b9c9f0ea464d5fb9",
+      "bytes": 436
+    },
+    {
+      "path": "Generic/Default/generic_joystick_horizontal.png",
+      "sha256": "f237c167fec46848add250dcefd21dd2357fe123ba0a919bd2a8b87bc81e8aeb",
+      "bytes": 499
+    },
+    {
+      "path": "Generic/Default/generic_joystick_left.png",
+      "sha256": "c46ce81a4872aa79ae7cf6eec1f3a698dc1b19daa2acb4c7a08ba47e5df79112",
+      "bytes": 448
+    },
+    {
+      "path": "Generic/Default/generic_joystick_red.png",
+      "sha256": "cf481e11fb53a3971ee06c4175917839ce9a224da8784826ae919fffabf12974",
+      "bytes": 507
+    },
+    {
+      "path": "Generic/Default/generic_joystick_red_horizontal.png",
+      "sha256": "3d3769d6db8876601bf4145774da88752ecd51a3e1c74ae4939a76ea9d59280d",
+      "bytes": 573
+    },
+    {
+      "path": "Generic/Default/generic_joystick_red_left.png",
+      "sha256": "fe161498d3ad6e73c77635e8799d879e4f84573ba24fe8f12ad17be0b50a2d31",
+      "bytes": 549
+    },
+    {
+      "path": "Generic/Default/generic_joystick_red_right.png",
+      "sha256": "5e723404e257bfc56b037110edf9273b5e7c890d686f36f026e973064db2c8dc",
+      "bytes": 551
+    },
+    {
+      "path": "Generic/Default/generic_joystick_right.png",
+      "sha256": "173c521cfa6eb4efdec85075ddf5d4afd1354cff80868acbbc6b85075cd2163b",
+      "bytes": 447
+    },
+    {
+      "path": "Generic/Default/generic_stick.png",
+      "sha256": "ed9371cbe0ca63ae458bced08587206605c3ffb0e6d18e5d097b22dda174d4b0",
+      "bytes": 606
+    },
+    {
+      "path": "Generic/Default/generic_stick_down.png",
+      "sha256": "077fd9ceada8f8042809f68d3ae39b318ed2b966c869dab398105765cc0dda8f",
+      "bytes": 647
+    },
+    {
+      "path": "Generic/Default/generic_stick_horizontal.png",
+      "sha256": "fdee4195573086cbe8fca18213e810ab8f856ab5b1914cdba70fdd981251f199",
+      "bytes": 614
+    },
+    {
+      "path": "Generic/Default/generic_stick_left.png",
+      "sha256": "09678b018f004845e27958a3de773077e2ae6e874aba6a0236f3a8b1586385a5",
+      "bytes": 616
+    },
+    {
+      "path": "Generic/Default/generic_stick_press.png",
+      "sha256": "098f7133beefc8e88d649f0a299ed2d77fec50662291f81d1f4e76922c16eabd",
+      "bytes": 649
+    },
+    {
+      "path": "Generic/Default/generic_stick_right.png",
+      "sha256": "2bc73d81148fec16520f7eb1bf89c8c503af436a132ddb6cde0ff6517745b2dc",
+      "bytes": 611
+    },
+    {
+      "path": "Generic/Default/generic_stick_up.png",
+      "sha256": "bf46ee7005c1be89d227a4f7ccce404d329006b5c0f4c4a3064c7860472ca8cd",
+      "bytes": 631
+    },
+    {
+      "path": "Generic/Default/generic_stick_vertical.png",
+      "sha256": "67526b45c46d6e4e8d70cc103ac0db77f2fbcae31a5533c7011b1db5846e32ea",
+      "bytes": 674
+    },
+    {
+      "path": "Generic/Default/switch_stick_side.png",
+      "sha256": "d64de3294373441d0eb9cbb58bb63ee6b30f9af06c74ea8059dfff22b5a3bd6f",
+      "bytes": 317
+    },
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    }
+  ],
+  "main": "Generic/Default/generic_stick.png",
+  "engine_ready": true,
+  "notes": [
+    "37 of 4667 files of the archive kept"
+  ]
+}

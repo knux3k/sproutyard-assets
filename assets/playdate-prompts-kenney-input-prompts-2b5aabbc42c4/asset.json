@@ -1,0 +1,185 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "playdate-prompts-kenney-input-prompts-2b5aabbc42c4",
+  "kind": "prompt",
+  "name": "Playdate prompts (Kenney Input Prompts)",
+  "tags": [
+    "handheld",
+    "input-prompt",
+    "kenney"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Playdate/Default/playdate_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Playdate/Default/playdate_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Playdate/Default/playdate_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Playdate/Default/playdate_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Playdate/Default/playdate_button_menu.png",
+      "sha256": "64805b1f217a10d7f966566313445b24d9b49da7c219dad66aa80f7da0db9850",
+      "bytes": 479
+    },
+    {
+      "path": "Playdate/Default/playdate_button_menu_outline.png",
+      "sha256": "6cf670ec8ac5bba05e6778cc9d7bea5af46b875fcab1bef41e668d6ebe9561ea",
+      "bytes": 603
+    },
+    {
+      "path": "Playdate/Default/playdate_crank.png",
+      "sha256": "cffd007f04f62e53edd9dbc941248318c0968ed2130e038f16a0cd793e992f1b",
+      "bytes": 348
+    },
+    {
+      "path": "Playdate/Default/playdate_crank_clockwise.png",
+      "sha256": "260fd4772a1ae0470af5f8ce799ee9f51da7bf478992a067b3551f37a9f56188",
+      "bytes": 465
+    },
+    {
+      "path": "Playdate/Default/playdate_crank_counterclockwise.png",
+      "sha256": "0f468f932aa5c6d8f1da6ef0cdde62816ef97559c066e790bdae6073d7dbd38c",
+      "bytes": 468
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad.png",
+      "sha256": "001f97cbef406e50f2cf8351c65a902b652d78d6d53c5f29cafaf11a93d83589",
+      "bytes": 330
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_all.png",
+      "sha256": "01acc805a98de370831e35e906333363fb5da2a17819f864ddd42f282a7f46f2",
+      "bytes": 330
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_down.png",
+      "sha256": "4b3a761060b5912537298359a44df97aa91905a589213d0a2312ff822c9df7ac",
+      "bytes": 379
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_down_outline.png",
+      "sha256": "cf508d48b1211602a27506c49ff9aeb70901813b68828366dadde8e2694186f5",
+      "bytes": 382
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_horizontal.png",
+      "sha256": "c58b033622d37de5160d0ecc40bfb43fe463fb5a5cb4b3faae3933dc5fbb1395",
+      "bytes": 413
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_horizontal_outline.png",
+      "sha256": "217ee7184ae4cd1738fe67d504383bb80c170561d164c5fb42362d623464c9b8",
+      "bytes": 369
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_left.png",
+      "sha256": "d39613a011b140d1601e42d623d556d5704e19d4aa28c379ba4cc3ac8d12f8e8",
+      "bytes": 395
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_left_outline.png",
+      "sha256": "75659862a293cd769af51ea350b5bb13e95f5ccde9c5d92a8295a8dc33a1ed07",
+      "bytes": 373
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_none.png",
+      "sha256": "e7ab197b936fad543109d5dc748c28988086327e5877ae0d1cb6ad89d8d9dc0e",
+      "bytes": 377
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_right.png",
+      "sha256": "17b4d8a6562db8063d128c55bef505df7ef091857ccb3e722287c7a3ab0bda8d",
+      "bytes": 402
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_right_outline.png",
+      "sha256": "52ee32e068011de57a8074d797e8f2bd650fad98ee3e71f17533cc9955573b52",
+      "bytes": 376
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_up.png",
+      "sha256": "32509f459044e8c0436ea9ee97ab44c89b01b8d08ff62fa325c9bc9b0b1fa660",
+      "bytes": 379
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_up_outline.png",
+      "sha256": "087a33fb9290a4e77020675c0b1c2d5a6f01ecde8188d5016ba6fad49129ce3f",
+      "bytes": 373
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_vertical.png",
+      "sha256": "8c473d19eccbfbf3fc6c5ecf3366a4449111bf708108608ff109d93c8ab93c5f",
+      "bytes": 407
+    },
+    {
+      "path": "Playdate/Default/playdate_dpad_vertical_outline.png",
+      "sha256": "d66f1ee1993ded16f9da75fe3ba68ebb69065a5c460aa8183fa46ab774e917ef",
+      "bytes": 367
+    },
+    {
+      "path": "Playdate/Default/playdate_icon.png",
+      "sha256": "fb4ac68c755c1bf994b0970ed098fe790295627feaf5dede25c2eeb319e9a7a2",
+      "bytes": 324
+    },
+    {
+      "path": "Playdate/Default/playdate_icon_crank.png",
+      "sha256": "36a3c171460e7c7f61bf6c3507536fc79058b785e8b80916057320099c62ea61",
+      "bytes": 356
+    },
+    {
+      "path": "Playdate/Default/playdate_icon_crank_outline.png",
+      "sha256": "e1872fbeefa96da8cdd950918a8330a91d5af962c172082ffabec8e180cceaa4",
+      "bytes": 370
+    },
+    {
+      "path": "Playdate/Default/playdate_icon_outline.png",
+      "sha256": "3f8fb3bbb170697003d639971952af9c23cc94f111716c423cfbe5cf01b78d57",
+      "bytes": 335
+    }
+  ],
+  "main": "Playdate/Default/playdate_dpad.png",
+  "engine_ready": true,
+  "notes": [
+    "29 of 4667 files of the archive kept"
+  ]
+}

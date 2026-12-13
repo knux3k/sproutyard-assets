@@ -1,0 +1,541 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "xbox-series-prompts-kenney-input-prompts-fbc6efbcb3b1",
+  "kind": "prompt",
+  "name": "Xbox Series prompts (Kenney Input Prompts)",
+  "tags": [
+    "gamepad",
+    "input-prompt",
+    "kenney",
+    "xbox"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Kenney: \"Yes, all game assets on the asset pages are public domain licensed (CC0).\"",
+        "at": "https://kenney.nl/support"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`License.txt` states CC0 / public domain (sha256 ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a)",
+        "at": "License.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kenney",
+    "page": "https://kenney.nl/assets/input-prompts",
+    "author": "Kenney",
+    "retrieved": "2026-12-09"
+  },
+  "files": [
+    {
+      "path": "License.txt",
+      "sha256": "ca2f58f80f903512119da5828868199478119818cd7ecffb303d625cb74cbb5a",
+      "bytes": 708
+    },
+    {
+      "path": "Xbox Series/Default/controller_xbox360.png",
+      "sha256": "c0dcbe8481efde832cea2f011057245eca38b41a8e561048ce95b72a5cd64428",
+      "bytes": 505
+    },
+    {
+      "path": "Xbox Series/Default/controller_xbox_adaptive.png",
+      "sha256": "523a1883e9c5e11c2c600c3d2415e14349c17c034e9a236eb1effcd05b3984a9",
+      "bytes": 344
+    },
+    {
+      "path": "Xbox Series/Default/controller_xboxone.png",
+      "sha256": "ebc4455eb0ae04e649cad971f3e1d367fa617ba389d4aeafe69b2bdd2c1b91fe",
+      "bytes": 476
+    },
+    {
+      "path": "Xbox Series/Default/controller_xboxseries.png",
+      "sha256": "7058dc2feacb2755f83bb0da66689ed5a268336e578c3d072b245296c5a47531",
+      "bytes": 482
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_a.png",
+      "sha256": "c24af67ce34d3116e4750f052221d6bfe8a87cb0de8364bb23a573a85391fb10",
+      "bytes": 491
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_a_outline.png",
+      "sha256": "c9e5ec8893658a15cd3c9e7544523a9c7678676cce65a3c3aba0dc2b54173dc2",
+      "bytes": 605
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_b.png",
+      "sha256": "5d95680fcfbf59ba94a3cc696fd8251e4fe292b421716b90b5272ca5b32d91bf",
+      "bytes": 465
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_b_outline.png",
+      "sha256": "6a8c8fb2beb126e149b9d3fa838e71853997f75e567c3aa0f722c5141cbed5e9",
+      "bytes": 585
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_back.png",
+      "sha256": "185f051098aff015a584bc6055efb93d655cefe59c057abfd012fe42880e7f92",
+      "bytes": 444
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_back_icon.png",
+      "sha256": "dc02e47f73bbab98620e2e06542dcd9901e20119d4c04bea976f1bfe6ef39b9e",
+      "bytes": 371
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_back_icon_outline.png",
+      "sha256": "3b50e39354ab7fe80e6a90248b6ba13438757564f32798cb8bd08924623069b9",
+      "bytes": 444
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_back_outline.png",
+      "sha256": "628d284f8377c25da40ad6a0f311393065877456d014cea5f7b17a58ecf5fc65",
+      "bytes": 514
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_a.png",
+      "sha256": "e4158c16e2aca817503819bba998dc4d749327b8168ddd9dd19090860563badf",
+      "bytes": 491
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_a_outline.png",
+      "sha256": "6a8858a5708fd695e5ee6b48d0580c9cb201c2fb89817d425e8465322d4caf10",
+      "bytes": 605
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_b.png",
+      "sha256": "89292cbfe1bd0eb977021e43281bd3e2be8dde35754b65f4b16b3a6d39355343",
+      "bytes": 465
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_b_outline.png",
+      "sha256": "0db94d3c4a5bec5d77a52c42091fcf2814f02118d40b8249e22b3f26227783ad",
+      "bytes": 584
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_x.png",
+      "sha256": "1f33f62d907046f5c3a5d3e1b5171d68f30d46c9a81c2424e4e5e5d817636a70",
+      "bytes": 512
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_x_outline.png",
+      "sha256": "ba25ce3106e9a4755f2d36144872babb3b8e721f397178b85c1a415ddcc04743",
+      "bytes": 632
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_y.png",
+      "sha256": "b094eed6dca5de043597e7b3b24caf89d811a3e7711ebdf831992f70aa711a99",
+      "bytes": 475
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_color_y_outline.png",
+      "sha256": "f1d7a5bb019f0b048360c044df819639c5b82c338a8d2cd4b10973e00a8d7cbb",
+      "bytes": 601
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_menu.png",
+      "sha256": "49e03870c73236cdc757e7df6a053e52569acbf0ace0f95d4f1881c53e090247",
+      "bytes": 408
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_menu_outline.png",
+      "sha256": "1fe4c0304d80265647de6ed3400512f13a0bf4cc326124d44383ec4e6bd363ef",
+      "bytes": 529
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_share.png",
+      "sha256": "9053d0d0f04a391a56cafe5f81b12583e14eeedf050facebe4d711e43bf6b887",
+      "bytes": 370
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_share_outline.png",
+      "sha256": "a3be79b5a4c7789c4754ea1483f5c5395257aae8fbdfeaf4e2c5c2fe8794a93a",
+      "bytes": 447
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_start.png",
+      "sha256": "b77454a50e780a7d2c16059c66b7f742c2aea37fb0dea5a795ac3dcb40075d8c",
+      "bytes": 449
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_start_icon.png",
+      "sha256": "ef57b19007a805cd522da2d0785eac27c8e07bc985dbccb7ae0e975ade477528",
+      "bytes": 369
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_start_icon_outline.png",
+      "sha256": "82ea68c48d584f1f0824501907f1375fed307c1be1a5b344f89e8abf96c67bf1",
+      "bytes": 443
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_start_outline.png",
+      "sha256": "3768d7774d28d642547e3a942b29c9716494a9726f03e982a9649515eb2b49fb",
+      "bytes": 519
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_view.png",
+      "sha256": "f48da3d896b4ae23a2471f0bf631df2e17cb274868a83958b9350b615c03cd39",
+      "bytes": 443
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_view_outline.png",
+      "sha256": "c66d80370a5da08965cd24699bc873525194a1af6775b3546e6d385c93e4d80f",
+      "bytes": 569
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_x.png",
+      "sha256": "90f1f195dd70724a605408bd60359c04b4013d8c5236442655256f43ea0cc043",
+      "bytes": 512
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_x_outline.png",
+      "sha256": "9745041661c89fda6bcead3f6db0f9ba90711e3ff38df79c47f1c6c34521537f",
+      "bytes": 632
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_y.png",
+      "sha256": "133e98bbd388d29d7325b20b729518c98bb96707d743f2e142882b528bcf6263",
+      "bytes": 475
+    },
+    {
+      "path": "Xbox Series/Default/xbox_button_y_outline.png",
+      "sha256": "ef69940cc589cc22394234cb5437fc10e07c0e66f7ee0e2b66fe0a7771f57261",
+      "bytes": 601
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad.png",
+      "sha256": "10e27b4bb02ba3f6c9994e85998fca7bc002c6dc8297f8b67e80207273b202c6",
+      "bytes": 217
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_all.png",
+      "sha256": "e1eefd481f396d4b94a84dea772be62c3a092d872c2ecfcf11457ea4c031eb60",
+      "bytes": 217
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_down.png",
+      "sha256": "8c2003bb4203d4f9dc5d0c81b0ded13771e693b260beff3673424dbe64f259b8",
+      "bytes": 248
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_down_outline.png",
+      "sha256": "596613cf0d655448a51a981216fdd82ec0b5bd1362d01a9096c969a40d738501",
+      "bytes": 265
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_horizontal.png",
+      "sha256": "0e2c4b2e2c0a2c5bba147b54d8340473590bd4ce508233dfe081a68bbf7fb860",
+      "bytes": 255
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_horizontal_outline.png",
+      "sha256": "6f65ada0d124277190e406781ea50ffc30545e8de34f5325a5710b72641cbf3c",
+      "bytes": 247
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_left.png",
+      "sha256": "ab3f8493a696309dfae0a0c9c726cf9f55de09488a685c19d8d7b424db802710",
+      "bytes": 253
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_left_outline.png",
+      "sha256": "544a4f16c9733f8b8b6a13d51a01bdac445f21be3191b9f9c6827be6c76018e7",
+      "bytes": 255
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_none.png",
+      "sha256": "f0e3f3bd8e84f8ef4dfe8bcf76bd612ac91b5afdb4332e5fc11644392b23d98a",
+      "bytes": 261
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_right.png",
+      "sha256": "b6fdb6f89e70d12aac5328f3c3dabe54897fa8a5c89809dd263b8dc8769bf311",
+      "bytes": 253
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_right_outline.png",
+      "sha256": "f3b05e79138bdd5d860c67b83827cff00e94020cd98902ec0fbde9f0a76f8ae8",
+      "bytes": 256
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round.png",
+      "sha256": "0b630675d8e759777c0aaa2107258ae962d3bea37377869cbad92badaae41f0b",
+      "bytes": 501
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_all.png",
+      "sha256": "a6198bdc4cc6ec48b15b9c3f2e0e2550de26a0ef06a36f1ad27c8209a3745016",
+      "bytes": 564
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_down.png",
+      "sha256": "813d3fe0fc6a5fbbf7a9c675028d7a102b7b7b132e08a3b50c7f890a6a30d557",
+      "bytes": 555
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_horizontal.png",
+      "sha256": "427c24c6e4dd8aa4404a98a5e77f7c437429e15889eab64fd0c59aabce7a3822",
+      "bytes": 576
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_left.png",
+      "sha256": "aeb7bdd9b6ff1b17d2888deb7771196a23adf5d688e27e0577b7b1a4e888956a",
+      "bytes": 563
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_right.png",
+      "sha256": "2f1c31f194ccd5fb20e251fd08f17c2e9ba18438583ab54da37ce1bf4676fcb3",
+      "bytes": 564
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_up.png",
+      "sha256": "6f40ba7dd1624ae6b7cc3c8ca7b7886ed3e700a34264f85d08faa24fd1cf0162",
+      "bytes": 563
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_round_vertical.png",
+      "sha256": "ba4f8806c8ca11cecfe134d61dd3d7fbf3e71665b30104aa71e039c0c8e6b7bc",
+      "bytes": 568
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_up.png",
+      "sha256": "6461372f729bf63342157927f7a2e0abe7502f8d06bd8fb9b6b29a17d2cc0599",
+      "bytes": 252
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_up_outline.png",
+      "sha256": "d1fdb4fa1901394b848506c9b933cd24292e70364cdc01388369704e2f1ed37b",
+      "bytes": 261
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_vertical.png",
+      "sha256": "b3250698250eb0b4b6544310593617c8d481074e0edb804372c679abf4d9ce74",
+      "bytes": 246
+    },
+    {
+      "path": "Xbox Series/Default/xbox_dpad_vertical_outline.png",
+      "sha256": "dfce14b1221967fbdc838c7e4e74eaf1cca7aaca97db586da28edc35e2b5b392",
+      "bytes": 243
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_bottom_left.png",
+      "sha256": "ab4bc43b9a6b01f7d1f1f61f4a974558f404cf73e185e390db91d75c2d5a659b",
+      "bytes": 358
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_bottom_left_outline.png",
+      "sha256": "e933e35868f827c7ee30fa5d840fb0fb17f617a59224cea2910b42537ff969db",
+      "bytes": 449
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_bottom_right.png",
+      "sha256": "951af42a551835230d5494cc6f09960ef5ab12039bbc6eb9bb4d490604fe5969",
+      "bytes": 352
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_bottom_right_outline.png",
+      "sha256": "b70eb27975e6138309ec853998c491343e1edddc95991d11c345d40d292536fe",
+      "bytes": 456
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_top_left.png",
+      "sha256": "dfdee8fc6395603117a7866c15ede9ed59f5c2fdab20a38c59d31f2dfb60e9da",
+      "bytes": 298
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_top_left_outline.png",
+      "sha256": "759e84c99f6bd272b2b4a17d3572a7c21e8dc58da97c7d2a990d12f0cb32fcf4",
+      "bytes": 362
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_top_right.png",
+      "sha256": "cf1522e0a8f9036c3501b9e768a95e3145f9aee959ee820ca16a1735e3260fca",
+      "bytes": 298
+    },
+    {
+      "path": "Xbox Series/Default/xbox_elite_paddle_top_right_outline.png",
+      "sha256": "27f7166b25aa3b3b5441a910d072d09c3d77fb88e18fc69f64c8d4628baa1eff",
+      "bytes": 363
+    },
+    {
+      "path": "Xbox Series/Default/xbox_guide.png",
+      "sha256": "1518e78deadfd462582d0e4de941efd2e0f60102b4aa0accd9e238b4c2720fed",
+      "bytes": 587
+    },
+    {
+      "path": "Xbox Series/Default/xbox_guide_outline.png",
+      "sha256": "17b0316b9a259e34fb8e1e32e211515c658b60c2ee3703ed3298a0681985106b",
+      "bytes": 755
+    },
+    {
+      "path": "Xbox Series/Default/xbox_lb.png",
+      "sha256": "587d43aac834743c64e6958f3fb13b0c5cc9075c9a84400e59c6fe1acbe3897f",
+      "bytes": 334
+    },
+    {
+      "path": "Xbox Series/Default/xbox_lb_outline.png",
+      "sha256": "b3b6ccb0549b279329b01cd141a78b93bb0ab3838c26e12ddccc42a3c36ab882",
+      "bytes": 393
+    },
+    {
+      "path": "Xbox Series/Default/xbox_ls.png",
+      "sha256": "22a3a970a17788db994679451b467ffeb9d23710c6e9bd341b390c30e853a119",
+      "bytes": 487
+    },
+    {
+      "path": "Xbox Series/Default/xbox_ls_outline.png",
+      "sha256": "9e024de2a65eae2b492e1f54bf76f9394ab0e92fd2d354f4b14b90e36e8e3634",
+      "bytes": 606
+    },
+    {
+      "path": "Xbox Series/Default/xbox_lt.png",
+      "sha256": "42bed96d924e9dec519d5b39e273f2ee4b5992dfbd805919cf034aa468d145c2",
+      "bytes": 325
+    },
+    {
+      "path": "Xbox Series/Default/xbox_lt_outline.png",
+      "sha256": "ca56229b38948003099f9bfd327fd09b94d408660bb1ba2a415a246c65a765b9",
+      "bytes": 409
+    },
+    {
+      "path": "Xbox Series/Default/xbox_rb.png",
+      "sha256": "692acf85c1b9e5c9d2b6c9b0a44bba2f21bf0f417e6192a4eb674f0c3627005e",
+      "bytes": 377
+    },
+    {
+      "path": "Xbox Series/Default/xbox_rb_outline.png",
+      "sha256": "1f4d5276f0e5d42238e40f60925e3d1f01adcb7f07496833e9324b3d94cc2395",
+      "bytes": 432
+    },
+    {
+      "path": "Xbox Series/Default/xbox_rs.png",
+      "sha256": "9613634b79ba99b34c8da51a59c37183babf590289d12908eb8bc8293ec0524b",
+      "bytes": 534
+    },
+    {
+      "path": "Xbox Series/Default/xbox_rs_outline.png",
+      "sha256": "f99a15a431734ac1dbb0b1a137fe442e409536ec9f99314e2ec16f2c0a89cc2a",
+      "bytes": 647
+    },
+    {
+      "path": "Xbox Series/Default/xbox_rt.png",
+      "sha256": "f6ae8aa8d4c648a65bb26a3a56982c07f9b562242e0c569389dbfbfc7d0851c9",
+      "bytes": 392
+    },
+    {
+      "path": "Xbox Series/Default/xbox_rt_outline.png",
+      "sha256": "93fecf5e4b4a1567f9849cbde97e041ec07e8e551a27b1f03eb1325ce7dc3cbc",
+      "bytes": 478
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l.png",
+      "sha256": "8d2dc664f862155ddfecd7eaf082345da7c8099881c4cd595f0aa01ecfb2c47f",
+      "bytes": 619
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_down.png",
+      "sha256": "ddfe3a35e6070c2f1081b2480476f9a278dff34d0884614b1f91abc1e85417d7",
+      "bytes": 655
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_horizontal.png",
+      "sha256": "e1417365531655d2f6368a808abacfef8dba253bdedd0c5149faebeef9c5b079",
+      "bytes": 618
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_left.png",
+      "sha256": "c2219b8c96decbf1193615b3c4bdaabc7e192ca4f1038bbd642851f2d05144b2",
+      "bytes": 626
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_press.png",
+      "sha256": "6ce290d2cd7c38768e7c16b114c702da31d994d541bd4e0464bfeb13d697710e",
+      "bytes": 666
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_right.png",
+      "sha256": "a0c1400bde55238f2331790fa59dc1a2451f2324ec585b64deef8885ff8a655d",
+      "bytes": 619
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_up.png",
+      "sha256": "66fae7b91275e018f4c6c1beb678da6bedd564a785f67716748e776b2af25a51",
+      "bytes": 642
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_l_vertical.png",
+      "sha256": "b96cb6c9e721f075b33a2c75ffe7196efe523e8f01a26f9d8a3b6e93dbf7839f",
+      "bytes": 683
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r.png",
+      "sha256": "61d98a35a5360fa66cd74743b0f63d32b8204bfc0ec58c0bf08fe3e55b8ea90b",
+      "bytes": 649
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_down.png",
+      "sha256": "399646ae06c337bf8de899a2bb199326f11964e93db56127f1cf0b7223e6dacd",
+      "bytes": 687
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_horizontal.png",
+      "sha256": "d499154f910558d5a0b4b10a5aea7590181012afd7600d42d9bebfe72526ebd7",
+      "bytes": 653
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_left.png",
+      "sha256": "d085acc2be51e1e06839d025b0767e134dcddf4d59c4738058af675bdf3a85d8",
+      "bytes": 655
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_press.png",
+      "sha256": "c9b9bdd53fd412240328df8e81a20673a774af9ba395bccb7923d584f2fad0a1",
+      "bytes": 697
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_right.png",
+      "sha256": "c42b4f548a6ec3eb55c76e2dc2e846e35add429628d9750adfa4deb1a77c3dff",
+      "bytes": 654
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_up.png",
+      "sha256": "b0e283804fb9b5f7b8532ff0a56f24044c126a7a10e58918ad9dc169c290c63d",
+      "bytes": 679
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_r_vertical.png",
+      "sha256": "3ce3c98befb61b7e5b1a61040f09222d9a46a234869240e2e90a1009ec9020b4",
+      "bytes": 719
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_side_l.png",
+      "sha256": "efe7e3dbc3ea6024b70eca5f0c687cbcdc365be83377eb43fd367628a9938fe3",
+      "bytes": 334
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_side_r.png",
+      "sha256": "0971c8f314a4eda959f5258b0b1f081d54caaef3c56f247dbc8a855aa0e0a5bd",
+      "bytes": 385
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_top_l.png",
+      "sha256": "c8501c74645ca1921bc768aeb002520c436b9e065ff7f97032f1483468a957ca",
+      "bytes": 628
+    },
+    {
+      "path": "Xbox Series/Default/xbox_stick_top_r.png",
+      "sha256": "d2932955b6cf4f02cef1eca9f6916ed4f76deded5f60950919d62ce1d9081f69",
+      "bytes": 667
+    }
+  ],
+  "main": "Xbox Series/Default/xbox_lb.png",
+  "engine_ready": true,
+  "notes": [
+    "100 of 4667 files of the archive kept"
+  ]
+}
