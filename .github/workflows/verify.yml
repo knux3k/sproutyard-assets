@@ -19,7 +19,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: engine
-      - name: System libraries (ALSA and udev, needed to build the CLI)
+      - name: System libraries (ALSA, udev, needed to build the CLI)
         run: sudo apt-get update && sudo apt-get install -y libasound2-dev libudev-dev pkg-config
       - name: Build the engine CLI
         run: cargo build --locked -q -p engine-cli --manifest-path engine/Cargo.toml
