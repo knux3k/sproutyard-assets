@@ -1,0 +1,51 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "humanoid-clips",
+  "kind": "model",
+  "name": "Humanoid clip library",
+  "tags": [
+    "animation",
+    "carry",
+    "cheer",
+    "clips",
+    "die",
+    "fall",
+    "hit",
+    "humanoid",
+    "idle",
+    "jump",
+    "kaykit",
+    "land",
+    "library",
+    "retarget",
+    "run",
+    "sit",
+    "walk",
+    "wave"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "Computed by the engine tool make_clip_library from the CC0 pool knight (knight-kaykit-adventurers-character-pack-93200f94732a, KayKit Adventurers by Kay Lousberg, CC0): its skeleton with no mesh, 13 of its clips renamed, and two clips (wave, carry) composed from them",
+    "generator": "crates/engine-anim/examples/make_clip_library.rs"
+  },
+  "files": [
+    {
+      "path": "humanoid-clips.glb",
+      "sha256": "4da5febb4e6e1703873b32e60faa5dcc90a6c74a44bd41072fc35c69a48a4b9d",
+      "bytes": 236400
+    }
+  ],
+  "main": "humanoid-clips.glb",
+  "engine_ready": true
+}
