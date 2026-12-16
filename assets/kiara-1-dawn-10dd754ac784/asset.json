@@ -1,0 +1,60 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "kiara-1-dawn-10dd754ac784",
+  "kind": "texture",
+  "name": "Kiara 1 Dawn",
+  "tags": [
+    "backplates",
+    "hdri",
+    "medium contrast",
+    "mountain",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "polyhaven",
+    "rock",
+    "skies",
+    "sky",
+    "sunrise-sunset",
+    "valley"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/kiara_1_dawn"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/kiara_1_dawn",
+    "source_id": "kiara_1_dawn",
+    "author": "Greg Zaal",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kiara_1_dawn_1k.hdr"
+    ]
+  },
+  "files": [
+    {
+      "path": "sky.hdr",
+      "sha256": "ee70fb8c8fb3e34566802191d83b299e179ecc392b97639e6c750f66e161c8e2",
+      "bytes": 1475077
+    }
+  ],
+  "main": "sky.hdr",
+  "engine_ready": true,
+  "notes": [
+    "sky.hdr: equirectangular Radiance HDR (linear), for the environment"
+  ]
+}

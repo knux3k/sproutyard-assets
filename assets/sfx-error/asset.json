@@ -1,0 +1,39 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "sfx-error",
+  "kind": "sound",
+  "name": "Sound: error",
+  "tags": [
+    "buzz",
+    "deny",
+    "error",
+    "sfx",
+    "synth",
+    "ui"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "rendered by engine-synth sfx recipe `error` (seed 1, pitch 1, length 1, level 0.8), 16-bit stereo 44.1 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "sound.wav",
+      "sha256": "0b127fed8329a2de2f75fd58270ddcc1bd75348d44bfe7cefb7175d55525a326",
+      "bytes": 58252
+    }
+  ],
+  "main": "sound.wav",
+  "engine_ready": true
+}

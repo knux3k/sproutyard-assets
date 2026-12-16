@@ -1,0 +1,79 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "bricks-105-7515e71fdd42",
+  "kind": "texture",
+  "name": "Bricks 105",
+  "tags": [
+    "105",
+    "ambientcg",
+    "beige",
+    "bricks",
+    "bricks105",
+    "rough",
+    "running",
+    "tan",
+    "urban",
+    "wall"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "ambientCG: \"All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License.\"",
+        "at": "https://docs.ambientcg.com/license/"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "archive Bricks105_1K-PNG.zip matched the published size",
+        "at": "https://ambientcg.com/get?file=Bricks105_1K-PNG.zip"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "ambientcg",
+    "page": "https://ambientcg.com/view?id=Bricks105",
+    "source_id": "Bricks105",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://ambientcg.com/get?file=Bricks105_1K-PNG.zip"
+    ]
+  },
+  "files": [
+    {
+      "path": "ao.png",
+      "sha256": "3a1a0ba7eeb29ff8ad99ee28259bf9cd4d04d18534b833375d8a7a02f48489b7",
+      "bytes": 295135
+    },
+    {
+      "path": "color.png",
+      "sha256": "c6017401f4987f11d0e67269e2a8a34eba334e53e6c4ba4368c0d376a832afa9",
+      "bytes": 899997
+    },
+    {
+      "path": "displacement.png",
+      "sha256": "265f0c61b2a36eb21f8d86b4ef6524686ce1cc893f93b7e0e53c29e7472b8603",
+      "bytes": 845310
+    },
+    {
+      "path": "normal.png",
+      "sha256": "9ee47905c3905b33d8c54ae52e254365b7185af96e0e3cfedfebcf5fe26ab944",
+      "bytes": 2898194
+    },
+    {
+      "path": "roughness.png",
+      "sha256": "d0b11ba359d2e6cdb3ec383149a4f7eeaf9fb45476244d412bf837d02398ec93",
+      "bytes": 330852
+    }
+  ],
+  "main": "color.png",
+  "engine_ready": true,
+  "notes": [
+    "color.png: base color (sRGB)",
+    "normal.png: normal map, OpenGL convention (linear)",
+    "roughness.png: roughness (linear)",
+    "ao.png: ambient occlusion (linear)",
+    "displacement.png: height (linear)"
+  ]
+}

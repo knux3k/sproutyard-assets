@@ -1,0 +1,62 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "moonless-golf-e2bfae48de0f",
+  "kind": "texture",
+  "name": "Moonless Golf",
+  "tags": [
+    "artificial light",
+    "clear",
+    "field",
+    "golf",
+    "grass",
+    "hdri",
+    "medium contrast",
+    "milky way",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "polyhaven",
+    "skies",
+    "sky",
+    "stars"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/moonless_golf"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/moonless_golf",
+    "source_id": "moonless_golf",
+    "author": "Greg Zaal",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/moonless_golf_1k.hdr"
+    ]
+  },
+  "files": [
+    {
+      "path": "sky.hdr",
+      "sha256": "4f597078024bd81429431e872d466d8808653ad62a8bc8c61d8052af7466c3aa",
+      "bytes": 1672754
+    }
+  ],
+  "main": "sky.hdr",
+  "engine_ready": true,
+  "notes": [
+    "sky.hdr: equirectangular Radiance HDR (linear), for the environment"
+  ]
+}

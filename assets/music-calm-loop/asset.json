@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "music-calm-loop",
+  "kind": "sound",
+  "name": "Music: calm loop",
+  "tags": [
+    "ambient",
+    "calm",
+    "loop",
+    "music",
+    "synth"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "written as a note list in the generator and rendered offline by engine-synth score (C major, 80 bpm, 8 bars (24 s), pad and pluck), peak 0.8, 16-bit stereo 22.05 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "music.wav",
+      "sha256": "451910bd1dda7ff5e2d4fecf0f12fc39608e9b62ebf76db882ba4b1b93daf280",
+      "bytes": 2116844
+    }
+  ],
+  "main": "music.wav",
+  "engine_ready": true
+}

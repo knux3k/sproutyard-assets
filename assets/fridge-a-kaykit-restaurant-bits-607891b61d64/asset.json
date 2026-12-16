@@ -1,0 +1,60 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "fridge-a-kaykit-restaurant-bits-607891b61d64",
+  "kind": "model",
+  "name": "Fridge A (KayKit Restaurant Bits)",
+  "tags": [
+    "appliance",
+    "fridge",
+    "kaykit",
+    "kitchen",
+    "low-poly",
+    "prop"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "KayKit: \"Free for personal and commercial use, no attribution required. (CC0 Licensed)\"",
+        "at": "https://kaylousberg.itch.io/kaykit-dungeon-remastered"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`LICENSE.txt` states CC0 / public domain (sha256 4da4ad3a3face68a71c11c8adc8e93017fdeb8fd67fcb0ca8286bd9c3dbbf674)",
+        "at": "LICENSE.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kaykit",
+    "page": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+    "author": "Kay Lousberg",
+    "retrieved": "2026-12-16"
+  },
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha256": "4da4ad3a3face68a71c11c8adc8e93017fdeb8fd67fcb0ca8286bd9c3dbbf674",
+      "bytes": 862
+    },
+    {
+      "path": "fridge_A.bin",
+      "sha256": "58448d94b0c4799586344b2802fdb2c83dbdd80a350778621b0da096c7c77459",
+      "bytes": 26980
+    },
+    {
+      "path": "fridge_A.gltf",
+      "sha256": "a1835597180f9636dd23669900c1f07fd38813fc5a50685e1d4a7ac1b988ae62",
+      "bytes": 7062
+    },
+    {
+      "path": "restaurantbits_texture.png",
+      "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
+      "bytes": 21070
+    }
+  ],
+  "main": "fridge_A.gltf",
+  "engine_ready": true
+}

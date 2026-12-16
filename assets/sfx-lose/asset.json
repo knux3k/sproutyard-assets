@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "sfx-lose",
+  "kind": "sound",
+  "name": "Sound: lose",
+  "tags": [
+    "fail",
+    "jingle",
+    "lose",
+    "sfx",
+    "synth"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "rendered by engine-synth sfx recipe `lose` (seed 1, pitch 1, length 1, level 0.8), 16-bit stereo 44.1 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "sound.wav",
+      "sha256": "7e859696bc21aeccb051d3df7f9681579db8f77f1c97b15b859f4ae9cbfeed24",
+      "bytes": 169388
+    }
+  ],
+  "main": "sound.wav",
+  "engine_ready": true
+}

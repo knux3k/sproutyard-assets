@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "sfx-jump",
+  "kind": "sound",
+  "name": "Sound: jump",
+  "tags": [
+    "jump",
+    "platformer",
+    "player",
+    "sfx",
+    "synth"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "rendered by engine-synth sfx recipe `jump` (seed 1, pitch 1, length 1, level 0.8), 16-bit stereo 44.1 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "sound.wav",
+      "sha256": "79c6d35324ef0b69d0d0fd8ef274b4ba0c32d674fb6b5f1fc2e520f35ecd3a0e",
+      "bytes": 37088
+    }
+  ],
+  "main": "sound.wav",
+  "engine_ready": true
+}

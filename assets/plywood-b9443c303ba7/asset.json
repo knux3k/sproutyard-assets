@@ -1,0 +1,85 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "plywood-b9443c303ba7",
+  "kind": "texture",
+  "name": "Plywood",
+  "tags": [
+    "clean",
+    "consistent",
+    "continuous",
+    "even",
+    "flat",
+    "man made",
+    "natural",
+    "polyhaven",
+    "raw wood",
+    "smooth",
+    "wood"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/plywood"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/plywood",
+    "source_id": "plywood",
+    "author": "Rob Tuytel",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/plywood/plywood_diff_1k.png",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/plywood/plywood_nor_gl_1k.png",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/plywood/plywood_rough_1k.png",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/plywood/plywood_ao_1k.png",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/plywood/plywood_disp_1k.png"
+    ]
+  },
+  "files": [
+    {
+      "path": "ao.png",
+      "sha256": "c18c468b7a6665d7a04893783afcad658487f8e53915cba9ccd6f599911cf3e4",
+      "bytes": 738375
+    },
+    {
+      "path": "color.png",
+      "sha256": "9b1042efd1f43cd191815b7fccaf6c8367e034e8c0d32a84df403824bf066687",
+      "bytes": 2040784
+    },
+    {
+      "path": "displacement.png",
+      "sha256": "1710f4ff900a05598e0cd0eae903c282d2bcbe232458346a47ed4c4c364e9c5f",
+      "bytes": 1833676
+    },
+    {
+      "path": "normal.png",
+      "sha256": "20e6e3fcfe50bfb295f941df3bd34b02c36788eeca88c8cbeafd87bb4fab4c1e",
+      "bytes": 1549450
+    },
+    {
+      "path": "roughness.png",
+      "sha256": "e1ed1b00e4c1bf67fc8784dc3cae02881df0ebf4d9d3295cf2b40c388ac272ed",
+      "bytes": 719914
+    }
+  ],
+  "main": "color.png",
+  "engine_ready": true,
+  "notes": [
+    "color.png: base color (sRGB)",
+    "normal.png: normal map, OpenGL convention (linear)",
+    "roughness.png: roughness (linear)",
+    "ao.png: ambient occlusion (linear)",
+    "displacement.png: height (linear)"
+  ]
+}

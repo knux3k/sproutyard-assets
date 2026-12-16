@@ -1,0 +1,57 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "kloofendal-48d-partly-cloudy-pure-sky-b655a8f9407e",
+  "kind": "texture",
+  "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+  "tags": [
+    "hdri",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "polyhaven",
+    "pure skies",
+    "skies",
+    "sky"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/kloofendal_48d_partly_cloudy_puresky"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "source_id": "kloofendal_48d_partly_cloudy_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr"
+    ]
+  },
+  "files": [
+    {
+      "path": "sky.hdr",
+      "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+      "bytes": 1435119
+    }
+  ],
+  "main": "sky.hdr",
+  "engine_ready": true,
+  "notes": [
+    "sky.hdr: equirectangular Radiance HDR (linear), for the environment"
+  ]
+}

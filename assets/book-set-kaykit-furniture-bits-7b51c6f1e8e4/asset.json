@@ -1,0 +1,61 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "book-set-kaykit-furniture-bits-7b51c6f1e8e4",
+  "kind": "model",
+  "name": "Book set (KayKit Furniture Bits)",
+  "tags": [
+    "book",
+    "books",
+    "furniture",
+    "interior",
+    "kaykit",
+    "low-poly",
+    "prop"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "KayKit: \"Free for personal and commercial use, no attribution required. (CC0 Licensed)\"",
+        "at": "https://kaylousberg.itch.io/kaykit-dungeon-remastered"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`LICENSE.txt` states CC0 / public domain (sha256 cd675f2adc31eb5fedaedc1072d8ddc27b917f523682f0561837c03dc56393cb)",
+        "at": "LICENSE.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kaykit",
+    "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+    "author": "Kay Lousberg",
+    "retrieved": "2026-12-16"
+  },
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha256": "cd675f2adc31eb5fedaedc1072d8ddc27b917f523682f0561837c03dc56393cb",
+      "bytes": 827
+    },
+    {
+      "path": "book_set.bin",
+      "sha256": "3aa3fcc774b46c7ffe2b1a3109bf006749163bbb392cfca930b34bfba4b67853",
+      "bytes": 11576
+    },
+    {
+      "path": "book_set.gltf",
+      "sha256": "437bfaba3f3413a0b825627a1cb905765a191f4708be51838c9b60c8132cbe61",
+      "bytes": 3051
+    },
+    {
+      "path": "furniturebits_texture.png",
+      "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+      "bytes": 15605
+    }
+  ],
+  "main": "book_set.gltf",
+  "engine_ready": true
+}

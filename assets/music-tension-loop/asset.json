@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "music-tension-loop",
+  "kind": "sound",
+  "name": "Music: tension loop",
+  "tags": [
+    "dark",
+    "loop",
+    "music",
+    "synth",
+    "tension"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "written as a note list in the generator and rendered offline by engine-synth score (A minor, 90 bpm, 8 bars (21 s), bass ostinato, bells, wind), peak 0.8, 16-bit stereo 22.05 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "music.wav",
+      "sha256": "e7587f0293af11f062a229addfa6ce536ed751a08ff85b8eefffb00642518c88",
+      "bytes": 1881644
+    }
+  ],
+  "main": "music.wav",
+  "engine_ready": true
+}

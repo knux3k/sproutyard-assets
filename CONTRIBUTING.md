@@ -12,8 +12,11 @@ CI) refuses files that do not match their records.
      "name": "...", "origin": "made", "method": "how it was made"}'`
    - From an online CC0 library: Poly Haven and ambientCG by id,
      `sproutyard op pool_ingest '{"pool": "<checkout>", "library": "polyhaven", "source_id": "..."}'`;
-     Kenney and Quaternius by an archive URL on their site, or `pool_add` with `"origin":
-     "online"`, `library` and `page` for an archive you downloaded.
+     Kenney, Quaternius and KayKit by an archive URL on their site, or `pool_add` with `"origin":
+     "online"`, `library` and `page` for an archive you downloaded (Kenney's download links are
+     made for a browser, and Quaternius hosts its packs elsewhere, so both are usually added
+     from a downloaded archive). Poly Haven HDRIs come in as sky images (`sky.hdr`).
+   - To see what the pool is short of: `sproutyard op pool_coverage '{"pool": "<checkout>"}'`.
    Use `"dry_run": true` first to see what would be added.
 3. `sproutyard op pool_index '{"pool": "<checkout>"}'`, then
    `sproutyard op pool_verify '{"pool": "<checkout>"}'`.

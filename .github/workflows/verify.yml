@@ -25,3 +25,5 @@ jobs:
         run: cargo build --locked -q -p engine-cli --manifest-path engine/Cargo.toml
       - name: Verify every asset, its proof and the index
         run: engine/target/debug/sproutyard op pool_verify "{\"pool\":\"$GITHUB_WORKSPACE/pool\"}" --json
+      - name: Coverage per category (report only)
+        run: engine/target/debug/sproutyard op pool_coverage "{\"pool\":\"$GITHUB_WORKSPACE/pool\"}" --json

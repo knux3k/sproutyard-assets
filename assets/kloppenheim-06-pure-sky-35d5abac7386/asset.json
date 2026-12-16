@@ -1,0 +1,57 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "kloppenheim-06-pure-sky-35d5abac7386",
+  "kind": "texture",
+  "name": "Kloppenheim 06 (Pure Sky)",
+  "tags": [
+    "hdri",
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "polyhaven",
+    "pure skies",
+    "skies",
+    "sky",
+    "sunrise-sunset"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/kloppenheim_06_puresky"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/kloppenheim_06_puresky",
+    "source_id": "kloppenheim_06_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloppenheim_06_puresky_1k.hdr"
+    ]
+  },
+  "files": [
+    {
+      "path": "sky.hdr",
+      "sha256": "206c67e3a1b992282821cf06662bdd69bbb4915c1c4444a66338a40d6a7d4e34",
+      "bytes": 1173154
+    }
+  ],
+  "main": "sky.hdr",
+  "engine_ready": true,
+  "notes": [
+    "sky.hdr: equirectangular Radiance HDR (linear), for the environment"
+  ]
+}

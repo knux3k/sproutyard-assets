@@ -1,0 +1,82 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "marble-bust-01-778c27ea85c8",
+  "kind": "model",
+  "name": "Marble Bust 01",
+  "tags": [
+    "art",
+    "bust",
+    "decorative",
+    "man",
+    "mansion",
+    "marble",
+    "polyhaven",
+    "renaissance",
+    "sandstone",
+    "sculpt",
+    "sculpture",
+    "statue"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/marble_bust_01"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/marble_bust_01",
+    "source_id": "marble_bust_01",
+    "author": "Rico Cilliers",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/marble_bust_01/marble_bust_01_1k.gltf",
+      "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/marble_bust_01/marble_bust_01.bin",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_nor_gl_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_rough_1k.jpg"
+    ]
+  },
+  "files": [
+    {
+      "path": "marble_bust_01.bin",
+      "sha256": "0bb757c1bd00bfe42005c84e7f76df98ce04a532e595a2ddda8a0335cd959e33",
+      "bytes": 416608
+    },
+    {
+      "path": "marble_bust_01.gltf",
+      "sha256": "ae1473dd593369246919dc5aaed50cec9af34e25dd85e78150b2249b11056d40",
+      "bytes": 2696
+    },
+    {
+      "path": "textures/marble_bust_01_diff_1k.png",
+      "sha256": "8eb3aa6ac0887d450355e83e1743c47aa82235460a2c73e5e3f88cd369e4b9ab",
+      "bytes": 1105234
+    },
+    {
+      "path": "textures/marble_bust_01_nor_gl_1k.png",
+      "sha256": "5285f84dc25ff882864b35a128bbbecf30115e61e34e334c5c719b2ec4ef4bf7",
+      "bytes": 1250579
+    },
+    {
+      "path": "textures/marble_bust_01_rough_1k.png",
+      "sha256": "564144e969ecacc1c4ab1bdb8dec2ca28afe113b04e60e54dfac150e20da388a",
+      "bytes": 830022
+    }
+  ],
+  "main": "marble_bust_01.gltf",
+  "engine_ready": true,
+  "notes": [
+    "JPEG textures converted to PNG; glTF image paths updated"
+  ]
+}

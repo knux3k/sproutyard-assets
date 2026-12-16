@@ -1,0 +1,64 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "spruit-sunrise-54c1689e84bb",
+  "kind": "texture",
+  "name": "Spruit Sunrise",
+  "tags": [
+    "clear",
+    "field",
+    "grass",
+    "hdri",
+    "high contrast",
+    "mist",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "path",
+    "polyhaven",
+    "power line",
+    "skies",
+    "sky",
+    "sun",
+    "sunrise-sunset",
+    "tree"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/spruit_sunrise"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/spruit_sunrise",
+    "source_id": "spruit_sunrise",
+    "author": "Greg Zaal",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/spruit_sunrise_1k.hdr"
+    ]
+  },
+  "files": [
+    {
+      "path": "sky.hdr",
+      "sha256": "38199a31e945906f6778431e989256a92d9d78b0cfc0f902accad9f5244bf50f",
+      "bytes": 1500948
+    }
+  ],
+  "main": "sky.hdr",
+  "engine_ready": true,
+  "notes": [
+    "sky.hdr: equirectangular Radiance HDR (linear), for the environment"
+  ]
+}

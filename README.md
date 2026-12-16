@@ -6,7 +6,7 @@ credit required.
 
 Every asset folder in `assets/` holds its files and an `asset.json` that records where the asset
 came from and the proof that it is CC0: made for the project (and how), or taken from a CC0
-library (Poly Haven, ambientCG, Kenney, Quaternius) with its page, download URLs and checks.
+library (Poly Haven, ambientCG, Kenney, Quaternius, KayKit, cgbookcase) with its page, download URLs and checks.
 `index.json` lists every asset. Nothing owned, bought, licensed under other terms, or generated
 by an AI provider is accepted (rules: engine `docs/ai/ASSETS-AND-LICENSES.md`, decision 0041).
 
@@ -33,7 +33,9 @@ sproutyard op pool_fetch '{"id": "red-bricks"}'
   (`CC0-1.0`) and proof (`marionette.pool_asset/1`).
 - `index.json`: one entry per asset, written by `pool_index`.
 
-CI runs the engine's `pool_verify` on every push and pull request. Adding assets:
+CI runs the engine's `pool_verify` on every push and pull request, and prints `pool_coverage`:
+how many assets each category a game asks for holds against its target (rigged characters,
+environment kits, props, textures, sky images, sounds, music, fonts). Adding assets:
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License

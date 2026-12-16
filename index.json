@@ -2,6 +2,25 @@
   "assets": [
     {
       "engine_ready": true,
+      "id": "armchair-kaykit-furniture-bits-689b5ea22d86",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "armchair.gltf",
+      "name": "Armchair (KayKit Furniture Bits)",
+      "origin": "online",
+      "tags": [
+        "armchair",
+        "chair",
+        "furniture",
+        "interior",
+        "kaykit",
+        "low-poly",
+        "prop",
+        "seat"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "axe-1handed-kaykit-adventurers-character-pack-55abbd80444f",
       "kind": "model",
       "library": "kaykit",
@@ -229,6 +248,24 @@
     },
     {
       "engine_ready": true,
+      "id": "book-set-kaykit-furniture-bits-7b51c6f1e8e4",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "book_set.gltf",
+      "name": "Book set (KayKit Furniture Bits)",
+      "origin": "online",
+      "tags": [
+        "book",
+        "books",
+        "furniture",
+        "interior",
+        "kaykit",
+        "low-poly",
+        "prop"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "box-a-kaykit-city-builder-bits-bed2434b4d52",
       "kind": "model",
       "library": "kaykit",
@@ -304,6 +341,27 @@
       "origin": "online",
       "tags": [
         "brick",
+        "wall"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "bricks-105-7515e71fdd42",
+      "kind": "texture",
+      "library": "ambientcg",
+      "main": "color.png",
+      "name": "Bricks 105",
+      "origin": "online",
+      "tags": [
+        "105",
+        "ambientcg",
+        "beige",
+        "bricks",
+        "bricks105",
+        "rough",
+        "running",
+        "tan",
+        "urban",
         "wall"
       ]
     },
@@ -681,6 +739,47 @@
     },
     {
       "engine_ready": true,
+      "id": "cabinet-medium-kaykit-furniture-bits-2a10d4caa36c",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "cabinet_medium.gltf",
+      "name": "Cabinet medium (KayKit Furniture Bits)",
+      "origin": "online",
+      "tags": [
+        "cabinet",
+        "furniture",
+        "interior",
+        "kaykit",
+        "low-poly",
+        "prop",
+        "storage"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "camera-01-801a3b0006f5",
+      "kind": "model",
+      "library": "polyhaven",
+      "main": "Camera_01.gltf",
+      "name": "Camera 01",
+      "origin": "online",
+      "tags": [
+        "analog",
+        "antique",
+        "camera",
+        "classic",
+        "electronics",
+        "lens",
+        "ornate",
+        "photography",
+        "polyhaven",
+        "props",
+        "retro",
+        "vintage"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "campfire-logs-kenney-nature-kit-4f0150a83894",
       "kind": "model",
       "library": "kenney",
@@ -965,6 +1064,25 @@
     },
     {
       "engine_ready": true,
+      "id": "couch-kaykit-furniture-bits-787539acf674",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "couch.gltf",
+      "name": "Couch (KayKit Furniture Bits)",
+      "origin": "online",
+      "tags": [
+        "couch",
+        "furniture",
+        "interior",
+        "kaykit",
+        "low-poly",
+        "prop",
+        "seat",
+        "sofa"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "crate-a-big-kaykit-medieval-hexagon-pack-ff914e6c2e05",
       "kind": "model",
       "library": "kaykit",
@@ -993,6 +1111,24 @@
       "tags": [
         "low-poly",
         "platformer"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "crate-tomatoes-kaykit-restaurant-bits-f85f267a6e68",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "crate_tomatoes.gltf",
+      "name": "Crate tomatoes (KayKit Restaurant Bits)",
+      "origin": "online",
+      "tags": [
+        "crate",
+        "food",
+        "kaykit",
+        "kitchen",
+        "low-poly",
+        "prop",
+        "tomatoes"
       ]
     },
     {
@@ -1307,6 +1443,23 @@
     },
     {
       "engine_ready": true,
+      "id": "food-burger-kaykit-restaurant-bits-bc8b3507bdf2",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "food_burger.gltf",
+      "name": "Food burger (KayKit Restaurant Bits)",
+      "origin": "online",
+      "tags": [
+        "burger",
+        "food",
+        "kaykit",
+        "low-poly",
+        "pickup",
+        "prop"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "footstep-concrete-kenney-impact-sounds-7a773f1fb606",
       "kind": "sound",
       "library": "kenney",
@@ -1342,6 +1495,23 @@
       "tags": [
         "impact",
         "sfx"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "fridge-a-kaykit-restaurant-bits-607891b61d64",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "fridge_A.gltf",
+      "name": "Fridge A (KayKit Restaurant Bits)",
+      "origin": "online",
+      "tags": [
+        "appliance",
+        "fridge",
+        "kaykit",
+        "kitchen",
+        "low-poly",
+        "prop"
       ]
     },
     {
@@ -1925,6 +2095,24 @@
     },
     {
       "engine_ready": true,
+      "id": "ketchup-kaykit-restaurant-bits-68a7bb8a5985",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "ketchup.gltf",
+      "name": "Ketchup (KayKit Restaurant Bits)",
+      "origin": "online",
+      "tags": [
+        "bottle",
+        "food",
+        "kaykit",
+        "ketchup",
+        "kitchen",
+        "low-poly",
+        "prop"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "key-kaykit-dungeon-remastered-5d62c8f06058",
       "kind": "model",
       "library": "kaykit",
@@ -1970,6 +2158,75 @@
     },
     {
       "engine_ready": true,
+      "id": "kiara-1-dawn-10dd754ac784",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "sky.hdr",
+      "name": "Kiara 1 Dawn",
+      "origin": "online",
+      "tags": [
+        "backplates",
+        "hdri",
+        "medium contrast",
+        "mountain",
+        "natural light",
+        "nature",
+        "outdoor",
+        "partly cloudy",
+        "polyhaven",
+        "rock",
+        "skies",
+        "sky",
+        "sunrise-sunset",
+        "valley"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kloofendal-48d-partly-cloudy-pure-sky-b655a8f9407e",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "sky.hdr",
+      "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+      "origin": "online",
+      "tags": [
+        "hdri",
+        "high contrast",
+        "midday",
+        "natural light",
+        "nature",
+        "outdoor",
+        "partly cloudy",
+        "polyhaven",
+        "pure skies",
+        "skies",
+        "sky"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "kloppenheim-06-pure-sky-35d5abac7386",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "sky.hdr",
+      "name": "Kloppenheim 06 (Pure Sky)",
+      "origin": "online",
+      "tags": [
+        "hdri",
+        "low contrast",
+        "natural light",
+        "nature",
+        "outdoor",
+        "partly cloudy",
+        "polyhaven",
+        "pure skies",
+        "skies",
+        "sky",
+        "sunrise-sunset"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "knight-kaykit-adventurers-character-pack-93200f94732a",
       "kind": "model",
       "library": "kaykit",
@@ -1996,6 +2253,24 @@
       "tags": [
         "low-poly",
         "platformer"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "lamp-standing-kaykit-furniture-bits-d42b5a055d1a",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "lamp_standing.gltf",
+      "name": "Lamp standing (KayKit Furniture Bits)",
+      "origin": "online",
+      "tags": [
+        "furniture",
+        "interior",
+        "kaykit",
+        "lamp",
+        "light",
+        "low-poly",
+        "prop"
       ]
     },
     {
@@ -2076,6 +2351,29 @@
     },
     {
       "engine_ready": true,
+      "id": "marble-bust-01-778c27ea85c8",
+      "kind": "model",
+      "library": "polyhaven",
+      "main": "marble_bust_01.gltf",
+      "name": "Marble Bust 01",
+      "origin": "online",
+      "tags": [
+        "art",
+        "bust",
+        "decorative",
+        "man",
+        "mansion",
+        "marble",
+        "polyhaven",
+        "renaissance",
+        "sandstone",
+        "sculpt",
+        "sculpture",
+        "statue"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "meta-quest-prompts-kenney-input-prompts-9da5d373232e",
       "kind": "prompt",
       "library": "kenney",
@@ -2134,6 +2432,33 @@
     },
     {
       "engine_ready": true,
+      "id": "moonless-golf-e2bfae48de0f",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "sky.hdr",
+      "name": "Moonless Golf",
+      "origin": "online",
+      "tags": [
+        "artificial light",
+        "clear",
+        "field",
+        "golf",
+        "grass",
+        "hdri",
+        "medium contrast",
+        "milky way",
+        "natural light",
+        "nature",
+        "night",
+        "outdoor",
+        "polyhaven",
+        "skies",
+        "sky",
+        "stars"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "mountain-a-grass-trees-kaykit-medieval-hexagon-p-28de1847c26b",
       "kind": "model",
       "library": "kaykit",
@@ -2181,6 +2506,102 @@
       "tags": [
         "low-poly",
         "nature"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "music-adventure-loop",
+      "kind": "sound",
+      "library": null,
+      "main": "music.wav",
+      "name": "Music: adventure loop",
+      "origin": "made",
+      "tags": [
+        "adventure",
+        "loop",
+        "music",
+        "synth",
+        "upbeat"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "music-calm-loop",
+      "kind": "sound",
+      "library": null,
+      "main": "music.wav",
+      "name": "Music: calm loop",
+      "origin": "made",
+      "tags": [
+        "ambient",
+        "calm",
+        "loop",
+        "music",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "music-defeat-jingle",
+      "kind": "sound",
+      "library": null,
+      "main": "music.wav",
+      "name": "Music: defeat jingle",
+      "origin": "made",
+      "tags": [
+        "defeat",
+        "jingle",
+        "lose",
+        "music",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "music-menu-loop",
+      "kind": "sound",
+      "library": null,
+      "main": "music.wav",
+      "name": "Music: menu loop",
+      "origin": "made",
+      "tags": [
+        "gentle",
+        "loop",
+        "menu",
+        "music",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "music-tension-loop",
+      "kind": "sound",
+      "library": null,
+      "main": "music.wav",
+      "name": "Music: tension loop",
+      "origin": "made",
+      "tags": [
+        "dark",
+        "loop",
+        "music",
+        "synth",
+        "tension"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "music-victory-jingle",
+      "kind": "sound",
+      "library": null,
+      "main": "music.wav",
+      "name": "Music: victory jingle",
+      "origin": "made",
+      "tags": [
+        "jingle",
+        "music",
+        "synth",
+        "victory",
+        "win"
       ]
     },
     {
@@ -2393,6 +2814,28 @@
         "input-prompt",
         "kenney",
         "playstation"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "plywood-b9443c303ba7",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "color.png",
+      "name": "Plywood",
+      "origin": "online",
+      "tags": [
+        "clean",
+        "consistent",
+        "continuous",
+        "even",
+        "flat",
+        "man made",
+        "natural",
+        "polyhaven",
+        "raw wood",
+        "smooth",
+        "wood"
       ]
     },
     {
@@ -3012,6 +3455,248 @@
     },
     {
       "engine_ready": true,
+      "id": "sfx-click",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: click",
+      "origin": "made",
+      "tags": [
+        "button",
+        "click",
+        "sfx",
+        "synth",
+        "ui"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-coin",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: coin",
+      "origin": "made",
+      "tags": [
+        "coin",
+        "collect",
+        "pickup",
+        "reward",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-door",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: door",
+      "origin": "made",
+      "tags": [
+        "door",
+        "interact",
+        "open",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-error",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: error",
+      "origin": "made",
+      "tags": [
+        "buzz",
+        "deny",
+        "error",
+        "sfx",
+        "synth",
+        "ui"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-explosion",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: explosion",
+      "origin": "made",
+      "tags": [
+        "blast",
+        "boom",
+        "explosion",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-footstep",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: footstep",
+      "origin": "made",
+      "tags": [
+        "footstep",
+        "sfx",
+        "step",
+        "synth",
+        "walk"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-hit",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: hit",
+      "origin": "made",
+      "tags": [
+        "combat",
+        "hit",
+        "impact",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-hover",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: hover",
+      "origin": "made",
+      "tags": [
+        "focus",
+        "hover",
+        "sfx",
+        "synth",
+        "ui"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-hurt",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: hurt",
+      "origin": "made",
+      "tags": [
+        "damage",
+        "hurt",
+        "player",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-jump",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: jump",
+      "origin": "made",
+      "tags": [
+        "jump",
+        "platformer",
+        "player",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-land",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: land",
+      "origin": "made",
+      "tags": [
+        "footfall",
+        "land",
+        "player",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-laser",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: laser",
+      "origin": "made",
+      "tags": [
+        "laser",
+        "sci-fi",
+        "sfx",
+        "shoot",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-lose",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: lose",
+      "origin": "made",
+      "tags": [
+        "fail",
+        "jingle",
+        "lose",
+        "sfx",
+        "synth"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-power-up",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: power-up",
+      "origin": "made",
+      "tags": [
+        "pickup",
+        "power-up",
+        "sfx",
+        "synth",
+        "upgrade"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "sfx-win",
+      "kind": "sound",
+      "library": null,
+      "main": "sound.wav",
+      "name": "Sound: win",
+      "origin": "made",
+      "tags": [
+        "jingle",
+        "sfx",
+        "success",
+        "synth",
+        "win"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "shelf-large-kaykit-dungeon-remastered-530e8f5d2f45",
       "kind": "model",
       "library": "kaykit",
@@ -3221,6 +3906,35 @@
       "tags": [
         "low-poly",
         "platformer"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "spruit-sunrise-54c1689e84bb",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "sky.hdr",
+      "name": "Spruit Sunrise",
+      "origin": "online",
+      "tags": [
+        "clear",
+        "field",
+        "grass",
+        "hdri",
+        "high contrast",
+        "mist",
+        "natural light",
+        "nature",
+        "outdoor",
+        "park",
+        "path",
+        "polyhaven",
+        "power line",
+        "skies",
+        "sky",
+        "sun",
+        "sunrise-sunset",
+        "tree"
       ]
     },
     {
@@ -3448,6 +4162,23 @@
     },
     {
       "engine_ready": true,
+      "id": "table-medium-kaykit-furniture-bits-96c24c5345e0",
+      "kind": "model",
+      "library": "kaykit",
+      "main": "table_medium.gltf",
+      "name": "Table medium (KayKit Furniture Bits)",
+      "origin": "online",
+      "tags": [
+        "furniture",
+        "interior",
+        "kaykit",
+        "low-poly",
+        "prop",
+        "table"
+      ]
+    },
+    {
+      "engine_ready": true,
       "id": "table-medium-kaykit-prototype-bits-46e6955c0d99",
       "kind": "model",
       "library": "kaykit",
@@ -3508,6 +4239,61 @@
         "medieval",
         "strategy",
         "tent"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "the-sky-is-on-fire-ef92a0e00fe2",
+      "kind": "texture",
+      "library": "polyhaven",
+      "main": "sky.hdr",
+      "name": "The Sky Is On Fire",
+      "origin": "online",
+      "tags": [
+        "backplates",
+        "hdri",
+        "medium contrast",
+        "natural light",
+        "ocean",
+        "outdoor",
+        "partly cloudy",
+        "path",
+        "polyhaven",
+        "promenade",
+        "rail",
+        "skies",
+        "sky",
+        "sunrise-sunset",
+        "twilight",
+        "urban",
+        "wave"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "tiles-141-e0870f382ea2",
+      "kind": "texture",
+      "library": "ambientcg",
+      "main": "color.png",
+      "name": "Tiles 141",
+      "origin": "online",
+      "tags": [
+        "141",
+        "ambientcg",
+        "bathroom",
+        "beige",
+        "dirty",
+        "floor",
+        "grid",
+        "kitchen",
+        "rectangular",
+        "rough",
+        "stained",
+        "stone",
+        "tiles",
+        "tiles141",
+        "urban",
+        "white"
       ]
     },
     {
@@ -3932,6 +4718,24 @@
         "medieval",
         "strategy",
         "wheelbarrow"
+      ]
+    },
+    {
+      "engine_ready": true,
+      "id": "wood-floor-064-4d7d6c6cbc0f",
+      "kind": "texture",
+      "library": "ambientcg",
+      "main": "color.png",
+      "name": "Wood Floor 064",
+      "origin": "online",
+      "tags": [
+        "64",
+        "ambientcg",
+        "dark",
+        "floor",
+        "parquet",
+        "planks",
+        "wood"
       ]
     },
     {
