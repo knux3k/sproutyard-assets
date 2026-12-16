@@ -1,0 +1,70 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "wood-floor-064-4d7d6c6cbc0f",
+  "kind": "texture",
+  "name": "Wood Floor 064",
+  "tags": [
+    "64",
+    "ambientcg",
+    "dark",
+    "floor",
+    "parquet",
+    "planks",
+    "wood"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "ambientCG: \"All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License.\"",
+        "at": "https://docs.ambientcg.com/license/"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "archive WoodFloor064_1K-PNG.zip matched the published size",
+        "at": "https://ambientcg.com/get?file=WoodFloor064_1K-PNG.zip"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "ambientcg",
+    "page": "https://ambientcg.com/view?id=WoodFloor064",
+    "source_id": "WoodFloor064",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://ambientcg.com/get?file=WoodFloor064_1K-PNG.zip"
+    ]
+  },
+  "files": [
+    {
+      "path": "color.png",
+      "sha256": "9c51eed4cd027552db005dd263ffcb3315e12f444a0dcd942ac85f9662097d55",
+      "bytes": 940180
+    },
+    {
+      "path": "displacement.png",
+      "sha256": "cfbc81ac881ee52be20b237aa360570110a056fab82263ff7a4f2113837a1ba8",
+      "bytes": 1602907
+    },
+    {
+      "path": "normal.png",
+      "sha256": "a13aacb2b7b3cf47fddf8fb0a06cbbf921ea02669cccb8517f81c1c39392e2e1",
+      "bytes": 3636626
+    },
+    {
+      "path": "roughness.png",
+      "sha256": "df9144320086de8b26d79308ab69a000c110f05ad6327681d99bcf0f8078831f",
+      "bytes": 359098
+    }
+  ],
+  "main": "color.png",
+  "engine_ready": true,
+  "notes": [
+    "color.png: base color (sRGB)",
+    "normal.png: normal map, OpenGL convention (linear)",
+    "roughness.png: roughness (linear)",
+    "displacement.png: height (linear)"
+  ]
+}

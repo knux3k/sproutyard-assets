@@ -1,0 +1,79 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "tiles-141-e0870f382ea2",
+  "kind": "texture",
+  "name": "Tiles 141",
+  "tags": [
+    "141",
+    "ambientcg",
+    "bathroom",
+    "beige",
+    "dirty",
+    "floor",
+    "grid",
+    "kitchen",
+    "rectangular",
+    "rough",
+    "stained",
+    "stone",
+    "tiles",
+    "tiles141",
+    "urban",
+    "white"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "ambientCG: \"All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License.\"",
+        "at": "https://docs.ambientcg.com/license/"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "archive Tiles141_1K-PNG.zip matched the published size",
+        "at": "https://ambientcg.com/get?file=Tiles141_1K-PNG.zip"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "ambientcg",
+    "page": "https://ambientcg.com/view?id=Tiles141",
+    "source_id": "Tiles141",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://ambientcg.com/get?file=Tiles141_1K-PNG.zip"
+    ]
+  },
+  "files": [
+    {
+      "path": "color.png",
+      "sha256": "5c3817197e0108d6185131e64525c6d53d508ebb71ab804715ef5340578d9fe6",
+      "bytes": 1768837
+    },
+    {
+      "path": "displacement.png",
+      "sha256": "bde430e57f6d170efbc2e2975b06678b35a31bab2fd990fb7728bdfbdacbcfa1",
+      "bytes": 1504736
+    },
+    {
+      "path": "normal.png",
+      "sha256": "c65d473bbbc907f99cd9ec3d48d2dbafe7e1b368f65c7abd5c8877058083d5f8",
+      "bytes": 4922352
+    },
+    {
+      "path": "roughness.png",
+      "sha256": "fe1eb0ad17d6e6168e292298079fb7d48d45a47713ef1b9a92feaf5724d75eab",
+      "bytes": 548080
+    }
+  ],
+  "main": "color.png",
+  "engine_ready": true,
+  "notes": [
+    "color.png: base color (sRGB)",
+    "normal.png: normal map, OpenGL convention (linear)",
+    "roughness.png: roughness (linear)",
+    "displacement.png: height (linear)"
+  ]
+}

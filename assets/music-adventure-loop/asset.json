@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "music-adventure-loop",
+  "kind": "sound",
+  "name": "Music: adventure loop",
+  "tags": [
+    "adventure",
+    "loop",
+    "music",
+    "synth",
+    "upbeat"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "written as a note list in the generator and rendered offline by engine-synth score (D dorian, 120 bpm, 8 bars (16 s), bass, pad, lead, kick), peak 0.8, 16-bit stereo 22.05 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "music.wav",
+      "sha256": "07c21c5e2f1c8c3ae5c0d6ecfc9147283415bb22af294eb960499a35c8b10f37",
+      "bytes": 1411244
+    }
+  ],
+  "main": "music.wav",
+  "engine_ready": true
+}

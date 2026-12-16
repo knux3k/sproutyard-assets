@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "sfx-laser",
+  "kind": "sound",
+  "name": "Sound: laser",
+  "tags": [
+    "laser",
+    "sci-fi",
+    "sfx",
+    "shoot",
+    "synth"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "rendered by engine-synth sfx recipe `laser` (seed 1, pitch 1, length 1, level 0.8), 16-bit stereo 44.1 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "sound.wav",
+      "sha256": "6f8618421082f2036f9ed7c12017e9c252b5f97493bc0cfde3a7d6c18f8e7e38",
+      "bytes": 44144
+    }
+  ],
+  "main": "sound.wav",
+  "engine_ready": true
+}

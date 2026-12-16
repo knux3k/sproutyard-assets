@@ -1,0 +1,118 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "camera-01-801a3b0006f5",
+  "kind": "model",
+  "name": "Camera 01",
+  "tags": [
+    "analog",
+    "antique",
+    "camera",
+    "classic",
+    "electronics",
+    "lens",
+    "ornate",
+    "photography",
+    "polyhaven",
+    "props",
+    "retro",
+    "vintage"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/Camera_01"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/Camera_01",
+    "source_id": "Camera_01",
+    "author": "Rajil Jose Macatangay",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Camera_01/Camera_01_1k.gltf",
+      "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/Camera_01/Camera_01.bin",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_body_arm_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_body_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_body_nor_gl_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_lens_body_arm_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_lens_body_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_lens_body_nor_gl_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_strap_arm_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_strap_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_strap_nor_gl_1k.jpg"
+    ]
+  },
+  "files": [
+    {
+      "path": "Camera_01.bin",
+      "sha256": "d3d2c78458a4823bc9821c2ba3994c95d15b044c7a1444ba089b163f74c3fcf2",
+      "bytes": 845028
+    },
+    {
+      "path": "Camera_01.gltf",
+      "sha256": "94dd4d55c1613701b40ac67a08db5d29f7ceaf312c6900f276d8337698d24abd",
+      "bytes": 9598
+    },
+    {
+      "path": "textures/Camera_01_body_arm_1k.png",
+      "sha256": "c497575ba2157f23c80345407e5912541b906d8e5d4855542b539838fa3732a6",
+      "bytes": 1803181
+    },
+    {
+      "path": "textures/Camera_01_body_diff_1k.png",
+      "sha256": "3e52f8e245a2cee4d3e992cb9cbe1d5da633d63d730a893c792de1430efea292",
+      "bytes": 1114095
+    },
+    {
+      "path": "textures/Camera_01_body_nor_gl_1k.png",
+      "sha256": "a7bdc4f0f4ab91011d6f556963fd2e7dc09129ec56f8e40b51034387c13255cf",
+      "bytes": 1795084
+    },
+    {
+      "path": "textures/Camera_01_lens_body_arm_1k.png",
+      "sha256": "7b31dc911701a3d646d869d94e7fb92ab9dc2909d470d0f366859daf41d4a5ad",
+      "bytes": 1136968
+    },
+    {
+      "path": "textures/Camera_01_lens_body_diff_1k.png",
+      "sha256": "1984745babb8fef3b3c24ecfb5ff0a84b5a0dbcf79afac99074775a8d7f10a7f",
+      "bytes": 488217
+    },
+    {
+      "path": "textures/Camera_01_lens_body_nor_gl_1k.png",
+      "sha256": "33374ffd0ac7fececefb8aee0bfa96c0e27bff35c587e66c2deeac7e067b8022",
+      "bytes": 741454
+    },
+    {
+      "path": "textures/Camera_01_strap_arm_1k.png",
+      "sha256": "7d6815b001428da64998ba3ddbd8ab443fb8e3b967d4c234b3ac2819cc1b983d",
+      "bytes": 1261263
+    },
+    {
+      "path": "textures/Camera_01_strap_diff_1k.png",
+      "sha256": "5d8390ae1b9103fa1dad2c54ab6064fa2ddce996472f64e660b927eedc414376",
+      "bytes": 739299
+    },
+    {
+      "path": "textures/Camera_01_strap_nor_gl_1k.png",
+      "sha256": "5c1ecc43096fab6ef62db75bd64a9262984bcbb063b3cc7ef5d89397b9525563",
+      "bytes": 1397553
+    }
+  ],
+  "main": "Camera_01.gltf",
+  "engine_ready": true,
+  "notes": [
+    "JPEG textures converted to PNG; glTF image paths updated"
+  ]
+}

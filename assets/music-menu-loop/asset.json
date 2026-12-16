@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "music-menu-loop",
+  "kind": "sound",
+  "name": "Music: menu loop",
+  "tags": [
+    "gentle",
+    "loop",
+    "menu",
+    "music",
+    "synth"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "written as a note list in the generator and rendered offline by engine-synth score (F major, 72 bpm, 4 bars (13 s), pad and bells), peak 0.8, 16-bit stereo 22.05 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "music.wav",
+      "sha256": "c5fc0299d1ac28d7d25293e187bf5758d7860eb92028b6b19916df99dfc757eb",
+      "bytes": 1176044
+    }
+  ],
+  "main": "music.wav",
+  "engine_ready": true
+}

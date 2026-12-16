@@ -1,0 +1,63 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "the-sky-is-on-fire-ef92a0e00fe2",
+  "kind": "texture",
+  "name": "The Sky Is On Fire",
+  "tags": [
+    "backplates",
+    "hdri",
+    "medium contrast",
+    "natural light",
+    "ocean",
+    "outdoor",
+    "partly cloudy",
+    "path",
+    "polyhaven",
+    "promenade",
+    "rail",
+    "skies",
+    "sky",
+    "sunrise-sunset",
+    "twilight",
+    "urban",
+    "wave"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "Poly Haven: \"Our assets are all licensed as CC0\"",
+        "at": "https://polyhaven.com/license"
+      },
+      {
+        "kind": "download_integrity",
+        "detail": "every file matched the size and MD5 Poly Haven publishes in /files",
+        "at": "https://api.polyhaven.com/files/the_sky_is_on_fire"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "polyhaven",
+    "page": "https://polyhaven.com/a/the_sky_is_on_fire",
+    "source_id": "the_sky_is_on_fire",
+    "author": "Greg Zaal, Rico Cilliers",
+    "retrieved": "2026-12-16",
+    "downloads": [
+      "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/the_sky_is_on_fire_1k.hdr"
+    ]
+  },
+  "files": [
+    {
+      "path": "sky.hdr",
+      "sha256": "27504c5dd20ffc8490537b152860b80ec9c2bf2832ab28ebd2b6e9f475627411",
+      "bytes": 1526564
+    }
+  ],
+  "main": "sky.hdr",
+  "engine_ready": true,
+  "notes": [
+    "sky.hdr: equirectangular Radiance HDR (linear), for the environment"
+  ]
+}

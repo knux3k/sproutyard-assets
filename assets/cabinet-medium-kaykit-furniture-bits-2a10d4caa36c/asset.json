@@ -1,0 +1,61 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "cabinet-medium-kaykit-furniture-bits-2a10d4caa36c",
+  "kind": "model",
+  "name": "Cabinet medium (KayKit Furniture Bits)",
+  "tags": [
+    "cabinet",
+    "furniture",
+    "interior",
+    "kaykit",
+    "low-poly",
+    "prop",
+    "storage"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "library_policy",
+        "detail": "KayKit: \"Free for personal and commercial use, no attribution required. (CC0 Licensed)\"",
+        "at": "https://kaylousberg.itch.io/kaykit-dungeon-remastered"
+      },
+      {
+        "kind": "license_file",
+        "detail": "`LICENSE.txt` states CC0 / public domain (sha256 cd675f2adc31eb5fedaedc1072d8ddc27b917f523682f0561837c03dc56393cb)",
+        "at": "LICENSE.txt"
+      }
+    ]
+  },
+  "source": {
+    "origin": "online",
+    "library": "kaykit",
+    "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+    "author": "Kay Lousberg",
+    "retrieved": "2026-12-16"
+  },
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha256": "cd675f2adc31eb5fedaedc1072d8ddc27b917f523682f0561837c03dc56393cb",
+      "bytes": 827
+    },
+    {
+      "path": "cabinet_medium.bin",
+      "sha256": "3fc4bff757a36226ecb9504dd6e9d031a5a6c957cb9cc2bb636f12ab49e877e6",
+      "bytes": 23304
+    },
+    {
+      "path": "cabinet_medium.gltf",
+      "sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc",
+      "bytes": 3000
+    },
+    {
+      "path": "furniturebits_texture.png",
+      "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+      "bytes": 15605
+    }
+  ],
+  "main": "cabinet_medium.gltf",
+  "engine_ready": true
+}

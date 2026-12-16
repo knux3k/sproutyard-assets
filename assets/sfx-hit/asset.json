@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "sfx-hit",
+  "kind": "sound",
+  "name": "Sound: hit",
+  "tags": [
+    "combat",
+    "hit",
+    "impact",
+    "sfx",
+    "synth"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "rendered by engine-synth sfx recipe `hit` (seed 1, pitch 1, length 1, level 0.8), 16-bit stereo 44.1 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "sound.wav",
+      "sha256": "bcfeb00427497aea79e23e555b30ef25442691c54e399fa9e7ebb3cb6f79374d",
+      "bytes": 19448
+    }
+  ],
+  "main": "sound.wav",
+  "engine_ready": true
+}

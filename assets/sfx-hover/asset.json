@@ -1,0 +1,38 @@
+{
+  "format": "marionette.pool_asset/1",
+  "id": "sfx-hover",
+  "kind": "sound",
+  "name": "Sound: hover",
+  "tags": [
+    "focus",
+    "hover",
+    "sfx",
+    "synth",
+    "ui"
+  ],
+  "license": {
+    "spdx": "CC0-1.0",
+    "proof": [
+      {
+        "kind": "made_for_project",
+        "detail": "made for the Sproutyard project and dedicated to the public domain under CC0 1.0 by the Marionette Contributors",
+        "at": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "source": {
+    "origin": "made",
+    "author": "Marionette Contributors",
+    "method": "rendered by engine-synth sfx recipe `hover` (seed 1, pitch 1, length 1, level 0.8), 16-bit stereo 44.1 kHz WAV",
+    "generator": "crates/engine-pool/examples/make_fill.rs"
+  },
+  "files": [
+    {
+      "path": "sound.wav",
+      "sha256": "86e9eb0d80e87b20b589835b4af0934d316bfc11d6d28b1c06a7f4c57dc56b9f",
+      "bytes": 12392
+    }
+  ],
+  "main": "sound.wav",
+  "engine_ready": true
+}
